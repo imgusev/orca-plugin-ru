@@ -425,7 +425,6 @@ settings.mcpServers.empty.copied
 settings.mcpServers.found.summary
 settings.mcpServers.move.allTitle
 settings.mcpServers.toast.addedMany
-settings.mcpServers.toast.restart
 sidebar.agentSummary.hideIdleChildren
 sidebar.agentSummary.idleChildCount
 sidebar.agentSummary.showIdleChildren
@@ -437,6 +436,7 @@ terminal.newerDaemonBanner.reopened
 terminal.newerDaemonBanner.resumed
 terminal.severedDaemonBanner.count
 workspace.links.allReviewChecks
+workspace.links.peek.more
 workspace.links.stackSummary
 workspaceSpace.changes.count
 worktree.delete.batchTitle

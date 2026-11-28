@@ -2729,5 +2729,11 @@
     "few": "Перезапустить {{count}} сессии",
     "many": "Перезапустить {{count}} сессий",
     "other": "Перезапустить {{count}} сессии"
+  },
+  "workspace.links.peek.more": {
+    "one": "+ ещё {{count}}",
+    "few": "+ ещё {{count}}",
+    "many": "+ ещё {{count}}",
+    "other": "+ ещё {{count}}"
   }
 }
