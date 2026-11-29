@@ -2040,6 +2040,30 @@
     "many": "В {{previous}} остались сессии Claude: {{count}}.",
     "other": "В {{previous}} остались сессии Claude: {{count}}."
   },
+  "auto.components.NativeChatResumeToast.failedSome": {
+    "one": "Не удалось возобновить работу {{count}} из {{total}} агентов",
+    "few": "Не удалось возобновить работу {{count}} из {{total}} агентов",
+    "many": "Не удалось возобновить работу {{count}} из {{total}} агентов",
+    "other": "Не удалось возобновить работу {{count}} из {{total}} агентов"
+  },
+  "auto.components.NativeChatResumeToast.needYou": {
+    "one": "Ждёт вас: {{count}}",
+    "few": "Ждут вас: {{count}}",
+    "many": "Ждут вас: {{count}}",
+    "other": "Ждут вас: {{count}}"
+  },
+  "auto.components.NativeChatResumeToast.resumedCount": {
+    "one": "Возобновлено: {{count}}",
+    "few": "Возобновлено: {{count}}",
+    "many": "Возобновлено: {{count}}",
+    "other": "Возобновлено: {{count}}"
+  },
+  "auto.components.NativeChatResumeToast.resumedMany": {
+    "one": "Возобновил работу {{count}} агент",
+    "few": "Возобновили работу {{count}} агента",
+    "many": "Возобновили работу {{count}} агентов",
+    "other": "Возобновили работу {{count}} агента"
+  },
   "auto.components.NativeChatResumeToast.resumedOn": {
     "one": "На {{machine}} продолжили работу агенты: {{count}}.",
     "few": "На {{machine}} продолжили работу агенты: {{count}}.",
@@ -2693,6 +2717,12 @@
     "few": "Добавить {{count}} сервера",
     "many": "Добавить {{count}} серверов",
     "other": "Добавить {{count}} сервера"
+  },
+  "components.notes.sendButton.sendShort": {
+    "one": "Отправить ({{count}})",
+    "few": "Отправить ({{count}})",
+    "many": "Отправить ({{count}})",
+    "other": "Отправить ({{count}})"
   },
   "settings.mcpServers.custom.found": {
     "one": "Найден {{count}} сервер",

@@ -9,11 +9,11 @@ auto.components.GitLabItemDialog.approvalsRemaining
 auto.components.GitLabItemDialog.approvalsRemainingOfRequired
 auto.components.NativeChatResumeOnRestartModal.activityMonitorCount
 auto.components.NativeChatResumeOnRestartModal.activitySubagentCount
-auto.components.NativeChatResumeToast.resumedOn
-auto.components.NativeChatResumeToast.resumedRestart
-auto.components.NativeChatResumeToast.resumedUpdate
+auto.components.NativeChatResumeToast.failedSome
+auto.components.NativeChatResumeToast.needYou
+auto.components.NativeChatResumeToast.resumedCount
+auto.components.NativeChatResumeToast.resumedMany
 auto.components.NativeChatResumeToast.resuming
-auto.components.NativeChatResumeToast.resumingOn
 auto.components.NativeChatResumeToast.stoppedOn
 auto.components.NativeChatResumeToast.stoppedRestart
 auto.components.NativeChatResumeToast.stoppedUpdate
@@ -52,9 +52,6 @@ auto.components.editor.CheckRunJobs.stepsSucceeded
 auto.components.editor.CombinedDiffViewer.changedFiles
 auto.components.editor.CombinedDiffViewer.changedFilesIn
 auto.components.editor.CombinedDiffViewer.changedFilesVs
-auto.components.editor.CombinedDiffViewer.clearNotesConfirm
-auto.components.editor.CombinedDiffViewer.moreNotesInSourceControl
-auto.components.editor.CombinedDiffViewer.showAiNotes
 auto.components.editor.CombinedDiffViewer.skippedConflictsExcluded
 auto.components.editor.ConflictComponents.unresolvedConflicts
 auto.components.editor.CsvViewer.columnCount
@@ -98,7 +95,6 @@ auto.components.right.sidebar.SourceControl.compareBaseCommitsBehind
 auto.components.right.sidebar.SourceControl.conflictCount
 auto.components.right.sidebar.SourceControl.discardFailed
 auto.components.right.sidebar.SourceControl.noteCount
-auto.components.right.sidebar.SourceControl.rebaseConflictCount
 auto.components.right.sidebar.SourceControl.scopeCommitCount
 auto.components.right.sidebar.SourceControl.scopeFileCount
 auto.components.right.sidebar.checks.panel.content.commitsBehind
@@ -107,7 +103,6 @@ auto.components.right.sidebar.checks.panel.content.failingCount
 auto.components.right.sidebar.checks.panel.content.passingCount
 auto.components.right.sidebar.checks.panel.content.pendingChecks
 auto.components.right.sidebar.checks.panel.content.pendingCount
-auto.components.right.sidebar.checks.panel.content.sendQueuedCommentsToAi
 auto.components.right.sidebar.checks.panel.content.unresolvedChecks
 auto.components.right.sidebar.checks.panel.content.unresolvedCount
 auto.components.right.sidebar.fileExplorerMultiDrag.moreItems
@@ -313,7 +308,6 @@ bots.groups.allBotsCount
 bots.groups.mentionedCount
 bots.groups.panel.membersCount
 bots.groups.picked
-bots.import.found
 bots.import.nudgeMany
 bots.items.ask.sendSome
 bots.items.ask.sendSomeLabel
@@ -365,6 +359,7 @@ components.native-chat.workerDock.moreQuestions
 components.native-chat.workerDock.needsYouCount
 components.native-chat.workerDock.questions
 components.native-chat.workerDock.runningCount
+components.notes.sendButton.sendShort
 components.orchestration.workerAutoClose.bannerFinished
 components.orchestrationCrew.show
 components.orchestrationCrew.summary
