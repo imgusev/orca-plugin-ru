@@ -2765,5 +2765,59 @@
     "few": "+ ещё {{count}}",
     "many": "+ ещё {{count}}",
     "other": "+ ещё {{count}}"
+  },
+  "accounts.antigravity.switchSessions.hostAskOther": {
+    "one": "{{count}} сессия Antigravity остаётся на {{previous}}.",
+    "few": "{{count}} сессии Antigravity остаются на {{previous}}.",
+    "many": "{{count}} сессий Antigravity остаются на {{previous}}.",
+    "other": "{{count}} сессии Antigravity остаются на {{previous}}."
+  },
+  "accounts.antigravity.switchSessions.restartingOther": {
+    "one": "Перезапуск {{count}} сессии Antigravity на {{account}}",
+    "few": "Перезапуск {{count}} сессий Antigravity на {{account}}",
+    "many": "Перезапуск {{count}} сессий Antigravity на {{account}}",
+    "other": "Перезапуск {{count}} сессий Antigravity на {{account}}"
+  },
+  "accounts.antigravity.switchSessions.strandedOther": {
+    "one": "{{count}} сессия Antigravity могла остаться на {{previous}}. Перезапустите её вручную, чтобы переключить аккаунт.",
+    "few": "{{count}} сессии Antigravity могли остаться на {{previous}}. Перезапустите их вручную, чтобы переключить аккаунт.",
+    "many": "{{count}} сессий Antigravity могли остаться на {{previous}}. Перезапустите их вручную, чтобы переключить аккаунт.",
+    "other": "{{count}} сессии Antigravity могли остаться на {{previous}}. Перезапустите их вручную, чтобы переключить аккаунт."
+  },
+  "auto.components.PullRequestPage.statusChecksFailing": {
+    "one": "Не проходит {{count}} проверка",
+    "few": "Не проходят {{count}} проверки",
+    "many": "Не проходят {{count}} проверок",
+    "other": "Не проходят {{count}} проверки"
+  },
+  "auto.components.artifacts.ArtifactListSelectionBar.selected": {
+    "one": "Выбрано: {{count}}",
+    "few": "Выбрано: {{count}}",
+    "many": "Выбрано: {{count}}",
+    "other": "Выбрано: {{count}}"
+  },
+  "auto.components.artifacts.ArtifactsPage.deleteManyDescription": {
+    "one": "После удаления {{count}} артефакт будет недоступен по публичной ссылке.",
+    "few": "После удаления {{count}} артефакта будут недоступны по публичным ссылкам.",
+    "many": "После удаления {{count}} артефактов будут недоступны по публичным ссылкам.",
+    "other": "После удаления {{count}} артефакта будут недоступны по публичным ссылкам."
+  },
+  "auto.components.artifacts.ArtifactsPage.deleted": {
+    "one": "Удалён {{count}} артефакт",
+    "few": "Удалено {{count}} артефакта",
+    "many": "Удалено {{count}} артефактов",
+    "other": "Удалено {{count}} артефакта"
+  },
+  "bots.items.ask.answeredCount": {
+    "one": "Дано ответов: {{count}} из {{total}}",
+    "few": "Дано ответов: {{count}} из {{total}}",
+    "many": "Дано ответов: {{count}} из {{total}}",
+    "other": "Дано ответов: {{count}} из {{total}}"
+  },
+  "bots.items.ask.sentCount": {
+    "one": "Отправлено: {{count}} из {{total}}",
+    "few": "Отправлено: {{count}} из {{total}}",
+    "many": "Отправлено: {{count}} из {{total}}",
+    "other": "Отправлено: {{count}} из {{total}}"
   }
 }

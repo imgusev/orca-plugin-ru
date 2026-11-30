@@ -1,3 +1,6 @@
+accounts.antigravity.switchSessions.hostAskOther
+accounts.antigravity.switchSessions.restartingOther
+accounts.antigravity.switchSessions.strandedOther
 accounts.claude.switchSessions.hostAskOther
 accounts.claude.switchSessions.notMovedOther
 accounts.claude.switchSessions.restartingOther
@@ -17,6 +20,7 @@ auto.components.NativeChatResumeToast.resuming
 auto.components.NativeChatResumeToast.stoppedOn
 auto.components.NativeChatResumeToast.stoppedRestart
 auto.components.NativeChatResumeToast.stoppedUpdate
+auto.components.PullRequestPage.statusChecksFailing
 auto.components.QuickOpen.filesFound
 auto.components.TaskPage.changedFileCount
 auto.components.TaskPage.labelCount
@@ -32,6 +36,9 @@ auto.components.activity.ActivityThreadContextMenu.markManyRead
 auto.components.activity.ActivityThreadContextMenu.markManyUnread
 auto.components.activity.ActivityTitlebarControls.unreadCount
 auto.components.activity.clearCompleted.cleared
+auto.components.artifacts.ArtifactListSelectionBar.selected
+auto.components.artifacts.ArtifactsPage.deleteManyDescription
+auto.components.artifacts.ArtifactsPage.deleted
 auto.components.automations.AutomationDetail.graceHours
 auto.components.automations.AutomationDetail.graceMinutes
 auto.components.automations.AutomationRunsDashboard.historyUnavailable
@@ -309,8 +316,8 @@ bots.groups.mentionedCount
 bots.groups.panel.membersCount
 bots.groups.picked
 bots.import.nudgeMany
-bots.items.ask.sendSome
-bots.items.ask.sendSomeLabel
+bots.items.ask.answeredCount
+bots.items.ask.sentCount
 bots.items.cancel.confirmMany
 bots.items.chat.moreItems
 bots.items.group.new
@@ -431,7 +438,6 @@ terminal.newerDaemonBanner.reopened
 terminal.newerDaemonBanner.resumed
 terminal.severedDaemonBanner.count
 workspace.links.allReviewChecks
-workspace.links.peek.more
 workspace.links.stackSummary
 workspaceSpace.changes.count
 worktree.delete.batchTitle
