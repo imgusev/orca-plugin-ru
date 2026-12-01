@@ -243,13 +243,9 @@ auto.components.stats.UsageOverviewPane.sessionCount
 auto.components.stats.usage.overview.sections.eventCount
 auto.components.stats.usage.overview.sections.sessionCount
 auto.components.stats.usage.overview.sections.turnCount
-auto.components.status.bar.NativeChatResumeStatusSegment.ariaLabelCount
-auto.components.status.bar.NativeChatResumeStatusSegment.chatsFailedAria
 auto.components.status.bar.NativeChatResumeStatusSegment.chatsFailedLabel
-auto.components.status.bar.NativeChatResumeStatusSegment.checkAriaCount
 auto.components.status.bar.NativeChatResumeStatusSegment.checkLabelCount
 auto.components.status.bar.NativeChatResumeStatusSegment.labelCount
-auto.components.status.bar.NativeChatResumeStatusSegment.resumedAriaCount
 auto.components.status.bar.NativeChatResumeStatusSegment.resumedLabelCount
 auto.components.status.bar.PortsStatusSegment.portsAria
 auto.components.status.bar.PortsStatusSegment.portsTooltip
