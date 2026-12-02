@@ -2825,5 +2825,59 @@
     "few": "{{count}} сообщения",
     "many": "{{count}} сообщений",
     "other": "{{count}} сообщения"
+  },
+  "auto.components.settings.serverList.sharedLinks": {
+    "one": "Открыт доступ · {{count}} ссылка",
+    "few": "Открыт доступ · {{count}} ссылки",
+    "many": "Открыт доступ · {{count}} ссылок",
+    "other": "Открыт доступ · {{count}} ссылки"
+  },
+  "auto.components.sidebar.local.base.ref.suggestion.toast.promptBody": {
+    "one": "Локальная ветка {{branch}} отстаёт на <count>{{count}} коммит</count>. Orca может синхронизировать ветку, чтобы диффы ИИ оставались точными.",
+    "few": "Локальная ветка {{branch}} отстаёт на <count>{{count}} коммита</count>. Orca может синхронизировать ветку, чтобы диффы ИИ оставались точными.",
+    "many": "Локальная ветка {{branch}} отстаёт на <count>{{count}} коммитов</count>. Orca может синхронизировать ветку, чтобы диффы ИИ оставались точными.",
+    "other": "Локальная ветка {{branch}} отстаёт на <count>{{count}} коммита</count>. Orca может синхронизировать ветку, чтобы диффы ИИ оставались точными."
+  },
+  "auto.store.slices.worktrees.localBaseRefLocalOnlyCommits": {
+    "one": "{{count}} коммит есть только в локальной ветке {{value0}}.",
+    "few": "{{count}} коммита есть только в локальной ветке {{value0}}.",
+    "many": "{{count}} коммитов есть только в локальной ветке {{value0}}.",
+    "other": "{{count}} коммита есть только в локальной ветке {{value0}}."
+  },
+  "auto.store.slices.worktrees.localBaseRefSyncTooltip": {
+    "one": "Перенести {{count}} коммит в новую ветку и синхронизировать с {{value0}}",
+    "few": "Перенести {{count}} коммита в новую ветку и синхронизировать с {{value0}}",
+    "many": "Перенести {{count}} коммитов в новую ветку и синхронизировать с {{value0}}",
+    "other": "Перенести {{count}} коммита в новую ветку и синхронизировать с {{value0}}"
+  },
+  "auto.store.slices.worktrees.localBaseRefSyncedMoved": {
+    "one": "В новой ветке {{value0}} сохранён ваш {{count}} коммит",
+    "few": "В новой ветке {{value0}} сохранены {{count}} ваших коммита",
+    "many": "В новой ветке {{value0}} сохранено {{count}} ваших коммитов",
+    "other": "В новой ветке {{value0}} сохранены {{count}} ваших коммита"
+  },
+  "resourceManager.pty.endCount": {
+    "one": "Завершить {{count}} терминал",
+    "few": "Завершить {{count}} терминала",
+    "many": "Завершить {{count}} терминалов",
+    "other": "Завершить {{count}} терминала"
+  },
+  "resourceManager.pty.selectedCount": {
+    "one": "Выбран {{count}} терминал",
+    "few": "Выбрано {{count}} терминала",
+    "many": "Выбрано {{count}} терминалов",
+    "other": "Выбрано {{count}} терминала"
+  },
+  "settings.about.servers.confirmMany": {
+    "one": "Перезапустить {{count}} сервер?",
+    "few": "Перезапустить {{count}} сервера?",
+    "many": "Перезапустить {{count}} серверов?",
+    "other": "Перезапустить {{count}} сервера?"
+  },
+  "settings.about.servers.restartCount": {
+    "one": "Перезапустить ({{count}})?",
+    "few": "Перезапустить ({{count}})?",
+    "many": "Перезапустить ({{count}})?",
+    "other": "Перезапустить ({{count}})?"
   }
 }
