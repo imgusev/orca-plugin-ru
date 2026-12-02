@@ -252,8 +252,6 @@ auto.components.status.bar.PortsStatusSegment.portsTooltip
 auto.components.status.bar.PortsStatusSegment.portsTooltipWithExternal
 auto.components.status.bar.RemoteServerUpdateStatusSegment.failedCount
 auto.components.status.bar.RemoteServerUpdateStatusSegment.updatedCount
-auto.components.status.bar.ResourceUsageStatusSegment.endOrphanTerminals
-auto.components.status.bar.ResourceUsageStatusSegment.orphanCount
 auto.components.status.bar.SkillUpdateStatusSegment.runningSkills
 auto.components.status.bar.SshStatusSegment.moreSshHostMatches
 auto.components.status.bar.SshStatusSegment.moreSshHosts
@@ -346,6 +344,7 @@ bots.workspaces.moreAgents
 bots.workspaces.showMore
 browser.annotatePalette.noteCount
 browser.newTab.runningElsewhere
+components.native-chat.agentMessage.foldedCount
 components.native-chat.ask.questionCount
 components.native-chat.connectorAsker.earlierMessages
 components.native-chat.githubPeek.comments

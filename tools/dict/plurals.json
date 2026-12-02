@@ -2819,5 +2819,11 @@
     "few": "Отправлено: {{count}} из {{total}}",
     "many": "Отправлено: {{count}} из {{total}}",
     "other": "Отправлено: {{count}} из {{total}}"
+  },
+  "components.native-chat.agentMessage.foldedCount": {
+    "one": "{{count}} сообщение",
+    "few": "{{count}} сообщения",
+    "many": "{{count}} сообщений",
+    "other": "{{count}} сообщения"
   }
 }
