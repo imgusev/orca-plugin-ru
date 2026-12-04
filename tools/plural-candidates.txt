@@ -1,12 +1,17 @@
 accounts.antigravity.switchSessions.hostAskOther
 accounts.antigravity.switchSessions.restartingOther
 accounts.antigravity.switchSessions.strandedOther
+accounts.claude.switchSessions.heldBusyAndFresh
+accounts.claude.switchSessions.heldBusyOther
+accounts.claude.switchSessions.heldFreshOther
 accounts.claude.switchSessions.hostAskOther
 accounts.claude.switchSessions.notMovedOther
+accounts.claude.switchSessions.restartNowOther
 accounts.claude.switchSessions.restartingOther
 accounts.claude.switchSessions.sharedOther
 accounts.claude.switchSessions.strandedOther
 accounts.claude.switchSessions.uncheckedOther
+activityInbox.pickedCount
 auto.components.GitHubItemDialog.reactionCount
 auto.components.GitLabItemDialog.approvalsRemaining
 auto.components.GitLabItemDialog.approvalsRemainingOfRequired
@@ -346,6 +351,9 @@ bots.whoCanAsk.showMore
 bots.workspaces.moreAgents
 bots.workspaces.showMore
 browser.annotatePalette.noteCount
+browser.annotateSelection.annotateCount
+browser.annotateSelection.multiPlaceholder
+browser.annotateTray.elementCount
 browser.newTab.runningElsewhere
 components.native-chat.agentMessage.foldedCount
 components.native-chat.ask.questionCount
@@ -380,7 +388,9 @@ components.workspace.cleanup.confirm.showMore
 components.workspace.cleanup.footer.selected
 components.workspace.cleanup.group.selected
 components.workspace.cleanup.selectAll.all
-components.workspace.delete.ignoredFiles.lostIncomplete
+components.workspace.delete.localOnlyFiles.countPlus
+components.workspace.delete.localOnlyFiles.short
+components.workspace.delete.localOnlyFiles.shortPlus
 dashboardPopout.card.time.days
 dashboardPopout.card.time.hours
 dashboardPopout.card.time.minutes
@@ -400,7 +410,6 @@ settings.bots.memoryHistory.addedMany
 settings.bots.memoryHistory.changedMany
 settings.bots.memoryHistory.forgotMany
 settings.bots.memoryHistory.keptMany
-settings.bots.memoryHistory.tidied
 settings.bots.memoryLines
 settings.bots.skills.showMore
 settings.bots.tools.fromYours
@@ -431,3 +440,7 @@ workspace.links.allReviewChecks
 workspace.links.stackSummary
 workspaceSpace.changes.count
 worktree.delete.batchTitle
+worktree.delete.loss.uncommittedPlusShort
+worktree.delete.loss.uncommittedShort
+worktree.delete.loss.unsavedShort
+worktree.delete.notCheckedCount

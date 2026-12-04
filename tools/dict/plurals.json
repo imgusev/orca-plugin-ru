@@ -2879,5 +2879,95 @@
     "few": "Перезапустить ({{count}})?",
     "many": "Перезапустить ({{count}})?",
     "other": "Перезапустить ({{count}})?"
+  },
+  "accounts.claude.switchSessions.heldBusyAndFresh": {
+    "one": "Продолжила работу {{count}} сессия (в работе: {{busy}}, начнут новый чат при перезапуске: {{fresh}}).",
+    "few": "Продолжили работу {{count}} сессии (в работе: {{busy}}, начнут новый чат при перезапуске: {{fresh}}).",
+    "many": "Продолжили работу {{count}} сессий (в работе: {{busy}}, начнут новый чат при перезапуске: {{fresh}}).",
+    "other": "Продолжили работу {{count}} сессии (в работе: {{busy}}, начнут новый чат при перезапуске: {{fresh}})."
+  },
+  "accounts.claude.switchSessions.heldBusyOther": {
+    "one": "{{count}} сессия продолжает текущую работу.",
+    "few": "{{count}} сессии продолжают текущую работу.",
+    "many": "{{count}} сессий продолжают текущую работу.",
+    "other": "{{count}} сессии продолжают текущую работу."
+  },
+  "accounts.claude.switchSessions.heldFreshOther": {
+    "one": "{{count}} сессия продолжает работу, поскольку у неё нет сохранённого чата для возобновления.",
+    "few": "{{count}} сессии продолжают работу, поскольку у них нет сохранённых чатов для возобновления.",
+    "many": "{{count}} сессий продолжают работу, поскольку у них нет сохранённых чатов для возобновления.",
+    "other": "{{count}} сессии продолжают работу, поскольку у них нет сохранённых чатов для возобновления."
+  },
+  "accounts.claude.switchSessions.restartNowOther": {
+    "one": "Перезапустить {{count}} сессию",
+    "few": "Перезапустить {{count}} сессии",
+    "many": "Перезапустить {{count}} сессий",
+    "other": "Перезапустить {{count}} сессии"
+  },
+  "activityInbox.pickedCount": {
+    "one": "выбрано: {{count}}",
+    "few": "выбрано: {{count}}",
+    "many": "выбрано: {{count}}",
+    "other": "выбрано: {{count}}"
+  },
+  "browser.annotateSelection.annotateCount": {
+    "one": "Аннотировать ({{count}})",
+    "few": "Аннотировать ({{count}})",
+    "many": "Аннотировать ({{count}})",
+    "other": "Аннотировать ({{count}})"
+  },
+  "browser.annotateSelection.multiPlaceholder": {
+    "one": "Опишите, что агенту изменить в {{count}} выбранном элементе…",
+    "few": "Опишите, что агенту изменить в {{count}} выбранных элементах…",
+    "many": "Опишите, что агенту изменить в {{count}} выбранных элементах…",
+    "other": "Опишите, что агенту изменить в {{count}} выбранных элементах…"
+  },
+  "browser.annotateTray.elementCount": {
+    "one": "{{count}} элемент",
+    "few": "{{count}} элемента",
+    "many": "{{count}} элементов",
+    "other": "{{count}} элемента"
+  },
+  "components.workspace.delete.localOnlyFiles.countPlus": {
+    "one": "Файлов, которые есть только локально: {{count}}+",
+    "few": "Файлов, которые есть только локально: {{count}}+",
+    "many": "Файлов, которые есть только локально: {{count}}+",
+    "other": "Файлов, которые есть только локально: {{count}}+"
+  },
+  "components.workspace.delete.localOnlyFiles.short": {
+    "one": "Только локально: {{count}}",
+    "few": "Только локально: {{count}}",
+    "many": "Только локально: {{count}}",
+    "other": "Только локально: {{count}}"
+  },
+  "components.workspace.delete.localOnlyFiles.shortPlus": {
+    "one": "Только локально: {{count}}+",
+    "few": "Только локально: {{count}}+",
+    "many": "Только локально: {{count}}+",
+    "other": "Только локально: {{count}}+"
+  },
+  "worktree.delete.loss.uncommittedPlusShort": {
+    "one": "Незакоммиченных: {{count}}+",
+    "few": "Незакоммиченных: {{count}}+",
+    "many": "Незакоммиченных: {{count}}+",
+    "other": "Незакоммиченных: {{count}}+"
+  },
+  "worktree.delete.loss.uncommittedShort": {
+    "one": "Незакоммиченных: {{count}}",
+    "few": "Незакоммиченных: {{count}}",
+    "many": "Незакоммиченных: {{count}}",
+    "other": "Незакоммиченных: {{count}}"
+  },
+  "worktree.delete.loss.unsavedShort": {
+    "one": "Несохранённых: {{count}}",
+    "few": "Несохранённых: {{count}}",
+    "many": "Несохранённых: {{count}}",
+    "other": "Несохранённых: {{count}}"
+  },
+  "worktree.delete.notCheckedCount": {
+    "one": "Не проверено: {{count}}",
+    "few": "Не проверено: {{count}}",
+    "many": "Не проверено: {{count}}",
+    "other": "Не проверено: {{count}}"
   }
 }
