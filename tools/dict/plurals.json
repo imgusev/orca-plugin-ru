@@ -3005,5 +3005,113 @@
     "few": "Совпадений в тексте: {{count}}+",
     "many": "Совпадений в тексте: {{count}}+",
     "other": "Совпадений в тексте: {{count}}+"
+  },
+  "auto.components.settings.PluginInstallConsent.allPermissions": {
+    "one": "Всего разрешений: {{count}}",
+    "few": "Всего разрешений: {{count}}",
+    "many": "Всего разрешений: {{count}}",
+    "other": "Всего разрешений: {{count}}"
+  },
+  "auto.components.sidebar.WorktreeVisibilityDialog.hiddenCount": {
+    "one": "Скрыто: {{count}}",
+    "few": "Скрыто: {{count}}",
+    "many": "Скрыто: {{count}}",
+    "other": "Скрыто: {{count}}"
+  },
+  "components.native-chat.notes.removed": {
+    "one": "Удалена {{count}} заметка",
+    "few": "Удалено {{count}} заметки",
+    "many": "Удалено {{count}} заметок",
+    "other": "Удалено {{count}} заметки"
+  },
+  "components.native-chat.notes.showNotes": {
+    "one": "Показать заметки ({{count}})",
+    "few": "Показать заметки ({{count}})",
+    "many": "Показать заметки ({{count}})",
+    "other": "Показать заметки ({{count}})"
+  },
+  "components.native-chat.question.tooManyAttachments": {
+    "one": "К ответу можно прикрепить не более {{count}} файла.",
+    "few": "К ответу можно прикрепить не более {{count}} файлов.",
+    "many": "К ответу можно прикрепить не более {{count}} файлов.",
+    "other": "К ответу можно прикрепить не более {{count}} файлов."
+  },
+  "nativeChat.hiddenCharacters.removedMany": {
+    "one": "Удалён {{count}} скрытый символ ({{kinds}}). Скрытые символы могут содержать невидимые инструкции.",
+    "few": "Удалено {{count}} скрытых символа ({{kinds}}). Скрытые символы могут содержать невидимые инструкции.",
+    "many": "Удалено {{count}} скрытых символов ({{kinds}}). Скрытые символы могут содержать невидимые инструкции.",
+    "other": "Удалено {{count}} скрытых символа ({{kinds}}). Скрытые символы могут содержать невидимые инструкции."
+  },
+  "newWorkspace.memberBaseBranches.overrideCount": {
+    "one": "Переопределено: {{count}}",
+    "few": "Переопределено: {{count}}",
+    "many": "Переопределено: {{count}}",
+    "other": "Переопределено: {{count}}"
+  },
+  "newWorkspace.memberBaseBranches.title": {
+    "one": "Базовые ветки репозиториев ({{count}})",
+    "few": "Базовые ветки репозиториев ({{count}})",
+    "many": "Базовые ветки репозиториев ({{count}})",
+    "other": "Базовые ветки репозиториев ({{count}})"
+  },
+  "settings.project.env.importedMany": {
+    "one": "Добавлена {{count}} переменная",
+    "few": "Добавлено {{count}} переменные",
+    "many": "Добавлено {{count}} переменных",
+    "other": "Добавлено {{count}} переменные"
+  },
+  "settings.project.hub.envCount": {
+    "one": "{{count}} переменная окружения",
+    "few": "{{count}} переменные окружения",
+    "many": "{{count}} переменных окружения",
+    "other": "{{count}} переменные окружения"
+  },
+  "sourceControl.multiRepo.batchCommitPlaceholder": {
+    "one": "Сообщение коммита (выбрано репозиториев: {{count}})…",
+    "few": "Сообщение коммита (выбрано репозиториев: {{count}})…",
+    "many": "Сообщение коммита (выбрано репозиториев: {{count}})…",
+    "other": "Сообщение коммита (выбрано репозиториев: {{count}})…"
+  },
+  "sourceControl.multiRepo.batchCommitStaged": {
+    "one": "Закоммитить из индекса ({{count}})",
+    "few": "Закоммитить из индекса ({{count}})",
+    "many": "Закоммитить из индекса ({{count}})",
+    "other": "Закоммитить из индекса ({{count}})"
+  },
+  "sourceControl.multiRepo.batchPushPr": {
+    "one": "Пуш и PR ({{count}})",
+    "few": "Пуш и PR ({{count}})",
+    "many": "Пуш и PR ({{count}})",
+    "other": "Пуш и PR ({{count}})"
+  },
+  "sourceControl.multiRepo.batchStageAllAndCommit": {
+    "one": "Добавить всё в индекс и закоммитить ({{count}})",
+    "few": "Добавить всё в индекс и закоммитить ({{count}})",
+    "many": "Добавить всё в индекс и закоммитить ({{count}})",
+    "other": "Добавить всё в индекс и закоммитить ({{count}})"
+  },
+  "sourceControl.multiRepo.heading": {
+    "one": "Репозитории рабочей области ({{count}})",
+    "few": "Репозитории рабочей области ({{count}})",
+    "many": "Репозитории рабочей области ({{count}})",
+    "other": "Репозитории рабочей области ({{count}})"
+  },
+  "sourceControl.projectSecrets.attentionTitle": {
+    "one": "Требует внимания {{count}} обязательный секрет",
+    "few": "Требуют внимания {{count}} обязательных секрета",
+    "many": "Требуют внимания {{count}} обязательных секретов",
+    "other": "Требуют внимания {{count}} обязательных секрета"
+  },
+  "sourceControl.projectSecrets.failedTitle": {
+    "one": "Не удалось получить {{count}} обязательный секрет",
+    "few": "Не удалось получить {{count}} обязательных секрета",
+    "many": "Не удалось получить {{count}} обязательных секретов",
+    "other": "Не удалось получить {{count}} обязательных секрета"
+  },
+  "sourceControl.projectSecrets.missingTitle": {
+    "one": "Не привязан {{count}} обязательный секрет",
+    "few": "Не привязаны {{count}} обязательных секрета",
+    "many": "Не привязано {{count}} обязательных секретов",
+    "other": "Не привязаны {{count}} обязательных секрета"
   }
 }
