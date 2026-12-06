@@ -1,0 +1,12 @@
+{
+  "Start distro and reconnect": "Запустить дистрибутив и подключиться снова",
+  "Orca reconnects to this project’s WSL host once the distro runs. Click the icon to start it.": "Orca снова подключится к хосту WSL этого проекта, когда дистрибутив запустится. Нажмите на значок, чтобы запустить дистрибутив.",
+  "While they're off, Orca connects this host only when you ask. Click to connect it; this starts its distro if it's stopped.": "Пока хосты WSL выключены, Orca подключается к этому хосту только по запросу. Нажмите, чтобы подключиться. Если дистрибутив остановлен, он запустится.",
+  "Checked with the CLI on the host that runs the open workspace.": "Проверка выполняется через CLI на хосте открытой рабочей области.",
+  "Copied URL": "URL скопирован",
+  "Copy image URL": "Копировать адрес изображения",
+  "Load image": "Загрузить изображение",
+  "Open file on network share \\\\{{host}}?": "Открыть файл на сетевом ресурсе \\\\{{host}}?",
+  "Windows may send your sign-in credentials to {{host}}. Only continue if you trust this server.": "Windows может отправить ваши учётные данные для входа на {{host}}. Продолжайте только в том случае, если доверяете этому серверу.",
+  "Always allow {{host}}": "Всегда разрешать {{host}}"
+}
