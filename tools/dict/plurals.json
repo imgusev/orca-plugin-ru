@@ -2969,5 +2969,41 @@
     "few": "Не проверено: {{count}}",
     "many": "Не проверено: {{count}}",
     "other": "Не проверено: {{count}}"
+  },
+  "auto.components.sidebar.preserved.branch.batch.toast.branchesToReview": {
+    "one": "{{count}} ветка для ревью",
+    "few": "{{count}} ветки для ревью",
+    "many": "{{count}} веток для ревью",
+    "other": "{{count}} ветки для ревью"
+  },
+  "bots.teamShare.discardTitleMany": {
+    "one": "Отменить {{count}} приглашение?",
+    "few": "Отменить {{count}} приглашения?",
+    "many": "Отменить {{count}} приглашений?",
+    "other": "Отменить {{count}} приглашения?"
+  },
+  "bots.teamShare.give.titleMany": {
+    "one": "Дать {{count}} пользователю доступ к {{name}} на вашем компьютере?",
+    "few": "Дать {{count}} пользователям доступ к {{name}} на вашем компьютере?",
+    "many": "Дать {{count}} пользователям доступ к {{name}} на вашем компьютере?",
+    "other": "Дать {{count}} пользователям доступ к {{name}} на вашем компьютере?"
+  },
+  "components.native-chat.botFold.count": {
+    "one": "{{count}} обновление",
+    "few": "{{count}} обновления",
+    "many": "{{count}} обновлений",
+    "other": "{{count}} обновления"
+  },
+  "fileExplorer.combinedSearch.showAll": {
+    "one": "Показать все ({{count}})",
+    "few": "Показать все ({{count}})",
+    "many": "Показать все ({{count}})",
+    "other": "Показать все ({{count}})"
+  },
+  "fileExplorer.combinedSearch.textMatchCountTruncated": {
+    "one": "Совпадений в тексте: {{count}}+",
+    "few": "Совпадений в тексте: {{count}}+",
+    "many": "Совпадений в тексте: {{count}}+",
+    "other": "Совпадений в тексте: {{count}}+"
   }
 }

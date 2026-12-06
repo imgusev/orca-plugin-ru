@@ -97,8 +97,6 @@ auto.components.right.sidebar.AiVaultSessionDetails.subagentTranscriptCount
 auto.components.right.sidebar.BulkActionBar.selectedCount
 auto.components.right.sidebar.BulkActionBar.stageCount
 auto.components.right.sidebar.BulkActionBar.unstageCount
-auto.components.right.sidebar.Search.fileCount
-auto.components.right.sidebar.Search.resultCount
 auto.components.right.sidebar.SourceControl.branchFilesChangedVsBase
 auto.components.right.sidebar.SourceControl.clearNotesFromFile
 auto.components.right.sidebar.SourceControl.clearNotesFromWorkspace
@@ -209,8 +207,7 @@ auto.components.sidebar.WorktreeList.showChildWorkspaces
 auto.components.sidebar.WorktreeVisibilityDialog.searchHiddenPlaceholder
 auto.components.sidebar.local.base.ref.suggestion.toast.promptBody
 auto.components.sidebar.preserved.branch.batch.toast.0e0379f24a
-auto.components.sidebar.preserved.branch.batch.toast.6310412304
-auto.components.sidebar.preserved.branch.batch.toast.a3cdd9d9e6
+auto.components.sidebar.preserved.branch.batch.toast.branchesToReview
 auto.components.sidebar.preserved.branch.batch.toast.cea24c2b7d
 auto.components.sidebar.preserved.branch.batch.toast.d42f1f14e0
 auto.components.sidebar.sidebarHostOptions.visibleHosts
@@ -334,10 +331,11 @@ bots.settingsPage.toolsFrom
 bots.settingsPage.toolsMore
 bots.share.lines
 bots.share.memoryLimit
-bots.share.review.files
 bots.share.review.notes
 bots.share.secretsFound
 bots.share.warnings
+bots.teamShare.discardTitleMany
+bots.teamShare.give.titleMany
 bots.upNext.newCount
 bots.upNext.newSuggestions
 bots.usageLimit.stoppedCount
@@ -357,6 +355,7 @@ browser.annotateTray.elementCount
 browser.newTab.runningElsewhere
 components.native-chat.agentMessage.foldedCount
 components.native-chat.ask.questionCount
+components.native-chat.botFold.count
 components.native-chat.connectorAsker.earlierMessages
 components.native-chat.githubPeek.comments
 components.native-chat.importPlan.askedMany
@@ -397,6 +396,8 @@ dashboardPopout.card.time.minutes
 dashboardPopout.total
 featureTips.botsTeammate.inProgressCount
 featureTips.botsTeammate.needsYouCount
+fileExplorer.combinedSearch.showAll
+fileExplorer.combinedSearch.textMatchCountTruncated
 fileSearch.filters.active
 jira.board.reorderColumnHint
 resourceManager.pty.endCount
@@ -442,5 +443,4 @@ workspaceSpace.changes.count
 worktree.delete.batchTitle
 worktree.delete.loss.uncommittedPlusShort
 worktree.delete.loss.uncommittedShort
-worktree.delete.loss.unsavedShort
 worktree.delete.notCheckedCount
