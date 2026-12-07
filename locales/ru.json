@@ -715,7 +715,9 @@
    "discardDrawingTitle": "Сбросить рисунок (Esc)",
    "positionCenter": "По центру",
    "annotateHint": "Нажмите на элемент · Shift+щелчок — выбрать несколько · ↑↓ — перемещаться по DOM",
+   "annotateHintNoNav": "Нажмите на элемент · Shift+щелчок — выбрать несколько",
    "grabHint": "Нажмите или наведите указатель · Shift+щелчок — выбрать несколько · ↑↓ — перемещаться · C — копировать · S — сделать снимок",
+   "grabHintNoNav": "Нажмите или наведите указатель · Shift+щелчок — выбрать несколько · C — копировать · S — сделать снимок",
    "noteCount_one": "{{count}} заметка",
    "noteCount_few": "{{count}} заметки",
    "noteCount_many": "{{count}} заметок",
@@ -901,7 +903,7 @@
    "description": "Настройте оформление и поведение чатов.",
    "names": {
     "title": "Названия чатов",
-    "description": "Именовать каждый чат по его первому сообщению силами агента этого чата. Другого агента для имён выберите в «Дополнительно». Пока имя не сгенерировано, чат показывает первое сообщение.",
+    "description": "Заголовком нового чата становится его первое сообщение. Чтобы автоматически создавать названия чатов, задайте свой сценарий именования в разделе «Дополнительно».",
     "enable": "Называть чаты автоматически",
     "recipe": "Название чата",
     "useChatAgent": "Агент чата",
@@ -2618,7 +2620,12 @@
     "serverUrlLabel": "URL сервера Gitea",
     "saveServerUrl": "Сохранить",
     "tokenNeedsServerUrlMessage": "Задана переменная <tokenEnv>{{tokenEnv}}</tokenEnv>. Укажите ниже URL своего сервера Gitea или задайте <baseUrlEnv>{{baseUrlEnv}}</baseUrlEnv>, чтобы Orca отправляла токен только вашему серверу Gitea.",
-    "configureServerUrlMessage": "Публичные репозитории определяются по адресу удалённого репозитория Git. Для приватных репозиториев задайте <tokenEnv>{{tokenEnv}}</tokenEnv> и укажите ниже URL сервера Gitea или задайте <baseUrlEnv>{{baseUrlEnv}}</baseUrlEnv>."
+    "configureServerUrlMessage": "Публичные репозитории определяются по адресу удалённого репозитория Git. Для приватных репозиториев задайте <tokenEnv>{{tokenEnv}}</tokenEnv> и укажите ниже URL сервера Gitea или задайте <baseUrlEnv>{{baseUrlEnv}}</baseUrlEnv>.",
+    "saveFailed": "Не удалось сохранить URL сервера Gitea.",
+    "envOverrideNotice": "В этом окружении задана переменная <baseUrlEnv>{{baseUrlEnv}}</baseUrlEnv> — она переопределяет URL, сохранённый в настройках.",
+    "remoteHostUnsupported": "Чтобы задать URL сервера Gitea, обновите Orca на этом хосте или задайте переменную <baseUrlEnv>{{baseUrlEnv}}</baseUrlEnv>.",
+    "loadFailed": "Не удалось загрузить сохранённый URL сервера Gitea для этого хоста.",
+    "retryLoad": "Повторить"
    }
   },
   "deleteAccount": {
@@ -2684,6 +2691,7 @@
   },
   "projects": {
    "showCheckouts": "Показать чекауты проекта {{name}}",
+   "scripts": "Скрипты",
    "addToAnotherHost": "Добавить на другой хост…",
    "checkouts": "Чекауты",
    "cancelHostSetup": "Отменить настройку хоста",
@@ -3271,7 +3279,8 @@
       "7d4bc516ee": "Не удалось сменить профиль",
       "f518e89aa5": "Проект уже есть в этом профиле",
       "f03ae7f27b": "Не удалось перенести проект",
-      "signInTimedOut": "Время ожидания входа истекло"
+      "signInTimedOut": "Время ожидания входа истекло",
+      "authStatusFailed": "Не удалось проверить статус входа в аккаунт организации."
      }
     },
     "runtime": {
@@ -4582,8 +4591,7 @@
     "workspaceSection": "Рабочая область",
     "noWorkspaceYet": "Пока нет",
     "issueDescriptionLabel": "Описание задачи",
-    "namedUserUpdatedIssue": "{{name}} обновил задачу · {{time}}",
-    "someoneUpdatedIssue": "Кто-то обновил задачу · {{time}}"
+    "issueUpdated": "Обновлено {{time}}"
    },
    "LinearItemDrawer": {
     "04008e6c46": "Запустить рабочую область",
@@ -6667,10 +6675,14 @@
       "cd9d7b40ff": "Перезапустить сессии {{value0}}",
       "6cd6650b4c": "Перезапустить сессию",
       "25d8bbde69": "Применение сброса…",
-      "e159fc1fd7": "Сбросить сейчас",
-      "972a1ff497": "Сбросить лимиты Codex?",
-      "6d1042aa6f": "Будет использован один сброс лимита Codex для активного аккаунта; подходящие окна расхода обнулятся сразу.",
-      "confirmHostReset": "Это использует один кредит Codex для сброса ставок {{account}} на {{host}} и немедленно сбрасывает любые подходящие окна использования.",
+      "e159fc1fd7": "Сбросить лимит",
+      "retryReset": "Повторить",
+      "retryResetTooltip": "Сброс не завершён. Повторная попытка не спишет ещё один кредит",
+      "useResetTooltip_one": "Будет списан один кредит сброса · доступно: {{count}}",
+      "useResetTooltip_other": "Будет списан один кредит сброса · доступно: {{count}}",
+      "972a1ff497": "Сбросить лимит Codex?",
+      "6d1042aa6f": "Будет списан один кредит сброса Codex, а текущий лимит расхода активного аккаунта сразу обновится.",
+      "confirmHostReset": "Будет списан один кредит сброса Codex, а текущий лимит расхода аккаунта {{account}} на хосте {{host}} сразу обновится.",
       "f077f586db": "Больше не спрашивать",
       "c0e972d726": "Отмена",
       "3bbf140864": "Расход MiniMax",
@@ -6689,6 +6701,37 @@
       "rateLimitResetsUnsupportedWsl_other": "Доступно сбросов: {{count}} · пока без поддержки WSL",
       "rateLimitResetsAvailable_one": "Доступен {{count}} сброс лимита",
       "rateLimitResetsAvailable_other": "Доступно сбросов лимита: {{count}}",
+      "resetClaudeLimitTitle": "Сбросить лимит Claude?",
+      "claudeRetryResetTooltip": "Сброс не завершён. При повторной попытке используется тот же запрос",
+      "claudeUseSingleKindTooltip": "Будет использован один сброс · тип: «{{kind}}» · доступно: {{count}}",
+      "claudeUseMultiKindTooltip_one": "Будет использован один сброс лимита · доступно: {{count}}",
+      "claudeUseMultiKindTooltip_other": "Будет использован один сброс лимита · доступно: {{count}}",
+      "claudeLimitResetsAvailable_one": "Доступен {{count}} сброс лимита",
+      "claudeLimitResetsAvailable_other": "Доступно {{count}} сброса лимита",
+      "claudeResetKindSessionTitle": "Сброс пятичасового лимита",
+      "claudeResetKindWeeklyTitle": "Сброс недельного лимита",
+      "claudeResetKindFableTitle": "Возврат расхода Fable",
+      "claudeResetKindFullTitle": "Полный сброс",
+      "claudeResetKindSession_one": "сброс пятичасового лимита",
+      "claudeResetKindSession_other": "сбросы пятичасового лимита",
+      "claudeResetKindWeekly_one": "сброс недельного лимита",
+      "claudeResetKindWeekly_other": "сбросы недельного лимита",
+      "claudeResetKindFable_one": "возврат расхода Fable",
+      "claudeResetKindFable_other": "возвраты расхода Fable",
+      "claudeResetKindFull_one": "полный сброс",
+      "claudeResetKindFull_other": "полные сбросы",
+      "claudeResetEffectSession": "сразу восстановит пятичасовой лимит аккаунта",
+      "claudeResetEffectWeekly": "сразу восстановит недельный лимит аккаунта",
+      "claudeResetEffectFable": "вернёт в недельный лимит аккаунта то, что израсходовала Fable",
+      "claudeResetEffectFull": "сразу восстановит пятичасовой и недельный лимиты аккаунта",
+      "claudeResetOptionLeft": "Осталось: {{count}}",
+      "claudeResetOptionLeftUntil": "Осталось: {{count}} · используйте до {{date}}",
+      "claudeConfirmHostReset": "Для аккаунта {{account}} на хосте {{host}} будет использован один сброс типа «{{kind}}». Это {{effect}}.",
+      "claudeConfirmHostResetCount": "Для аккаунта {{account}} на хосте {{host}} будет использован один сброс типа «{{kind}}» (доступно: {{count}}). Это {{effect}}.",
+      "claudeConfirmAccountReset": "Для аккаунта {{account}} будет использован один сброс типа «{{kind}}». Это {{effect}}.",
+      "claudeConfirmAccountResetCount": "Для аккаунта {{account}} будет использован один сброс типа «{{kind}}» (доступно: {{count}}). Это {{effect}}.",
+      "claudeConfirmActiveReset": "Для активного аккаунта будет использован один сброс типа «{{kind}}». Это {{effect}}.",
+      "claudeConfirmActiveResetCount": "Для активного аккаунта будет использован один сброс типа «{{kind}}» (доступно: {{count}}). Это {{effect}}.",
       "signedOutAccounts": "Выполнен выход",
       "addAnotherAccount": "Добавить ещё аккаунт…",
       "staleCodexSessions_one": "{{count}} сессия Codex всё ещё на старом аккаунте.",
@@ -6699,8 +6742,25 @@
       "deepseekUsageMenu": "Баланс DeepSeek",
       "copilotUsageMenu": "Расход Copilot",
       "staleCodexSessions": "Сессий Codex всё ещё на старом аккаунте: {{count}}.",
+      "claudeResetKindSession": "сбросы пятичасового лимита",
+      "claudeResetKindWeekly": "сбросы недельного лимита",
+      "claudeResetKindFable": "возвраты расхода Fable",
+      "claudeResetKindFull": "полные сбросы",
+      "claudeUseMultiKindTooltip": "Будет использован один сброс лимита · доступно: {{count}}",
+      "claudeLimitResetsAvailable": "Доступно сбросов лимита: {{count}}",
+      "useResetTooltip": "Будет списан один кредит сброса · доступно: {{count}}",
       "rateLimitResetsUnsupportedWsl": "Доступно сбросов: {{count}} · пока без поддержки WSL",
-      "rateLimitResetsAvailable": "Доступно сбросов лимита: {{count}}"
+      "rateLimitResetsAvailable": "Доступно сбросов лимита: {{count}}",
+      "claudeLimitResetsAvailable_few": "Доступно {{count}} сброса лимита",
+      "claudeLimitResetsAvailable_many": "Доступно {{count}} сбросов лимита",
+      "claudeResetKindFable_few": "возвраты расхода Fable",
+      "claudeResetKindFable_many": "возвраты расхода Fable",
+      "claudeResetKindFull_few": "полные сбросы",
+      "claudeResetKindFull_many": "полные сбросы",
+      "claudeResetKindSession_few": "сбросы пятичасового лимита",
+      "claudeResetKindSession_many": "сбросы пятичасового лимита",
+      "claudeResetKindWeekly_few": "сбросы недельного лимита",
+      "claudeResetKindWeekly_many": "сбросы недельного лимита"
      },
      "StatusBarUsageEmptyCta": {
       "828c764a79": "Подключить аккаунт",
@@ -6967,7 +7027,9 @@
       "notChecked": "Не проверено",
       "modelWeeklyLimit": "Недельный лимит {{model}}: {{usage}}",
       "resetsIn": "Сброс через {{duration}}",
-      "resetsNow": "Сброс сейчас"
+      "resetsNow": "Сброс сейчас",
+      "refreshProvider": "Обновить данные о расходе {{provider}}",
+      "refreshing": "Обновление…"
      },
      "RemoteServerUpdateStatusSegment": {
       "updating": "Обновление {{value0}}/{{value1}}",
@@ -13486,7 +13548,9 @@
      "remoteServerRateLimit": "Бюджет API {{value0}} читается через CLI на этом удалённом сервере. Бюджет другого хоста смотрите в меню «Хост» наверху настроек.",
      "localRateLimit": "Бюджет API {{value0}} читается через CLI на этом настольном клиенте. Бюджет сервера смотрите в меню «Хост» наверху настроек.",
      "remoteServerCredentialsDefaultHost": "Этот удалённый сервер хранит учётные данные провайдера и проверяет его аккаунты. Чтобы использовать другой хост, измените хост по умолчанию в разделе «Настройки → Удалённые серверы Orca».",
-     "localCredentialsDefaultHost": "Этот настольный клиент хранит учётные данные провайдера и проверяет его аккаунты. Чтобы использовать сервер, измените хост по умолчанию в разделе «Настройки → Удалённые серверы Orca»."
+     "localCredentialsDefaultHost": "Этот настольный клиент хранит учётные данные провайдера и проверяет его аккаунты. Чтобы использовать сервер, измените хост по умолчанию в разделе «Настройки → Удалённые серверы Orca».",
+     "remoteServerIntegration": "Аккаунт хранится на этом удалённом сервере, и изменения применяются там же. Чтобы выбрать другой хост, откройте меню «Хост» вверху настроек.",
+     "localIntegration": "Аккаунт хранится в этом настольном клиенте. Чтобы посмотреть аккаунт на сервере, выберите сервер в меню «Хост» вверху настроек."
     },
     "settingOwnership": {
      "clientDefault": "По умолчанию для клиента",
@@ -16960,7 +17024,8 @@
      "manageSettings": {
       "discardTitle": "Отбросить несохранённые изменения?",
       "discardForProjectsDescription": "При открытии настроек проектов эта форма закроется, а несохранённые изменения будут потеряны.",
-      "discardForHostsDescription": "При открытии настроек хостов эта форма закроется, а несохранённые изменения будут потеряны."
+      "discardForHostsDescription": "При открытии настроек хостов эта форма закроется, а несохранённые изменения будут потеряны.",
+      "discardGenericDescription": "Если закрыть эту форму, несохранённые изменения будут потеряны."
      },
      "SetProjectLocationDialog": {
       "title": "Указать расположение проекта",
@@ -20934,7 +20999,10 @@
     "orgSwitchTitle": "Переключитесь на разрешённую организацию",
     "orgSwitchDescription": "Текущая организация не разрешена на этом устройстве. Чтобы продолжить, переключитесь на разрешённую организацию.",
     "switchToNamedOrg": "Переключиться на «{{org}}»",
-    "switchOrg": "Сменить организацию"
+    "switchOrg": "Сменить организацию",
+    "statusErrorTitle": "Не удалось проверить доступ к организации",
+    "statusErrorDescription": "Orca не смогла проверить статус входа в аккаунт организации. Повторите попытку, чтобы продолжить.",
+    "retryStatusCheck": "Повторить"
    }
   },
   "i18n": {
@@ -21267,7 +21335,7 @@
     "botToolsNeedStatusHooks": "Ботам {{agent}} нужны крюки статуса Агента: именно так действуют инструменты бота. Включите их для {{agent}} в Настройки → Агенты, затем начните новый чат.",
     "botToolsGatewayOutdated": "Шлюз {{agent}} по-прежнему запускает старую копию плагина Orca, поэтому инструменты этого бота не могут выступать в качестве бота. Запустите `hermes gateway stop`, а затем запустите новый чат.",
     "launchPreparationFailed": "Orca не смогла подготовить {{agent}} к запуску на компьютере, где работает этот чат.",
-    "conversationOpenElsewhere": "Codex всё ещё держит этот диалог открытым. Повторите попытку чуть позже или закройте другие терминалы Codex.",
+    "conversationOpenElsewhere": "Этот диалог открыт в другом окне, терминале или чате Codex. Закройте его там и повторите попытку.",
     "conversationOpenInTerminal": "{{agent}} уже работает с этим диалогом в другом терминале. Завершите там {{agent}} или закройте тот терминал, чтобы продолжить здесь.",
     "chooseClaudeAccount": "Выберите или добавьте аккаунт в настройках «Аккаунты Claude».",
     "chooseClaudeAccountThenRunCommand": "Выберите или добавьте аккаунт в настройках «Аккаунты Claude», затем запустите /{{command}} ещё раз.",
@@ -21519,6 +21587,7 @@
     "autoReviewApproveHint": "Агент {{agent}} может повторить это же действие один раз. Повторная попытка тоже пройдёт ревью.",
     "truncatedResponse": "Ответ провайдера обрезан (исходный размер: {{bytes}} байт).",
     "accountSwitch": "Текущий ход завершится на {{from}}. Следующее сообщение будет отправлено через {{to}}.",
+    "antigravityNativeAccountChanged": "Аккаунт Antigravity в приложении изменился. Перед запуском agy снова выберите аккаунт в разделе «Аккаунты».",
     "accountNotMoved": "Не удалось перевести этот чат на {{to}}: {{reason}}",
     "permissionNextMessage": "Режим «{{mode}}» вступит в силу со следующего сообщения. Остановите текущий ответ, чтобы применить его сейчас.",
     "permissionOwnNextMessage": "Настройки {{agent}} вступят в силу со следующего сообщения. Остановите текущий ответ, чтобы применить их сейчас.",
@@ -22773,7 +22842,7 @@
     "account": "Аккаунт, которым пользуется этот чат",
     "retry": "Повторить",
     "resetFailed": "Не удалось сбросить лимиты Codex. Повторите попытку.",
-    "confirmReset": "Списывает один кредит сброса лимитов Codex у {{account}} и немедленно сбрасывает все подходящие окна расхода.",
+    "confirmReset": "Будет списан один кредит сброса Codex, а текущий лимит расхода аккаунта {{account}} сразу обновится.",
     "sharedAccount": "Текущий общий аккаунт",
     "outcome": {
      "reset": "Лимиты Codex сброшены.",
@@ -23265,7 +23334,6 @@
     "replyingToYouName": "Ответ на <name>ваше сообщение</name>"
    },
    "harnessSwitch": {
-    "switchTo": "Переключитесь на {{agent}}",
     "pendingNextTurn": "На следующее сообщение ответит агент {{agent}}"
    },
    "sharedHeld": {
@@ -23310,6 +23378,7 @@
     "clear": "Очистить",
     "close": "Закрыть",
     "closeEditor": "Закрыть редактор",
+    "controls": "Управление изображением",
     "copied": "Скопировано как PNG",
     "copy": "Копировать изображение",
     "discard": "Отменить изменения",
@@ -23344,9 +23413,7 @@
     "stepBlocked": "Чтобы переключаться между изображениями, закройте редактор или удалите заметки",
     "title": "Заметки",
     "undo": "Отменить",
-    "zoom": "Масштаб",
     "zoomIn": "Увеличить",
-    "zoomOut": "Уменьшить",
     "annotateTooLarge": "Изображение слишком большое для заметок (более 33 мегапикселей).",
     "imageNotReady": "Изображение ещё не готово.",
     "closeNoMessageBox": "Нет поля ввода, куда можно добавить заметки.",
@@ -24811,6 +24878,19 @@
     "sentNotesStillListed": "Заметки отправлены, но всё ещё отображаются в списке.",
     "removeSentNotes": "Убрать"
    }
+  },
+  "integrations": {
+   "linear": {
+    "disconnectFailed": "Не удалось отключить Linear.",
+    "updateHostToChange": "Обновите Orca на хосте {{host}}, чтобы изменить доступ к Linear отсюда.",
+    "hostUnreachable": "Не удалось получить сведения о доступе к Linear с хоста {{host}}. Данные этого компьютера не подставляются."
+   },
+   "jira": {
+    "disconnectFailed": "Не удалось отключить Jira.",
+    "updateHostToChange": "Обновите Orca на хосте {{host}}, чтобы изменить доступ к Jira отсюда.",
+    "hostUnreachable": "Не удалось получить сведения о доступе к Jira с хоста {{host}}. Данные этого компьютера не подставляются."
+   },
+   "statusUnavailable": "Недоступно"
   }
  },
  "dashboardPopout": {
@@ -26251,6 +26331,10 @@
   "automaticSwitch": {
    "saveFailed": "Не удалось сохранить настройку автоматического переключения аккаунтов",
    "title": "Переключать аккаунты автоматически"
+  },
+  "pause": {
+   "pause": "Исключить аккаунт из автоматического переключения",
+   "resume": "Вернуть аккаунт в автоматическое переключение"
   }
  },
  "fileSearch": {
@@ -26290,6 +26374,22 @@
    "runOnce": "Запустить один раз",
    "alwaysTrust": "Всегда доверять",
    "alwaysTrustScope": "Если выбрать «Всегда доверять», будущие версии <code>orca.yaml</code> в <repo/> будут выполняться без подтверждения."
+  },
+  "archiveWarning": {
+   "failedExited": "Скрипт архивации завершился с ошибкой до удаления (exit {{exitCode}}).",
+   "failedHowToRun": "Удаление всё равно продолжилось. Запустите скрипт архивации вручную из репозитория или проверьте настройки проекта в разделе «Хуки».",
+   "failedToStart": "Скрипт архивации не удалось запустить или завершить до удаления.",
+   "manualHowToRun": "Запустите скрипт архивации вручную из репозитория или проверьте настройки проекта в разделе «Хуки».",
+   "checkoutMissing": "Скрипт архивации не выполнен, поскольку чекаут worktree уже отсутствовал.",
+   "checkoutMissingHowToRun": "Если очистка ещё нужна, запустите скрипт архивации вручную из репозитория.",
+   "hostUnsupported": "Скрипт архивации не выполнен. Для запуска таких скриптов нужно обновить Orca на хосте рабочей области.",
+   "hostUnsupportedHowToRun": "Обновите Orca на хосте рабочей области или запустите скрипт архивации вручную из репозитория.",
+   "unapproved": "Скрипт архивации не выполнен, поскольку файл orca.yaml не одобрен.",
+   "reviewHowToRun": "Проверьте файл в разделе «Хуки» настроек проекта или запустите скрипт архивации вручную из репозитория.",
+   "trustCheckFailed": "Скрипт архивации не выполнен. Orca не смогла до удаления проверить, доверяете ли вы файлу orca.yaml.",
+   "undecided": "Скрипт архивации не выполнен, поскольку подтверждение хука не завершилось до удаления.",
+   "notAttempted": "При удалении скрипт архивации не запускался.",
+   "openSettings": "Настройки проекта"
   },
   "nestedRemoval": {
    "refreshFailed": "Не удалось обновить список рабочих областей",
@@ -26530,17 +26630,7 @@
    "addEmoji": "Добавить эмодзи",
    "addEmojiTooltip": "Добавить эмодзи (или введите :)",
    "noEmojiFound": "Эмодзи не найдены",
-   "labels": "Метки: {{labels}}",
-   "peek": {
-    "closed": "закрыт",
-    "open": "открыт",
-    "merged": "влит",
-    "draft": "черновик",
-    "failing": "падает",
-    "running": "работает",
-    "cancelled": "отменено",
-    "passing": "проходит"
-   }
+   "labels": "Метки: {{labels}}"
   },
   "attachments": {
    "updateRuntime": "Обновите удалённую среду выполнения, чтобы менять связи рабочей области",
@@ -27657,9 +27747,11 @@
     "viewIssues_other": "Показаны первые задачи вида: {{count}}. Воспользуйтесь поиском или откройте Linear, чтобы увидеть все.",
     "issues_one": "Показана первая {{count}} задача. Воспользуйтесь поиском или откройте Linear, чтобы увидеть все.",
     "issues_other": "Показаны первые задачи: {{count}}. Воспользуйтесь поиском или откройте Linear, чтобы увидеть все."
-   }
+   },
+   "hostKeyStorage": "Этот ключ хранится на хосте {{host}}."
   },
   "jira": {
+   "hostTokenStorage": "Этот токен хранится на хосте {{host}}.",
    "remoteTokenStorage": "Ваш токен отправляется на выбранную удалённую среду выполнения и хранится там с поддерживаемым ею шифрованием.",
    "localTokenStorage": "Ваш токен хранится локально и шифруется, если локальное хранилище среды выполнения это поддерживает.",
    "connectionFailed": "Не удалось подключиться"
@@ -27784,7 +27876,10 @@
   "composedChoicesNote": "Выбор глубины и скорости {{agent}} включается в аргумент модели.",
   "searchAgentModels": "Поиск моделей {{agent}}…",
   "searchAllModelsAndAgents": "Поиск по всем моделям и агентам",
+  "searchAllModelsAndAgentsEllipsis": "Поиск по всем моделям и агентам…",
   "searchAllModelsAndAgentsPlaceholder": "Поиск по всем агентам и моделям…",
+  "clearSearch": "Очистить поиск",
+  "legacyTag": "Устаревшие",
   "moreModelsWithCount": "Другие модели ({{total}})",
   "select": "Выбор агента",
   "promptPlaceholder": "Добавьте промпт (необязательно): / — навыки, @ — файлы",
@@ -28323,11 +28418,12 @@
    "openIn": "Открыть в…",
    "regularBrowser": "Обычный браузер на этом компьютере",
    "regularSignIn": "Вход в {{service}} через обычный браузер.",
-   "defaultBrowser": "По умолчанию",
    "localOrcaBrowser": "Браузер Orca на этом компьютере",
    "localOrcaSignIn": "Вход в {{service}} через Orca на этом компьютере.",
    "pairedOrcaBrowser": "Браузер Orca на {{host}}",
-   "pairedOrcaSignIn": "Вход в {{service}} через Orca на хосте {{host}}."
+   "pairedOrcaSignIn": "Вход в {{service}} через Orca на хосте {{host}}.",
+   "copyLink": "Копировать ссылку",
+   "copyLinkDetail": "Откройте ссылку в другом браузере или на другом устройстве."
   },
   "row": {
    "deleteTitle": "Удалить «{{name}}»?",
@@ -28576,7 +28672,9 @@
     "accessPasted": "Это токен доступа. Копируйте обновленный токен, тот, что рядом с ним.",
     "openSettings": "Открытые настройки приложения Slack",
     "generate": "Создайте токен для этого рабочей области",
-    "copyRefresh": "Копировать Refresh Token"
+    "copyRefresh": "Копировать Refresh Token",
+    "linkCopied": "Ссылка на настройки приложения Slack скопирована",
+    "copyFailed": "Не удалось скопировать {{url}}"
    },
    "workspaces": {
     "otherTeam": "Этот токен для другого рабочей области. Orca сохраняет его для этого рабочей области.",
@@ -28675,10 +28773,9 @@
     "note": "Зарегистрируйтесь в Slack как вы сами; Orca Cloud передаст одобрение {{host}}.",
     "noteUntilHere": "Работает один раз, пока {{time}}. Зарегистрируйтесь в Slack как вы там.",
     "noteHere": "Зарегистрируйтесь в Slack как вы сами.",
-    "openOn": "Открыть Slack на {{host}}",
-    "otherDevice": "Утвердить на другом устройстве",
     "linkLabel": "Ссылка на официальное утверждение Slack",
-    "copied": "Скопировано"
+    "copied": "Скопировано",
+    "copyFailed": "Не удалось скопировать ссылку. Скопируйте её из поля."
    },
    "connect": {
     "linked": "Slack привязан."
@@ -29358,6 +29455,7 @@
    "resultsToThread": "Результаты в потоке события",
    "resultsNowhere": "Результаты не отправлены",
    "resultsToPlace": "Производитель: {{place}}",
+   "startsAutomation": "«{{automation}}» · {{results}}",
    "hostOffline": "Компьютер {{bot}} отключен",
    "hostNeedsUpdate": "Orca нуждается в обновлении, прежде чем {{bot}} сможет сделать это.",
    "errors": {
@@ -31468,6 +31566,7 @@
     "pick": "Исполнитель: {{name}}",
     "paused": "Приостановлено"
    },
+   "commentTextLimit": "Максимальная длина комментария — {{max}} символов. Сократите его и повторите попытку.",
    "selected_one": "Выбрано: {{count}}",
    "selected_few": "Выбрано: {{count}}",
    "selected_many": "Выбрано: {{count}}",
@@ -31670,7 +31769,8 @@
     "denied": "Доступ не был разрешен.",
     "expired": "Срок регистрации истек, попробуй еще раз.",
     "couldNotSignIn": "Не смог войти, попробуйте еще раз."
-   }
+   },
+   "lostLogin": "Нет сохранённых данных для входа или ключа"
   },
   "teamShare": {
    "addLabel": "Добавить людей",
@@ -32093,7 +32193,10 @@
   "cliOnHost": "{{cli}} на хосте {{host}}",
   "unreadAfterUpdate": "После обновления Orca не смогла определить версию {{location}}.",
   "readsVersion": "Orca определяет версию {{version}} для {{agent}} по {{location}}.",
-  "readsBehindLatest": "Orca определяет версию {{version}} для {{agent}} по {{location}}. Последняя версия — {{latest}}."
+  "readsBehindLatest": "Orca определяет версию {{version}} для {{agent}} по {{location}}. Последняя версия — {{latest}}.",
+  "openInstructions": "Открыть инструкции по обновлению",
+  "open": "Открыть",
+  "updateInstructions": "Инструкции по обновлению:"
  },
  "backgroundWorkerPaused": {
   "title": "Некоторая фоновая работа приостановилась после многократного сбоя",

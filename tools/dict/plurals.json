@@ -3113,5 +3113,65 @@
     "few": "Не привязаны {{count}} обязательных секрета",
     "many": "Не привязано {{count}} обязательных секретов",
     "other": "Не привязаны {{count}} обязательных секрета"
+  },
+  "auto.components.status.bar.StatusBar.claudeLimitResetsAvailable": {
+    "one": "Доступен {{count}} сброс лимита",
+    "few": "Доступно {{count}} сброса лимита",
+    "many": "Доступно {{count}} сбросов лимита",
+    "other": "Доступно {{count}} сброса лимита"
+  },
+  "auto.components.status.bar.StatusBar.claudeResetKindFable": {
+    "one": "возврат расхода Fable",
+    "few": "возвраты расхода Fable",
+    "many": "возвраты расхода Fable",
+    "other": "возвраты расхода Fable"
+  },
+  "auto.components.status.bar.StatusBar.claudeResetKindFull": {
+    "one": "полный сброс",
+    "few": "полные сбросы",
+    "many": "полные сбросы",
+    "other": "полные сбросы"
+  },
+  "auto.components.status.bar.StatusBar.claudeResetKindSession": {
+    "one": "сброс пятичасового лимита",
+    "few": "сбросы пятичасового лимита",
+    "many": "сбросы пятичасового лимита",
+    "other": "сбросы пятичасового лимита"
+  },
+  "auto.components.status.bar.StatusBar.claudeResetKindWeekly": {
+    "one": "сброс недельного лимита",
+    "few": "сбросы недельного лимита",
+    "many": "сбросы недельного лимита",
+    "other": "сбросы недельного лимита"
+  },
+  "auto.components.status.bar.StatusBar.claudeResetOptionLeft": {
+    "one": "Осталось: {{count}}",
+    "few": "Осталось: {{count}}",
+    "many": "Осталось: {{count}}",
+    "other": "Осталось: {{count}}"
+  },
+  "auto.components.status.bar.StatusBar.claudeResetOptionLeftUntil": {
+    "one": "Осталось: {{count}} · используйте до {{date}}",
+    "few": "Осталось: {{count}} · используйте до {{date}}",
+    "many": "Осталось: {{count}} · используйте до {{date}}",
+    "other": "Осталось: {{count}} · используйте до {{date}}"
+  },
+  "auto.components.status.bar.StatusBar.claudeUseMultiKindTooltip": {
+    "one": "Будет использован один сброс лимита · доступно: {{count}}",
+    "few": "Будет использован один сброс лимита · доступно: {{count}}",
+    "many": "Будет использован один сброс лимита · доступно: {{count}}",
+    "other": "Будет использован один сброс лимита · доступно: {{count}}"
+  },
+  "auto.components.status.bar.StatusBar.claudeUseSingleKindTooltip": {
+    "one": "Будет использован один сброс · тип: «{{kind}}» · доступно: {{count}}",
+    "few": "Будет использован один сброс · тип: «{{kind}}» · доступно: {{count}}",
+    "many": "Будет использован один сброс · тип: «{{kind}}» · доступно: {{count}}",
+    "other": "Будет использован один сброс · тип: «{{kind}}» · доступно: {{count}}"
+  },
+  "auto.components.status.bar.StatusBar.useResetTooltip": {
+    "one": "Будет списан один кредит сброса · доступно: {{count}}",
+    "few": "Будет списан один кредит сброса · доступно: {{count}}",
+    "many": "Будет списан один кредит сброса · доступно: {{count}}",
+    "other": "Будет списан один кредит сброса · доступно: {{count}}"
   }
 }
