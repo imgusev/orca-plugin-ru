@@ -337,6 +337,8 @@ bots.items.selected
 bots.items.stale.reason
 bots.items.view.moreLinks
 bots.items.wait.titleMany
+bots.panel.contextEnvCount
+bots.panel.projectRepoCount
 bots.panel.working
 bots.row.waitingCount
 bots.settingsPage.toolsFrom

@@ -1456,6 +1456,7 @@
    "modelListFallback": "Встроенный список. Orca не смогла получить список моделей с этого хоста.",
    "chatUnavailableOnWindows": "Чат {{value0}} пока недоступен на Windows, поэтому {{value0}} открывается в терминале на этом хосте. Чаты на хосте с macOS или Linux продолжают работать.",
    "undetectedCommandHint": "Если CLI {{agent}} установлен вне PATH, укажите полный путь к его исполняемому файлу на этом хосте.",
+   "chatCommandTerminalOnly": "Настройка «Команда» действует только при запуске агента {{agent}} в CLI. В чатах агент {{agent}} запускается командой {{command}}.",
    "agentActions": "Действия {{agent}}",
    "showAgentDetails": "Показать сведения о {{agent}}",
    "hideAgentDetails": "Скрыть сведения о {{agent}}",
@@ -1919,6 +1920,7 @@
     "hostMcp": "Ваши серверы MCP",
     "hostMcpAndMore": "Ваши серверы MCP, {{rest}}",
     "hostMcpOffForAgent": "Все серверы MCP на хосте отключены для {{agent}}",
+    "hostMcpHostDefault": "Используются настройки MCP-серверов рабочей области этого хоста",
     "hostMcpWorkspaceOnly": "Серверы MCP на хосте доступны только в отдельных рабочих областях",
     "hostMcpManage": "Управление"
    },
@@ -2692,10 +2694,7 @@
   "projects": {
    "showCheckouts": "Показать чекауты проекта {{name}}",
    "scripts": "Скрипты",
-   "addToAnotherHost": "Добавить на другой хост…",
-   "checkouts": "Чекауты",
-   "cancelHostSetup": "Отменить настройку хоста",
-   "removeCheckout": "Удалить чекаут {{path}}"
+   "overviewDescription": "Выберите проект, чтобы настроить его репозитории, секреты, хуки и параметры рабочих областей по умолчанию."
   },
   "project": {
    "header": {
@@ -10993,45 +10992,20 @@
      "removeProjectCheckout": "Удалить этот checkout из Orca. Другие checkout этого проекта останутся.",
      "ee5a290616": "Открыто как папка. Функции Git для этой рабочей области недоступны.",
      "323debba71": "Тип:",
-     "hostSetupStateReady": "Готово",
-     "hostSetupStateNotSetUp": "Не настроено",
-     "hostSetupStateSettingUp": "Настройка",
-     "hostSetupStateError": "Ошибка",
-     "hostSetupStateUnsupported": "Не поддерживается",
-     "removeSetup": "Убрать",
      "hostSetupBlockedVersion": "Версия сервера Orca несовместима",
      "hostSetupMissingCapability": "Обновите Orca на этом хосте, чтобы настраивать проекты",
-     "hostSetupConnectionRequired": "Подключите этот хост, прежде чем импортировать или клонировать проект",
      "cloneUrlPlaceholder": "URL репозитория",
      "setupKindGit": "Git-репозиторий",
      "setupKindFolder": "Папка",
      "settingUpHost": "Импорт...",
-     "addingProject": "Добавление...",
-     "setupHost": "Добавить проект",
      "cloningHost": "Клонирование...",
      "cloneHost": "Клонировать",
-     "creatingPendingSetup": "Добавление...",
      "499a437335": "Идентификация",
      "hostSetupCheckingCapability": "Проверка возможностей хоста",
-     "addProjectHost": "Добавить проект на хост",
-     "addProjectHostHelp": "Выберите, где ещё должен быть доступен этот проект.",
-     "closeHostSetup": "Закрыть",
-     "setupHostLabel": "Хост",
-     "browseFolder": "Выбрать папку",
-     "browseFolderHelp": "Использовать существующий checkout или папку на этом хосте.",
-     "otherWaysToAdd": "Другие способы добавить",
      "cloneFromUrl": "Клонировать по URL",
-     "cloneFromUrlHelp": "Клонировать этот репозиторий на выбранный хост.",
-     "addPlannedHost": "Добавить заготовку хоста",
-     "addPlannedHostHelp": "Запомнить хост и закончить добавление проекта позже.",
      "existingFolder": "Существующая папка",
-     "addPlannedHostToHost": "Добавить {{host}}",
-     "addPlannedHostConfirm": "Это лишь запоминает, что проект должен быть доступен на этом хосте. Папку можно добавить или склонировать позже.",
      "projectRuntimeDescription": "Выберите, где выполняется проект: в Windows или в WSL.",
-     "hostStateDisconnected": "Отключено",
-     "hostStateUnknown": "Неизвестно",
      "nestedHostLabel": "{{value0}} через {{value1}}",
-     "hostStateWorkspaceWindowClosed": "Окно рабочей области закрыто",
      "externalWorktrees": "Внешние worktree",
      "externalWorktreesDescription": "Переопределите для этого проекта, показывать ли worktree, созданные вне Orca.",
      "externalWorktreesInherited": "Используется глобальное: {{value0}}",
@@ -12414,13 +12388,6 @@
        "notifications": "уведомления",
        "agents": "агенты",
        "bots": "боты"
-      },
-      "rustTerminalHost": {
-       "title": "Хост терминалов на Rust",
-       "description": "Запускает новые терминалы через нативный хост PTY на Rust вместо node-pty. Настройка применяется к терминалам, запущенным после её изменения. Открытые терминалы продолжат работать.",
-       "terminal": "терминал",
-       "host": "хост",
-       "shell": "оболочка"
       }
      }
     },
@@ -15137,12 +15104,15 @@
      "keyStored": "Ключ API сохранён",
      "keyStoredHelp": "Ключ хранится локально и отправляется только на api.deepseek.com для проверки баланса. Он имеет приоритет над DEEPSEEK_API_KEY.",
      "keyStoredOnHostHelp": "Ключ хранится на хосте {{host}} и отправляется с него только на api.deepseek.com для проверки баланса. Он имеет приоритет над DEEPSEEK_API_KEY.",
+     "keyStoredOnHostHelpNoName": "Ключ хранится на удалённом сервере и отправляется с него только на api.deepseek.com для проверки баланса. Сохранённый ключ имеет приоритет над DEEPSEEK_API_KEY.",
      "usingEnv": "Используется DEEPSEEK_API_KEY из переменных окружения",
      "usingEnvHelp": "Orca читает DEEPSEEK_API_KEY из переменных окружения этого компьютера. Чтобы использовать другой ключ, сохраните его ниже.",
      "usingEnvOnHostHelp": "Orca читает DEEPSEEK_API_KEY из переменных окружения хоста {{host}}. Чтобы использовать другой ключ, сохраните его ниже.",
+     "usingEnvOnHostHelpNoName": "Orca читает DEEPSEEK_API_KEY из окружения удалённого сервера. Сохраните ключ ниже, чтобы использовать его вместо значения переменной.",
      "notConfigured": "Ключ DeepSeek API не привязан",
      "notConfiguredHelp": "Сохраните ключ DeepSeek API ниже или задайте переменную окружения DEEPSEEK_API_KEY.",
      "notConfiguredOnHostHelp": "Сохраните ключ DeepSeek API ниже или задайте DEEPSEEK_API_KEY на хосте {{host}}.",
+     "notConfiguredOnHostHelpNoName": "Сохраните ключ DeepSeek API ниже или задайте DEEPSEEK_API_KEY на удалённом сервере.",
      "refreshBalance": "Обновить баланс",
      "hostOnly": "Измените ключ DeepSeek API в настольном приложении на компьютере, где работает Orca.",
      "keyTitle": "API-ключ",
@@ -21423,7 +21393,8 @@
     "thenSendAgain": "Затем отправьте сообщение ещё раз.",
     "runCommandWhenDone": "Выполните /{{command}}, когда работа завершится.",
     "commandAfterAnswer": "Ответьте на вопрос агента или запрос разрешения, затем выполните /{{command}}.",
-    "attachmentsExpired": "{{names}} истекли."
+    "attachmentsExpired": "{{names}} истекли.",
+    "permissionCheckUnavailable": "Не удалось проверить разрешения на использование инструментов агента {{agent}}. Некоторые действия не выполнены. Можно продолжить в этом чате."
    },
    "writeNotice": {
     "notDoneReadHistory": "Не удалось загрузить историю этого чата.",
@@ -21592,6 +21563,7 @@
     "permissionNextMessage": "Режим «{{mode}}» вступит в силу со следующего сообщения. Остановите текущий ответ, чтобы применить его сейчас.",
     "permissionOwnNextMessage": "Настройки {{agent}} вступят в силу со следующего сообщения. Остановите текущий ответ, чтобы применить их сейчас.",
     "modelFallback": "Claude сменила модель: {{from}} → {{to}}.",
+    "codexModelRerouted": "Codex сменил модель: {{from}} → {{to}}.",
     "forkedFrom": "Ответвлено от",
     "forkedFromUnknown": "Ответвление другого чата",
     "antigravityOutdated": "Версия Antigravity CLI ниже 1.5.15. Когда в чате нет активности, фоновый субагент может остановиться, а завершённая фоновая команда может отобразиться только после вашего следующего сообщения. Выполните «agy update», затем начните новый чат.",
@@ -21647,6 +21619,9 @@
     "skillScopePersonal": "Личное",
     "skillScopeBuiltIn": "Встроенный",
     "skillScopePlugin": "Плагин",
+    "mcpSkillConnecting": "Подключение… Навыки появятся, когда сервер будет готов.",
+    "mcpSkillNeedsSignIn": "Требуется вход. Войдите через /mcp, чтобы использовать навыки этого сервера.",
+    "mcpSkillSignInNotShared": "Чат не может проверить навыки на этом сервере. Данные для входа доступны только Claude Code.",
     "localAttachmentUnsupported": "В удалённых сессиях локальные вложения недоступны.",
     "attachFailed": "Не удалось прикрепить {{files}}.",
     "attachFailedBecause": "Не удалось прикрепить {{files}}. {{reason}}",
@@ -21874,6 +21849,7 @@
     "working": "Работаю…",
     "stopping": "Остановка…",
     "waitingFor": "Ожидание {{agent}}…",
+    "sendingTo": "Отправка агенту {{agent}}…",
     "queueAfterStop": "Добавить сообщение в очередь для выполнения после остановки",
     "sendAfterStop": "Отправить сообщение для выполнения после остановки",
     "thinking": "Размышляет",
@@ -23468,7 +23444,10 @@
     },
     "chatRename": {
      "empty": "Название чата не может быть пустым",
-     "failed": "Не удалось переименовать этот чат"
+     "failed": "Не удалось переименовать этот чат",
+     "hostUnreachable": "Orca не смогла проверить, может ли хост этого чата сохранять названия. Повторите попытку после подключения.",
+     "windowOnly": "Название изменено только в этом окне",
+     "windowOnlyUnavailable": "В других окнах и на других устройствах останется прежнее название чата. Этот хост не поддерживает сохранение названий или версии Orca несовместимы."
     }
    }
   },
@@ -24191,6 +24170,10 @@
    },
    "advanced": {
     "localOnlyNotice": "Низкоуровневые настройки совместимости для устранения неполадок. Они сохраняются на этом компьютере отдельно от настроек на {{host}}."
+   },
+   "mobile": {
+    "localOnlyNotice": "Управляйте терминалами и агентами с телефона. Настройки действуют только на этом компьютере и не применяются к {{host}}.",
+    "pairingLocalOnlyNotice": "Этот QR-код предназначен только для сопряжения с этим компьютером и не подходит для {{host}}."
    },
    "repositoryHooks": {
     "availableEnvVars": "Доступные переменные окружения"
@@ -26359,7 +26342,13 @@
   "moreBranchActions": "Другие варианты удаления веток",
   "alwaysForceDeleteBranches": "Всегда удалять сохраняемые ветки",
   "alwaysForceDeleteBranchesDescription": "Действует на ветки, сохраняемые после будущих удалений рабочих областей.",
-  "preservedBranchDescription": "Git не смог безопасно удалить ветку."
+  "preservedBranchDescription": "Git не смог безопасно удалить ветку.",
+  "detachedCommitsWorkspaceTitle": "Рабочая область удалена, коммиты сохранены",
+  "detachedCommitsWorktreeTitle": "Worktree удалён, коммиты сохранены",
+  "detachedCommitsDescription": "Неотправленные коммиты сохранены в этой новой ветке.",
+  "detachedCommitsNotSavedTitle": "Рабочая область удалена, коммиты не сохранены",
+  "detachedCommitsNotSavedDescription": "Orca не смогла сохранить неотправленные коммиты в ветке. Чтобы восстановить их, выполните {{command}}",
+  "copyCommitId": "Копировать идентификатор коммита"
  },
  "worktree": {
   "setupTrust": {
@@ -28468,6 +28457,13 @@
    "title": "Новый бот",
    "name": "Название",
    "namePlaceholder": "Назовите бота",
+   "linkProject": "Привязать к проекту",
+   "removeProject": "Убрать проект",
+   "searchProjects": "Поиск проектов…",
+   "noProjectsMatch": "Подходящих проектов нет",
+   "projectStandalone": "Без проекта (отдельный бот)",
+   "addProject": "Добавить проект…",
+   "manageProjects": "Управление проектами",
    "picture": "Изображение",
    "previousPicture": "Предыдущее изображение",
    "nextPicture": "Следующее изображение",
@@ -29160,14 +29156,12 @@
     "many": "{{bots}} ответ на GitHub сейчас. Они останавливаются, пока вы снова не зарегистрируетесь как @{{login}}."
    },
    "pill": {
-    "on": "<name/> находится на GitHub",
     "saved": "GitHub сохраняет изменения",
     "addedRepositories_one": "Добавлено хранилище {{count}}",
     "addedRepositories_other": "Добавлены репозитории {{count}}",
     "added": "Добавлено {{names}}",
     "adding": "Добавление <name/> в GitHub",
     "stop": "Хватит добавлять {{name}} в GitHub",
-    "review": "Ревью",
     "expand": "Развернуть",
     "stopTip": "Остановить"
    },
@@ -30946,6 +30940,22 @@
   "panel": {
    "idle": "Простой",
    "more": "Ещё",
+   "projectRepoCount": "репозиториев: {{count}}",
+   "linkedProjectSubtitle": "Контекст привязанного проекта",
+   "contextRepos": "Репозитории",
+   "contextNoRepos": "Самостоятельный проект (пока без репозиториев)",
+   "contextEnvVars": "переменные окружения",
+   "contextEnvCount": "Унаследовано: {{count}}",
+   "contextNone": "Нет",
+   "contextSecrets": "Секреты проекта",
+   "contextSecretsGranted": "Доступ открыт к {{granted}} из {{total}}",
+   "contextSkills": "Навыки проекта",
+   "contextSkillsLinked": "Связано",
+   "contextInstructions": "Инструкции",
+   "contextMcp": "MCP-серверы проекта",
+   "contextEnabled": "Включено",
+   "manageInBotSettings": "Управлять в настройках бота",
+   "openProjectSettings": "Открыть настройки проекта",
    "needYou_one": "Ждёт вас: {{count}}",
    "needYou_other": "Ждут вас: {{count}}",
    "showNeedYou_one": "Шоу-панель · {{count}} нуждается в вас",
@@ -30963,7 +30973,15 @@
    "runsOn": "Обсуждение {{host}}",
    "disconnected": "Отключено",
    "working_few": "Работают: {{count}}",
-   "working_many": "Работают: {{count}}"
+   "working_many": "Работают: {{count}}",
+   "contextEnvCount_one": "Унаследована {{count}} переменная",
+   "contextEnvCount_few": "Унаследовано {{count}} переменные",
+   "contextEnvCount_many": "Унаследовано {{count}} переменных",
+   "contextEnvCount_other": "Унаследовано {{count}} переменные",
+   "projectRepoCount_one": "{{count}} репозиторий",
+   "projectRepoCount_few": "{{count}} репозитория",
+   "projectRepoCount_many": "{{count}} репозиториев",
+   "projectRepoCount_other": "{{count}} репозитория"
   },
   "needs": {
    "access": "{{person}} запросил доступ",
