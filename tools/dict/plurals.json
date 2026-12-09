@@ -3185,5 +3185,23 @@
     "few": "{{count}} репозитория",
     "many": "{{count}} репозиториев",
     "other": "{{count}} репозитория"
+  },
+  "auto.components.status.bar.StatusBar.rateLimitResetsUnsupportedAntigravity": {
+    "one": "Доступен {{count}} сброс лимита · получите в Antigravity",
+    "few": "Доступно {{count}} сброса лимита · получите в Antigravity",
+    "many": "Доступно {{count}} сбросов лимита · получите в Antigravity",
+    "other": "Доступно {{count}} сброса лимита · получите в Antigravity"
+  },
+  "bots.discord.whoCanAsk.addSelected": {
+    "one": "Добавить выбранное ({{count}})",
+    "few": "Добавить выбранное ({{count}})",
+    "many": "Добавить выбранное ({{count}})",
+    "other": "Добавить выбранное ({{count}})"
+  },
+  "browser.history.showMore": {
+    "one": "Показать ещё (осталась {{count}} запись)",
+    "few": "Показать ещё (осталось {{count}} записи)",
+    "many": "Показать ещё (осталось {{count}} записей)",
+    "other": "Показать ещё (осталось {{count}} записи)"
   }
 }

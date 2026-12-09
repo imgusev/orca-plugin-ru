@@ -537,6 +537,7 @@
    "thisWorkspace": "Это рабочая область",
    "undo": "Отменить",
    "checks": {
+    "canceled": "Проверки отменены",
     "failing": "Проверки падают",
     "passing": "Проверки проходят",
     "pending": "Проверки в ожидании"
@@ -575,7 +576,12 @@
    "search": "Поиск по истории",
    "title": "История",
    "today": "Сегодня",
-   "yesterday": "Вчера"
+   "yesterday": "Вчера",
+   "showMore": "Показать ещё (осталось: {{count}})",
+   "showMore_one": "Показать ещё (осталась {{count}} запись)",
+   "showMore_few": "Показать ещё (осталось {{count}} записи)",
+   "showMore_many": "Показать ещё (осталось {{count}} записей)",
+   "showMore_other": "Показать ещё (осталось {{count}} записи)"
   },
   "viewport": {
    "mobile-s": "Мобильный S — 320 × 568",
@@ -823,6 +829,9 @@
     "blockedFromOrigin": "Сайт {{origin}} попытался открыть всплывающее окно, которое Orca здесь не поддерживает.",
     "blockedFromSite": "Сайт попытался открыть всплывающее окно, которое Orca здесь не поддерживает."
    }
+  },
+  "import": {
+   "unavailableInWeb": "Импорт данных браузера недоступен в веб-клиенте."
   }
  },
  "editor": {
@@ -2041,6 +2050,13 @@
    "teamDisabled": "Боты выключены вашей командой.",
    "askRemoveAccess": "Спрашивать перед отзывом доступа",
    "askRemoveAccessDescription": "Запрашивать подтверждение перед отзывом доступа к боту у пользователя, с которым вы им поделились.",
+   "discordStatus": {
+    "checking": "Проверка",
+    "unknown": "Не могу проверить",
+    "linkDiscord": "Привязать Discord",
+    "notInstalled": "Не установлено"
+   },
+   "noDiscordBots": "В Discord пока нет ботов",
    "connectorRequests_few": "{{count}} запроса",
    "connectorRequests_many": "{{count}} запросов"
   },
@@ -3154,7 +3170,6 @@
      "localBaseRefRefreshTurnedOff": "Orca больше не будет обновлять локальную ветку {{value0}}",
      "localBaseRefRefreshTurnedOffDescription": "Снова включите в разделе «Настройки › {{value0}}».",
      "localBaseRefRefreshTurnOffFailed": "Не удалось отключить «{{value0}}»",
-     "0216895fb5": "Не удалось удалить ветку",
      "c6cf133786": "Это рабочая область больше недоступна.",
      "5366d13eec": "Рабочая область удалена, ветка сохранена",
      "2e17f825d4": "Worktree удалён, ветка сохранена",
@@ -3366,11 +3381,6 @@
    },
    "floating": {
     "workspace": {
-     "tab": {
-      "creation": {
-       "f3785eddc2": "Новая вкладка браузера"
-      }
-     },
      "availability": {
       "desktopOnly": "Доступно только в настольном приложении."
      }
@@ -5267,7 +5277,6 @@
     "0037b21794": "Не сохранять",
     "21295c6b8c": "Несохранённые изменения",
     "5c1d2a32bb": "Загрузка редактора...",
-    "f0600556b3": "Не удалось создать безымянный markdown-файл.",
     "37da0d736f": "Новая вкладка браузера",
     "a2a279b32a": "Сохранение не удалось или истекло время. Исправьте ошибки перед закрытием.",
     "46e08bc5c8": "В файле есть несохранённые изменения.",
@@ -6676,7 +6685,7 @@
       "25d8bbde69": "Применение сброса…",
       "e159fc1fd7": "Сбросить лимит",
       "retryReset": "Повторить",
-      "retryResetTooltip": "Сброс не завершён. Повторная попытка не спишет ещё один кредит",
+      "retryResetTooltip": "Сброс не завершён. Повторная попытка не уменьшит число доступных сбросов",
       "useResetTooltip_one": "Будет списан один кредит сброса · доступно: {{count}}",
       "useResetTooltip_other": "Будет списан один кредит сброса · доступно: {{count}}",
       "972a1ff497": "Сбросить лимит Codex?",
@@ -6696,17 +6705,14 @@
       "cursorUsageMenu": "Расход Cursor",
       "hiddenUsageProviders": "Также: {{value0}}",
       "zcodeUsageMenu": "Расход ZCode",
+      "rateLimitResetsUnsupportedAntigravity_one": "Доступен {{count}} сброс лимита · получите в Antigravity",
+      "rateLimitResetsUnsupportedAntigravity_other": "Доступно {{count}} сброса лимита · получите в Antigravity",
       "rateLimitResetsUnsupportedWsl_one": "Доступно сбросов: {{count}} · пока без поддержки WSL",
       "rateLimitResetsUnsupportedWsl_other": "Доступно сбросов: {{count}} · пока без поддержки WSL",
       "rateLimitResetsAvailable_one": "Доступен {{count}} сброс лимита",
       "rateLimitResetsAvailable_other": "Доступно сбросов лимита: {{count}}",
       "resetClaudeLimitTitle": "Сбросить лимит Claude?",
-      "claudeRetryResetTooltip": "Сброс не завершён. При повторной попытке используется тот же запрос",
       "claudeUseSingleKindTooltip": "Будет использован один сброс · тип: «{{kind}}» · доступно: {{count}}",
-      "claudeUseMultiKindTooltip_one": "Будет использован один сброс лимита · доступно: {{count}}",
-      "claudeUseMultiKindTooltip_other": "Будет использован один сброс лимита · доступно: {{count}}",
-      "claudeLimitResetsAvailable_one": "Доступен {{count}} сброс лимита",
-      "claudeLimitResetsAvailable_other": "Доступно {{count}} сброса лимита",
       "claudeResetKindSessionTitle": "Сброс пятичасового лимита",
       "claudeResetKindWeeklyTitle": "Сброс недельного лимита",
       "claudeResetKindFableTitle": "Возврат расхода Fable",
@@ -6740,16 +6746,25 @@
       "antigravityUsageMenu": "Расход Antigravity",
       "deepseekUsageMenu": "Баланс DeepSeek",
       "copilotUsageMenu": "Расход Copilot",
+      "resetMinuteSuffix": "м",
+      "resetHourSuffix": "ч",
+      "resetDaySuffix": "д",
+      "claudeRetryResetTooltip": "Сброс не завершён. Повторная попытка не уменьшит число доступных сбросов",
+      "claudeUseMultiKindTooltip_one": "Будет использован один сброс лимита · доступно: {{count}}",
+      "claudeUseMultiKindTooltip_other": "Будет использован один сброс лимита · доступно: {{count}}",
+      "claudeLimitResetsAvailable_one": "Доступен {{count}} сброс лимита",
+      "claudeLimitResetsAvailable_other": "Доступно {{count}} сброса лимита",
       "staleCodexSessions": "Сессий Codex всё ещё на старом аккаунте: {{count}}.",
+      "rateLimitResetsUnsupportedWsl": "Доступно сбросов: {{count}} · пока без поддержки WSL",
+      "rateLimitResetsUnsupportedAntigravity": "Доступно сбросов лимита: {{count}} · получите в Antigravity",
+      "rateLimitResetsAvailable": "Доступно сбросов лимита: {{count}}",
+      "useResetTooltip": "Будет использован один сброс лимита · доступно: {{count}}",
       "claudeResetKindSession": "сбросы пятичасового лимита",
       "claudeResetKindWeekly": "сбросы недельного лимита",
       "claudeResetKindFable": "возвраты расхода Fable",
       "claudeResetKindFull": "полные сбросы",
       "claudeUseMultiKindTooltip": "Будет использован один сброс лимита · доступно: {{count}}",
       "claudeLimitResetsAvailable": "Доступно сбросов лимита: {{count}}",
-      "useResetTooltip": "Будет списан один кредит сброса · доступно: {{count}}",
-      "rateLimitResetsUnsupportedWsl": "Доступно сбросов: {{count}} · пока без поддержки WSL",
-      "rateLimitResetsAvailable": "Доступно сбросов лимита: {{count}}",
       "claudeLimitResetsAvailable_few": "Доступно {{count}} сброса лимита",
       "claudeLimitResetsAvailable_many": "Доступно {{count}} сбросов лимита",
       "claudeResetKindFable_few": "возвраты расхода Fable",
@@ -6759,7 +6774,11 @@
       "claudeResetKindSession_few": "сбросы пятичасового лимита",
       "claudeResetKindSession_many": "сбросы пятичасового лимита",
       "claudeResetKindWeekly_few": "сбросы недельного лимита",
-      "claudeResetKindWeekly_many": "сбросы недельного лимита"
+      "claudeResetKindWeekly_many": "сбросы недельного лимита",
+      "useResetTooltip_few": "Будет списан один кредит сброса · доступно: {{count}}",
+      "useResetTooltip_many": "Будет списан один кредит сброса · доступно: {{count}}",
+      "rateLimitResetsUnsupportedAntigravity_few": "Доступно {{count}} сброса лимита · получите в Antigravity",
+      "rateLimitResetsUnsupportedAntigravity_many": "Доступно {{count}} сбросов лимита · получите в Antigravity"
      },
      "StatusBarUsageEmptyCta": {
       "828c764a79": "Подключить аккаунт",
@@ -6984,14 +7003,14 @@
       "hoursAgo": "{{hours}} ч назад",
       "updatedAgo": "Обновлено {{time}}",
       "notYetUpdated": "Ещё не обновлено",
-      "rateLimitResetsAvailable_one": "Доступен {{count}} сброс лимита",
-      "rateLimitResetsAvailable_other": "Доступно сбросов лимита: {{count}}",
       "unsupportedOwner": "Использование недоступно для {{server}}",
       "deepseek": {
        "expired": {
         "apiKey": "Ключ DeepSeek API отклонён. Замените его в настройках."
        }
       },
+      "rateLimitResetsAvailable_one": "Доступен {{count}} сброс лимита",
+      "rateLimitResetsAvailable_other": "Доступно сбросов лимита: {{count}}",
       "rateLimitResetsAvailable": "Доступно сбросов лимита: {{count}}"
      },
      "SshTargetStatusRow": {
@@ -9398,10 +9417,7 @@
         "e61d78054f": "Удаление локальных веток: {{value0}}",
         "1e1a5f6763": "Удалено локальных веток: {{value0}}",
         "43d9395605": "{{value0}} удалено, {{value1}} не удалено",
-        "d42f1f14e0_one": "Повторить для {{count}} ветки",
-        "d42f1f14e0_other": "Повторить для {{count}} веток",
         "cea24c2b7d": "удалено рабочих областей: {{count}}",
-        "d42f1f14e0": "Повторить для веток: {{count}}",
         "branchesToReview_one": "{{count}} ветка для ревью",
         "branchesToReview_other": "{{count}} ветки для ревью",
         "review": "Ревью",
@@ -9409,8 +9425,6 @@
         "0e0379f24a_other": "сохранено {{count}} ветки",
         "0e0379f24a": "сохранено веток: {{count}}",
         "branchesToReview": "Веток для ревью: {{count}}",
-        "d42f1f14e0_few": "Повторить для {{count}} веток",
-        "d42f1f14e0_many": "Повторить для {{count}} веток",
         "0e0379f24a_few": "сохранено {{count}} ветки",
         "0e0379f24a_many": "сохранено {{count}} веток",
         "cea24c2b7d_few": "удалены {{count}} рабочие области",
@@ -9769,8 +9783,6 @@
      "0c7f915b01": "Использовать учётные данные Gemini CLI",
      "973741a871": "Сохранить доступ к существующим сессиям Gemini CLI. Учётные данные Gemini не дают входа в Antigravity.",
      "0c64dc2a64": "Gemini CLI (устаревший)",
-     "db209ee572": "Убрать",
-     "8a0f870153": "Авторизоваться заново",
      "3d245ef7d9": "Codex сообщил, что этот вход устарел",
      "589eba1eee": "Нужна повторная авторизация",
      "e74831fb6b": "Активно",
@@ -13938,6 +13950,7 @@
      "systemPackageHelp": "Удалённые обновления отключены. Orca на этом сервере установлена из системного пакета или с помощью другого установщика, который и должен её обновлять. Обновите её тем же способом, например через apt или dnf для .deb или .rpm.",
      "pinnedUpdateUnsupportedHelp": "Удалённые обновления отключены. Версия Orca на сервере слишком старая для применения политики обновлений вашей команды. Один раз обновите Orca на сервере вручную, чтобы включить автоматические обновления.",
      "updatesDisabledByPolicyHelp": "Удалённые обновления отключены. Ваша команда отключила обновления Orca.",
+     "disabledByHostPolicyHelp": "Администратор сервера отключил удалённые обновления Orca.",
      "devBuildHelp": "Удалённые обновления отключены. На сервере используется сборка для разработки. Обновите её из исходной копии репозитория.",
      "legacyHelp": "Удалённые обновления для этого сервера недоступны. Обновите Orca на хосте сервера.",
      "managedOverSshRowMenuHelp": "Этот настольный клиент обновляет сервер по SSH. В разделе «Удалённые серверы Orca» выберите «Обновить Orca на этом хосте» в меню ⋯ этого сервера."
@@ -17341,8 +17354,7 @@
       "bbc177f98f": "Включить",
       "adc281394d": "Скрыть",
       "8cf80db43b": "Настройте Orca CLI и навык агента, чтобы агенты могли координироваться через Orca.",
-      "2a3c5ddf5e": "Включить оркестрацию",
-      "8b14ba6c17": "Новая вкладка браузера"
+      "2a3c5ddf5e": "Включить оркестрацию"
      },
      "FloatingTerminalToggleButton": {
       "3b04b065b5": "Показать плавающую рабочую область",
@@ -20997,6 +21009,7 @@
     "downloadIncomplete": "Обновление сервера не догрузилось.",
     "reconnectTimeout": "Сервер не переподключился на обновлённой версии.",
     "policyBlocked": "Действующая политика обновлений запрещает устанавливать это обновление сервера.",
+    "serverPolicyBlocked": "Политика администратора сервера запрещает это обновление.",
     "versionMismatch": "Скачанное обновление сервера изменилось до установки. Проверьте обновления ещё раз, прежде чем повторить установку."
    },
    "webRuntimeSession": {
@@ -21485,11 +21498,15 @@
     "completed": "Завершено",
     "inProgress": "В работе",
     "pending": "В ожидании",
+    "skipped": "Пропущено",
+    "failed": "Ошибка",
     "empty": "Задач нет",
     "added": "Добавлена задача: {{task}}",
     "removed": "Удалена задача: {{task}}",
     "started": "Начата задача: {{task}}",
     "finished": "Выполнена задача: {{task}}",
+    "skippedTask": "Задача пропущена: {{task}}",
+    "failedTask": "Задача завершилась ошибкой: {{task}}",
     "reset": "Возвращена в ожидание: {{task}}",
     "updated": "Обновлена задача: {{task}}",
     "unchanged": "Задачи без изменений",
@@ -21740,7 +21757,11 @@
     "codeLanguageSearch": "Язык",
     "codeLanguageNone": "Язык не найден",
     "codeLanguagePlain": "Обычный текст",
-    "codeLanguagePick": "Язык блока кода"
+    "codeLanguagePick": "Язык блока кода",
+    "retryUpload": "Повторить загрузку",
+    "uploadFailed": "Не удалось загрузить",
+    "uploadingLabel": "Загрузка",
+    "waitingForUpload": "Ожидание окончания загрузки…"
    },
    "tool": {
     "milliseconds": "{{value0}} мс",
@@ -22686,10 +22707,17 @@
     "statusHasUsageAutoScheduled": "{{agent}} снова доступен. Orca запланировала автоматическое продолжение чата. Чтобы отменить его, откройте «Ещё действия».",
     "statusCanContinueNowAutoScheduled": "{{agent}} уже может продолжить работу. Orca запланировала автоматическое продолжение чата. Чтобы отменить его, откройте «Ещё действия».",
     "statusAccountOutOfQuotaAuto": "Квота аккаунта {{account}} исчерпана до {{time}}. Orca продолжит этот чат в {{autoTime}}.",
-    "statusUnnamedAccountOutOfQuotaAuto": "Квота этого аккаунта исчерпана до {{time}}. Orca продолжит этот чат в {{autoTime}}."
+    "statusUnnamedAccountOutOfQuotaAuto": "Квота этого аккаунта исчерпана до {{time}}. Orca продолжит этот чат в {{autoTime}}.",
+    "continueAutomatically": "Продолжить автоматически",
+    "switchingAutomatically": "Автоматическое переключение аккаунтов",
+    "continuesAt": "Продолжится в {{time}}",
+    "switchAccountsAutomatically": "Переключать аккаунты автоматически",
+    "resumeOnReset": "Продолжить после сброса лимита",
+    "resumeOnResetAt": "Продолжить после сброса лимита ({{time}})"
    },
    "usageLimitAutoContinue": {
     "cancelFailed": "Не удалось отменить автоматическое продолжение. Попробуйте ещё раз.",
+    "resumeFailed": "Не удалось снова включить автоматическое продолжение. Повторите попытку.",
     "scheduled": "Orca продолжит этот чат в {{time}}."
    },
    "botRequest": {
@@ -23116,6 +23144,8 @@
     "signedIn": "Зарегистрируйтесь, отправьте еще раз.",
     "notSent": "Не отправлено: {{agent}} не подписан.",
     "notSignedIn": "{{agent}} не зарегистрирован.",
+    "notSignedInOnAccount": "Для {{agent}} не выполнен вход в аккаунт {{account}}.",
+    "switchedAccountNotSignedIn": "Orca переключила этот чат на аккаунт {{account}}, в котором не выполнен вход.",
     "opensAntigravitySettings": "Открывает настройки → Учетные записи → Антигравитация",
     "signIn": "Войти",
     "signsInClaudeAccount": "Знаки в этой учетной записи Claude",
@@ -23329,6 +23359,7 @@
     "count": "{{count}} обновлений",
     "memoryUpdated": "Память обновлена",
     "toolAdded": "Инструмент добавлен",
+    "importDone": "Импорт завершен",
     "ran": "Выполнено",
     "automationCreated": "Автоматизация создана",
     "automationUpdated": "Автоматизация обновлена",
@@ -23410,6 +23441,9 @@
     "copyRemoteImageUrl": "Копировать адрес изображения",
     "loadRemoteImage": "Загрузить изображение",
     "openRemoteImageInBrowser": "Открыть в браузере"
+   },
+   "steer": {
+    "unread": "Уточнение · ждёт прочтения"
    }
   },
   "tab": {
@@ -23699,6 +23733,7 @@
      "signalsLabel": "Признаки состояния",
      "notGit": "Рабочая область без Git. Удалите проект из Orca.",
      "unreachable": "Хост {{host}} недоступен. Подключитесь снова, чтобы удалить рабочую область, или уберите её из Orca.",
+     "unreachableReconnectOnly": "Хост {{host}} недоступен. Подключитесь снова, чтобы удалить.",
      "mainCheckout": "Нельзя удалить основной чекаут проекта.",
      "uncommittedFiles_one": "{{count}} незакоммиченный файл",
      "uncommittedFiles_other": "Незакоммиченных файлов: {{count}}",
@@ -23938,6 +23973,7 @@
     "usageLimitContinueToggleLabel": "Переключить продолжение чатов после сброса лимита расхода",
     "usageLimitContinueUnsupported": "Обновите Orca на {{host}}, чтобы менять эту настройку там.",
     "usageLimitContinueUpdateFailed": "Не удалось изменить настройку на хосте {{host}}.",
+    "usageLimitContinueForcedBySwitching": "Действует всегда, пока включена настройка «Переключать аккаунты автоматически».",
     "idleStopTitle": "Останавливать простаивающих агентов через",
     "idleStopCopy": "Завершает агента чата, когда чат простаивает так долго, чтобы освободить память. Чат остаётся, а следующее сообщение запускает агента снова. Выберите «Никогда» для агентов, которые работают в фоне между ходами.",
     "idleStopSearchIdle": "простой",
@@ -24185,7 +24221,19 @@
     "folderSetupDescription": "Локальные и общие скрипты, выполняемые после создания новой рабочей области.",
     "folderArchiveDescription": "Локальные и общие скрипты, выполняемые перед удалением рабочей области.",
     "folderSetupFieldDescription": "Выполняется после создания новой рабочей области: создаёт дочерние worktree, устанавливает зависимости, копирует файлы окружения.",
-    "folderArchiveFieldDescription": "Выполняется перед удалением рабочей области."
+    "folderArchiveFieldDescription": "Выполняется перед удалением рабочей области.",
+    "orcaYamlApprovalTitle": "Скрипты orca.yaml",
+    "orcaYamlApprovalDescription": "Разрешите запуск общих скриптов репозитория без запроса подтверждения.",
+    "orcaYamlApproved": "Одобрено",
+    "orcaYamlNeedsApproval": "Требуется разрешение",
+    "approveOrcaYaml": "Одобрить",
+    "approveOrcaYamlAria": "Разрешить запуск скриптов orca.yaml",
+    "revokeOrcaYamlApproval": "Отозвать",
+    "revokeOrcaYamlApprovalAria": "Отозвать разрешение на запуск скриптов orca.yaml",
+    "keywordApprove": "одобрить",
+    "keywordApproval": "разрешение",
+    "keywordTrust": "доверие",
+    "keywordRevoke": "отозвать"
    },
    "workspaceCleanup": {
     "title": "Очистка рабочих областей",
@@ -24225,7 +24273,7 @@
      "checking": "Проверка подходящих рабочих областей…",
      "checkFailed": "Не удалось проверить, какие рабочие области подходят под правила.",
      "botWorkspaces": "Удалять рабочие области завершивших работу ботов",
-     "botWorkspacesDescription": "Удаляет временные рабочие области бота после завершения его работы, если при удалении сохранятся все локальные данные.",
+     "botWorkspacesDescription": "Рабочая область бота удаляется после завершения его работы и слияния изменений или после 7 дней бездействия. Если есть незакоммиченные изменения, рабочая область сохраняется. Ветки без слияния тоже сохраняются.",
      "inactiveDescription_few": "Нет активности в течение {{count}} дней.",
      "inactiveDescription_many": "Нет активности в течение {{count}} дней.",
      "matchesCount_few": "Сейчас подходят {{count}} рабочие области",
@@ -24234,9 +24282,9 @@
     "protection": {
      "title": "Защита",
      "keepIgnoredFiles": "Сохранять рабочие области с игнорируемыми файлами",
-     "keepIgnoredFilesDescription": "Файлы вроде .env и локальных конфигураций невозможно восстановить. node_modules и результаты сборки не учитываются.",
+     "keepIgnoredFilesDescription": "Применяется только к вашим рабочим областям. Файлы вроде .env и локальных конфигураций невозможно восстановить. node_modules и результаты сборки не учитываются.",
      "alwaysKeptLabel": "Всегда сохраняются",
-     "alwaysKeptList": "Закреплённые рабочие области, рабочие области с запущенными агентами или терминалами, несохранёнными правками в редакторе, незакоммиченными изменениями или неотправленными коммитами."
+     "alwaysKeptList": "Закреплённые рабочие области и области с запущенными агентами или терминалами, несохранёнными правками в редакторе, незакоммиченными изменениями или неотправленными коммитами. Именованные ветки рабочих областей ботов сохраняются."
     },
     "activity": {
      "loadFailed": "Не удалось загрузить историю действий: {{error}}",
@@ -24742,7 +24790,6 @@
    "filesDropFailed": "Не удалось перетащить файлы.",
    "filesUploadFailed": "Не удалось загрузить файлы.",
    "filesResolveDroppedFailed": "Не удалось определить перетащенные файлы.",
-   "markdownCreateFailed": "Не удалось создать безымянный markdown-файл.",
    "markdownOpenFailed": "Не удалось открыть файл Markdown.",
    "fileDuplicateFailed": "Не удалось создать копию «{{name}}».",
    "fileCreateFailed": "Не удалось создать «{{name}}».",
@@ -25374,6 +25421,7 @@
     "kimiConfigInvalid": "Настройка Kimi недействительна. Проверьте настройку модели и провайдера на хосте выполнения, прежде чем повторять.",
     "kimiContinueSessionConflict": "Kimi получила противоречивые опции: --continue, --session. Исправьте рецепт генерации или аргументы CLI и повторите.",
     "commandTemplateEmptyDictationCleanup": "Шаблон команды обработки диктовки пуст.",
+    "claudeCliCannotRunToolFree": "Обновите Claude Code.",
     "dictationCleanupAgentUnsupported": "Выберите поддерживаемого агента для обработки с ИИ в «Настройки → Голос → Обработка». Поддерживаемые агенты: {{agents}} или своя команда.",
     "agentCannotGenerateDictationCleanup": "Агент «{{agent}}» не поддерживает обработку диктовки. Поддерживаемые агенты: {{agents}} или своя команда."
    },
@@ -25492,6 +25540,9 @@
   },
   "multiRepo": {
    "heading": "Репозитории рабочей области ({{count}})",
+   "updateHost": "Обновите Orca на хосте {{host}} и на компьютере, через который вы к нему подключаетесь, чтобы здесь отображались все репозитории этой папки задачи",
+   "statusReadFailed": "Не удалось прочитать репозитории этой папки задачи. Коммит и отправка коммитов недоступны до успешного обновления данных.",
+   "otherReposUnreadable": "Не удалось прочитать остальные репозитории этой папки задачи: {{reason}}",
    "clean": "Рабочее дерево чистое",
    "emptyDiff": "Текстовый дифф недоступен",
    "includeRepo": "Включить {{name}} в групповую операцию",
@@ -25752,6 +25803,9 @@
   "undo": "Отменить"
  },
  "terminal": {
+  "codexRestart": {
+   "sharedWindowsHistory": "Orca не смогла безопасно перезапустить Codex с общей историей в Windows. Повторите перезапуск или откройте новую панель Codex с выбранным аккаунтом."
+  },
   "recentImages": {
    "pasted": "Вставленное изображение",
    "open": "Открытый предварительный просмотр",
@@ -25979,6 +26033,14 @@
   "addTypedPathCode": "Добавить <path/>"
  },
  "accounts": {
+  "automaticSwitchReason": {
+   "noOtherAccount": "Лимит расхода {{agent}} исчерпан. Сохранён только один аккаунт {{agent}}, поэтому переключаться некуда.",
+   "allCoolingDown": "Во всех сохранённых аккаунтах {{agent}} исчерпан лимит расхода. Чат продолжится после сброса лимита в одном из них.",
+   "allPaused": "Лимит расхода {{agent}} исчерпан, а остальные аккаунты приостановлены. Возобновите один из них в настройках, чтобы переключиться.",
+   "notSignedIn": "Лимит расхода {{agent}} исчерпан. Войдите заново в другой аккаунт, чтобы Orca могла переключиться.",
+   "couldNotCheck": "Не удалось проверить остальные аккаунты {{agent}}. Чат остаётся на текущем аккаунте.",
+   "historyCannotMove": "Лимит расхода {{agent}} исчерпан, и этот чат нельзя продолжить в другом аккаунте. Начните новый чат, чтобы использовать другой аккаунт."
+  },
   "wslAccountNotApplied": {
    "title": "Выбор аккаунта не применён в {{distro}}",
    "description": "Агенты там используют аккаунты Claude и Codex дистрибутива по умолчанию, пока Orca в WSL не обновится."
@@ -26118,7 +26180,11 @@
    "notReadYet": "Еще не читали",
    "notReadYetHint": "Обновляется, когда этот аккаунт активен",
    "gateway": "Настроенный шлюз",
-   "gatewayOption": "Ваш настроенный шлюз Antigravity"
+   "gatewayOption": "Ваш настроенный шлюз Antigravity",
+   "selectedAccount": "выбранный аккаунт",
+   "terminalAccountFallbackActual": "Antigravity запущен с аккаунтом {{account}}",
+   "terminalAccountFallbackCurrent": "Antigravity запущен без переключения аккаунта",
+   "terminalAccountFallbackDescription": "Не удалось использовать {{selected}}: {{reason}}"
   },
   "claude": {
    "added": "Аккаунт добавлен. Выберите его, чтобы использовать в следующем запущенном Claude.",
@@ -26241,6 +26307,7 @@
    "personalOrganization": "Личное"
   },
   "codex": {
+   "signInAgain": "Войти заново",
    "usageSignInLabel": "Выполнен выход",
    "usageSignInMessage": "Войдите, чтобы увидеть использование.",
    "usageSignInSettingsMessage": "Открытые настройки → Учетные записи для входа."
@@ -26287,12 +26354,7 @@
   },
   "rename": {
    "action": "Переименовать",
-   "title": "Переименовать аккаунт",
-   "description": "Изменится только имя, отображаемое в Orca. Оставьте поле пустым, чтобы показывать {{email}}.",
-   "label": "Отображаемое имя",
-   "reset": "Вернуть по умолчанию",
-   "cancel": "Отмена",
-   "save": "Сохранить",
+   "inputLabel": "Имя аккаунта",
    "unsupportedHost": "Обновите Orca на {{host}}, чтобы менять эту настройку там."
   },
   "lastSignedInTooltip": "Последний вход: {{value0}}",
@@ -26318,6 +26380,11 @@
   "pause": {
    "pause": "Исключить аккаунт из автоматического переключения",
    "resume": "Вернуть аккаунт в автоматическое переключение"
+  },
+  "rowMenu": {
+   "moreActions": "Ещё действия",
+   "moreActionsFor": "Другие действия для {{label}}",
+   "remove": "Удалить…"
   }
  },
  "fileSearch": {
@@ -26348,7 +26415,27 @@
   "detachedCommitsDescription": "Неотправленные коммиты сохранены в этой новой ветке.",
   "detachedCommitsNotSavedTitle": "Рабочая область удалена, коммиты не сохранены",
   "detachedCommitsNotSavedDescription": "Orca не смогла сохранить неотправленные коммиты в ветке. Чтобы восстановить их, выполните {{command}}",
-  "copyCommitId": "Копировать идентификатор коммита"
+  "copyCommitId": "Копировать идентификатор коммита",
+  "branchRefusal": {
+   "batchNoneDeleted_one": "Не удалось удалить {{count}} ветку",
+   "batchNoneDeleted_other": "Не удалось удалить веток: {{count}}",
+   "moreCount_one": "+ ещё {{count}}",
+   "moreCount_other": "+ ещё {{count}}",
+   "notPending": "Больше не ожидает удаления.",
+   "checkedOut": "Ветка уже открыта в другом worktree.",
+   "moved": "Ветка изменилась после удаления рабочей области.",
+   "hostAmbiguous": "Найдено совпадение на нескольких хостах.",
+   "projectUnavailable": "Проект не найден.",
+   "runtimeUnavailable": "Хост недоступен.",
+   "folderWorkspace": "В рабочих областях на основе папок нет веток Git.",
+   "missingCommit": "Нет сохранённого коммита для сравнения.",
+   "invalidName": "Недопустимое имя ветки.",
+   "singleTitle": "Не удалось удалить ветку «{{branch}}»",
+   "hostMultiplePending": "Ожидает удаления на нескольких хостах.",
+   "unknown": "Непредвиденная ошибка.",
+   "details": "Подробности",
+   "retry": "Повторить"
+  }
  },
  "worktree": {
   "setupTrust": {
@@ -26364,6 +26451,12 @@
    "alwaysTrust": "Всегда доверять",
    "alwaysTrustScope": "Если выбрать «Всегда доверять», будущие версии <code>orca.yaml</code> в <repo/> будут выполняться без подтверждения."
   },
+  "archiveTrust": {
+   "deletedApproveTitle": "Разрешить запуск скрипта архивации из {{repo}}?",
+   "deletedApproveBody": "Рабочая область удалена без запуска скрипта. Разрешите его запуск при удалении следующих рабочих областей. Давайте разрешение, только если доверяете <repo/>.",
+   "inspectionFailed": "Не удалось загрузить orca.yaml для проверки.",
+   "inspectionFailedDescription": "Убедитесь, что хост репозитория доступен, а файл orca.yaml корректен, и повторите попытку."
+  },
   "archiveWarning": {
    "failedExited": "Скрипт архивации завершился с ошибкой до удаления (exit {{exitCode}}).",
    "failedHowToRun": "Удаление всё равно продолжилось. Запустите скрипт архивации вручную из репозитория или проверьте настройки проекта в разделе «Хуки».",
@@ -26375,10 +26468,12 @@
    "hostUnsupportedHowToRun": "Обновите Orca на хосте рабочей области или запустите скрипт архивации вручную из репозитория.",
    "unapproved": "Скрипт архивации не выполнен, поскольку файл orca.yaml не одобрен.",
    "reviewHowToRun": "Проверьте файл в разделе «Хуки» настроек проекта или запустите скрипт архивации вручную из репозитория.",
+   "orManualHowToRun": "Или запустите скрипт архивации вручную из репозитория.",
    "trustCheckFailed": "Скрипт архивации не выполнен. Orca не смогла до удаления проверить, доверяете ли вы файлу orca.yaml.",
    "undecided": "Скрипт архивации не выполнен, поскольку подтверждение хука не завершилось до удаления.",
    "notAttempted": "При удалении скрипт архивации не запускался.",
-   "openSettings": "Настройки проекта"
+   "openSettings": "Настройки проекта",
+   "reviewAndApprove": "Проверить и разрешить"
   },
   "nestedRemoval": {
    "refreshFailed": "Не удалось обновить список рабочих областей",
@@ -26970,6 +27065,23 @@
    "skipOne": "Скриншоты {{name}}",
    "skipMany": "Skip {{n}} проекты"
   },
+  "repair": {
+   "action": "Восстановить",
+   "running": "Восстановление…",
+   "startFirst": "Запустите его и снова выберите «Восстановить».",
+   "confirm": "Восстановление сразу перенастроит ссылки на эти worktree на пути Linux, ещё до переноса. Пока проект не перенесён на хост {{distro}}, Git для Windows и Orca на этом компьютере не смогут использовать эти worktree. Позже Git для Windows может очистить записи о них. На этом шаге ничего не удаляется.",
+   "confirmAction": "Восстановить для переноса",
+   "gitTooOld": "Обновите Git в {{distro}} с {{version}} до версии 2.31 или новее и снова выберите «Восстановить».",
+   "windowsGitTooOld": "Обновите Git для Windows с {{version}} до версии 2.31 или новее и снова выберите «Восстановить».",
+   "blockedTitle": "Восстановление завершилось без изменений",
+   "blockedMissing": "{{path}} (папка отсутствует)",
+   "blockedOutOfReach": "{{path}} (недоступен для этого Git)",
+   "blockedOtherRepo": "{{path}} (в папке теперь находится worktree другого репозитория)",
+   "blockedWindowsGit": "Нужно восстановить ссылки на все worktree. Не удалось восстановить: {{list}}. Если папки worktree больше нет, запустите в проекте через Git для Windows команду git worktree remove --force с путём к этой папке. В остальных случаях проверьте список командой git worktree list там же. Затем снова выберите «Восстановить».",
+   "blockedWslGit": "Нужно восстановить ссылки на все worktree. Не удалось восстановить: {{list}}. Если папки worktree больше нет, запустите в проекте из WSL команду git worktree remove --force с путём к этой папке. В остальных случаях проверьте список командой git worktree list там же. Затем снова выберите «Восстановить».",
+   "done": "Ссылки на worktree восстановлены.",
+   "failed": "Orca не смогла восстановить эти worktree. Ничего не удалено. Проверьте их командой git worktree list и повторите попытку."
+  },
   "title": "Перенос проектов на хост {{distro}}",
   "loading": "Проверка проектов в {{distro}}…",
   "runningTitle": "Перенос на хост {{distro}}",
@@ -27097,10 +27209,10 @@
    "mixedLocations": "Часть его папок вне этого дистрибутива, поэтому он остаётся на этом компьютере.",
    "notLocal": "Он уже работает на другом хосте.",
    "other": "Его перенести нельзя.",
-   "windowsGitWorktrees": "Git для Windows сохранил записи о некоторых worktree проекта, в том числе уже удалённых. Git на хосте WSL не может использовать эти записи. Удалите такие worktree или выполните git worktree repair в WSL, затем перенесите проект.",
-   "windowsGitDir": "Ссылка на каталог Git проекта использует путь Windows. Это может быть worktree или отдельный каталог Git, настроенный в Git для Windows. Git на хосте WSL не может открыть этот путь.",
+   "windowsGitWorktrees": "Git для Windows сохранил записи о некоторых worktree проекта, а Git на хосте WSL не может их использовать. Выберите «Восстановить», чтобы перенастроить ссылки на пути Linux. Orca укажет worktree, которые не удалось восстановить.",
+   "windowsGitDir": "Ссылка на каталог Git проекта использует путь Windows, который недоступен Git на хосте WSL. Это может быть worktree или отдельный каталог Git, настроенный в Git для Windows. Для worktree запустите в WSL из основного проекта команду git worktree repair с путём к его папке. Для отдельного каталога Git замените путь в его файле .git на путь Linux. Затем повторите проверку.",
    "gitUnreadable": "Orca не успела прочитать сведения Git, чтобы их проверить. Проект остаётся на этом компьютере. Повторите проверку через несколько секунд.",
-   "mappedDriveUnverifiable": "Orca не смогла проверить, куда указывает буква диска этого проекта. Убедитесь, что диск подключён, и повторите проверку."
+   "mappedDriveUnverifiable": "Orca не смогла проверить, куда указывает буква диска проекта. Откройте диск в Проводнике, чтобы Windows подключила его снова, затем выберите «Проверить снова»."
   },
   "reloadToast": {
    "title": "Перезагрузите, чтобы завершить перенос"
@@ -27124,6 +27236,18 @@
     "attemptsExhausted": "не завершился после нескольких попыток"
    },
    "finishPending": "Более ранний перенос на хост {{distro}} завершён там. Orca завершит его здесь при перезапуске или сейчас — кнопкой «Проверить снова»."
+  },
+  "bridgePrompt": {
+   "label": "Перенос проектов на хост {{distro}}",
+   "titleOne": "Перенести 1 проект на хост {{distro}}",
+   "titleMany": "Перенести проекты на хост {{distro}} (количество: {{n}})",
+   "why": "Git и терминалы будут работать быстрее и надёжнее.",
+   "waits": "Если в этих проектах ещё что-то запущено, перенос начнётся после завершения этих процессов. Orca не останавливает их автоматически.",
+   "move": "Перенести…",
+   "notNow": "Не сейчас",
+   "dontAskAgain": "Больше не спрашивать",
+   "choiceFailed": "Не удалось сохранить выбор. Повторите попытку.",
+   "choiceBusy": "Не удалось сохранить выбор, пока {{distro}} занят. Повторите попытку чуть позже."
   }
  },
  "onboarding": {
@@ -27602,7 +27726,7 @@
    "repair": "Сначала почините среду выполнения WSL этого проекта: дистрибутив отсутствует или WSL недоступен.",
    "notWindowsDrive": "Одна из папок проекта не на диске Windows.",
    "gitMissing": "Git для Windows не установлен. Установите его с git-scm.com и повторите попытку.",
-   "wslWorktrees": "Эти рабочие области создал Git в WSL, и Git для Windows не может их прочесть: {{paths}}. Удалите их или оставьте проект на Git в WSL.",
+   "wslWorktrees": "Эти рабочие области создал Git в WSL, и Git для Windows не может их прочесть: {{paths}}. Выберите «Восстановить», чтобы перенастроить ссылки на пути Windows, удалите рабочие области или оставьте проект на Git в WSL. После перенастройки Git в терминалах WSL не сможет использовать эти рабочие области, как и области, созданные Git для Windows.",
    "worktreeFolder": "Новые рабочие области этого проекта создаются внутри WSL. Сначала выберите папку на диске Windows в настройках проекта."
   }
  },
@@ -27869,6 +27993,7 @@
   "searchAllModelsAndAgentsPlaceholder": "Поиск по всем агентам и моделям…",
   "clearSearch": "Очистить поиск",
   "legacyTag": "Устаревшие",
+  "fewerModels": "Показать меньше моделей",
   "moreModelsWithCount": "Другие модели ({{total}})",
   "select": "Выбор агента",
   "promptPlaceholder": "Добавьте промпт (необязательно): / — навыки, @ — файлы",
@@ -27878,10 +28003,11 @@
   "installAgent": "Установить {{agent}}",
   "chatTag": "(чат)",
   "agents": "Агенты",
-  "noChat": "Для {{agent}} чат недоступен",
-  "noTerminal": "Для {{agent}} терминал недоступен",
   "openAsChat": "Открыть в чате",
-  "openAsTerminal": "Открыть в терминале"
+  "openAsTerminal": "Открыть в терминале",
+  "openIn": "Открыть в",
+  "surfaceChat": "Чат",
+  "surfaceTerminal": "Терминал"
  },
  "automations": {
   "runFailures": {
@@ -28899,7 +29025,8 @@
    "emptyNote": "Пусть люди достигают {{name}} в Slack, GitHub и Linear, и пусть он работает в вашем Google и других приложениях.",
    "add": "Добавить",
    "needYou_one": "Ждёт вас: {{count}}",
-   "needYou_other": "Ждут вас: {{count}}"
+   "needYou_other": "Ждут вас: {{count}}",
+   "addAnotherServer": "Добавить ещё один сервер"
   },
   "files": {
    "tab": "Файлы"
@@ -28971,6 +29098,9 @@
     "cancelRunning": "Отмена генерации",
     "edit": "Изменить описание",
     "signedOut": "{{agent}} не подписан. Подпишитесь на него, а затем попробуйте еще раз.",
+    "signIn": "Войти",
+    "signInAgent": "Войти в {{agent}}",
+    "signInToGenerate": "Войти для генерации…",
     "usageLimit": "{{agent}} превысил лимит использования. Попробуй позже.",
     "noImage": "{{agent}} не сделал изображение. Попробуйте переформулировать ваше описание.",
     "timedOut": "{{agent}} занял слишком много времени.",
@@ -29254,6 +29384,7 @@
    "confirmGoogle": "Используйте учетную запись Google",
    "confirmGitHub": "Комментировать и нажимать на GitHub как вы",
    "confirmLinear": "Обновлять задачи Linear от вашего имени",
+   "confirmRoleWarning": "Все, у кого есть роли {{roles}} на сервере {{server}}, включая тех, кто получит их позже, смогут обращаться к боту {{name}} и пользоваться его инструментами. Подтверждения остаются за вами.",
    "whoCanAsk": "Кто может спросить {{name}}",
    "summaryOnlyYou": "Только вы можете задать {{name}}.",
    "summaryOne": "Вы и {{person}} можете задать {{name}}.",
@@ -29279,6 +29410,7 @@
    "whoeverAskedApproves": "Если он спросит, то тот, кто его попросит, может его одобрить.",
    "reachLinear": "Комментируйте, обновляйте и создавайте проблемы Linear",
    "reachSlack": "Публиковать в Slack от имени {{name}}",
+   "reachDiscord": "Публиковать сообщения в Discord от имени {{name}}",
    "reachGitHub": "Комментировать, просматривать и нажимать на GitHub как вы",
    "trust": "Добавляйте только тех, кому вы доверяете на клавиатуре.",
    "adviceHeading": "Прежде чем поделиться",
@@ -30865,7 +30997,8 @@
     "todoist": "Добавлять, сортировать и завершать задачи",
     "zapier": "Выполнять действия в приложениях, настроенных в Zapier",
     "granola": "Искать по заметкам и расшифровкам встреч",
-    "intercom": "Искать по переписке, контактам и статьям"
+    "intercom": "Искать по переписке, контактам и статьям",
+    "discord": "Каналы, треды и личные сообщения"
    },
    "mcp": {
     "adding": "Добавление {{app}}...",
@@ -30972,6 +31105,7 @@
    "nextAt": "Новый {{when}}",
    "runsOn": "Обсуждение {{host}}",
    "disconnected": "Отключено",
+   "projectSection": "Проект",
    "working_few": "Работают: {{count}}",
    "working_many": "Работают: {{count}}",
    "contextEnvCount_one": "Унаследована {{count}} переменная",
@@ -31247,7 +31381,8 @@
    "eventsChat": "События {{source}} требуют входа в Orca Cloud.",
    "webhooksHostChat": "Веб-хукам нужен {{host}}, подписанный на Orca Cloud.",
    "eventsHostChat": "События {{source}} требуют, чтобы {{host}} был зарегистрирован в облаке Orca.",
-   "webhooksNotReaching": "Orca Cloud не достигает {{name}}, поэтому он еще не может создавать веб-хуки."
+   "webhooksNotReaching": "Orca Cloud не достигает {{name}}, поэтому он еще не может создавать веб-хуки.",
+   "discord": "Discord подключается через Orca Cloud. Войдите в Orca, чтобы продолжить."
   },
   "tabs": {
    "homeDetail": "Дома: главный чат бота. Здесь приземляются его память, автоматика и запросы от других.",
@@ -31875,7 +32010,104 @@
    "back": "Назад",
    "backTip": "Назад (Esc)"
   },
-  "offline": "Не в сети"
+  "offline": "Не в сети",
+  "discord": {
+   "connect": {
+    "linked": "Discord привязан.",
+    "waiting": "Завершите привязку Discord в браузере…"
+   },
+   "errors": {
+    "off": "Discord пока недоступен.",
+    "notAllowed": "Для этого аккаунта Orca Discord пока не включён.",
+    "capacityReached": "Установка на новые серверы Discord приостановлена до завершения проверки.",
+    "notLinked": "Сначала привяжите аккаунт Discord и повторите попытку.",
+    "notInstalled": "Orca не установлена на этом сервере Discord.",
+    "notConnected": "Этот сервер Discord уже отключён.",
+    "notAMember": "Владелец привязанного аккаунта Discord должен быть участником этого сервера.",
+    "replaced": "Вход в Discord не завершён. Возможно, начата новая попытка входа. Начните заново.",
+    "wrongAccount": "Эта попытка входа начата из другого аккаунта Orca. Привяжите Discord заново из текущего аккаунта.",
+    "rateLimited": "Слишком много попыток. Подожди минутку, а потом попробуй еще раз.",
+    "unavailable": "Discord не ответил. Повторите попытку.",
+    "signedOut": "Войдите в Orca Cloud, чтобы подключить Discord.",
+    "unreachable": "Orca Cloud недоступен. Проверьте соединение и попробуйте еще раз."
+   },
+   "howToAsk": "Упомяните <code>@Orca</code> в канале, чтобы начать тред, или <code>@Orca {{handle}}</code>, чтобы обратиться к этому боту. Чтобы продолжить, отвечайте в треде.",
+   "setup": {
+    "title": "Добавить бота {{name}} в Discord",
+    "workspaceCap": "Бот {{name}} использует {{used}} из {{limit}} мест для рабочих областей в Linear, GitHub и Discord. Личные сообщения Discord тоже занимают 1 место. Удалите одну рабочую область, прежде чем добавлять сервер.",
+    "isOn": "Бот {{name}} подключён к Discord",
+    "connectTitle": "Подключить Discord",
+    "checking": "Проверка Discord…",
+    "close": "Закрыть",
+    "retry": "Повторить",
+    "tryIt": "Попробуйте в любом канале, к которому у Orca есть доступ",
+    "doneNote": "Пока к боту {{name}} можете обращаться только вы. Людей и роли Discord можно добавить в разделе «Коннектор» в любое время.",
+    "finish": "Готово",
+    "copyInvite": "Скопировать ссылку-приглашение",
+    "inviteNoteUntil": "Одноразовая ссылка действует до {{time}}. Orca автоматически покидает незнакомые серверы.",
+    "stillWaiting": "Всё ещё ждём установки приложения в Discord…",
+    "waitingInstall": "Завершите добавление Orca на свой сервер в Discord…",
+    "newLink": "Получить новую ссылку",
+    "step1Title": "Привяжите аккаунт Discord",
+    "step1Desc": "Войдите через Discord в своём браузере, чтобы Orca знала, какому аккаунту Discord принадлежит бот {{name}}. Выполните этот шаг сами.",
+    "step2Title": "Добавить в Discord",
+    "step2Desc": "Установите приложение Orca на сервер или отправьте одноразовое приглашение администратору сервера.",
+    "existingServers": "Уже установлено на серверах",
+    "addToServer": "Добавить",
+    "step2InviteHint": "Приглашение только устанавливает приложение Orca и не привязывает ничей аккаунт Discord. Подтвердите установку сами или отправьте одноразовое приглашение администратору сервера.",
+    "preparingLink": "Подготовка ссылки-приглашения…",
+    "addToDiscord": "Добавить в Discord",
+    "linkButton": "Привязать Discord"
+   },
+   "connection": {
+    "installedBy": "установил пользователь {{name}}",
+    "yourDefaultHere": "Ваш бот по умолчанию: {{name}}",
+    "removeSharedNote": "Участники сервера {{server}} больше не смогут обращаться к боту {{name}}. Его список пользователей и ролей на этом сервере будет очищен. Ваш аккаунт останется подключён к серверу {{server}}. Если сервер больше не используется на других компьютерах, отключите его в разделе «Настройки › Discord».",
+    "removeLastNote": "Участники сервера {{server}} больше не смогут обращаться к боту {{name}}. Его список пользователей и ролей на этом сервере будет очищен. Orca отключит сервер {{server}} от вашего аккаунта и останется в Discord, если её там использует другой аккаунт Orca.",
+    "removeConfirm": "Убрать",
+    "disconnectRetryHint": "{{error}} Повторить отключение сервера {{server}} можно в разделе «Настройки › Discord».",
+    "finishSetup": "Завершить установку",
+    "unlinked": "Привяжите свой аккаунт Discord, чтобы отвечать на сервере {{server}}.",
+    "notInstalled": "Orca не установлена на сервере {{server}}.",
+    "keptOnOtherComputer": "Сервер {{server}} остался подключён: он ещё используется на другом компьютере."
+   },
+   "whoCanAsk": {
+    "deletedRole": "Удалённая роль",
+    "roleTag": "Роль Discord",
+    "roleNote": "Все, у кого есть роли {{roles}} на сервере {{server}}, могут обращаться к боту {{name}} и пользоваться его инструментами. Действия по-прежнему подтверждает {{owner}}.",
+    "addOneRole": "Добавить 1 роль",
+    "addSelected": "Добавить выбранное ({{count}})",
+    "searchIn": "Поиск ролей Discord или участников сервера {{server}}",
+    "rolesHeading": "Роли Discord",
+    "peopleIn": "Замечены на сервере {{server}}",
+    "add": "Добавить людей или роли Discord",
+    "noMatch": "По запросу «{{query}}» не найдено ни ролей, ни людей",
+    "noMatchDetail": "Можно добавить роли Discord и людей, которых Orca видела на сервере {{server}}. Остальным Orca предложит обратиться к вам.",
+    "outsiders": "Остальным участникам сервера {{server}} Orca предложит обратиться к вам.",
+    "needsSetup": "Завершите настройку: привяжите Discord и установите Orca на сервер {{server}}. Затем выберите здесь роли или людей.",
+    "you": "вы"
+   },
+   "account": {
+    "descriptionOnHost": "Бот, который отвечает вам на хосте {{host}}, если упомянуть @Orca без имени бота.",
+    "description": "Бот, который отвечает вам, если упомянуть @Orca без имени бота. Настраивается для каждого сервера и для личных сообщений.",
+    "disconnectTitle": "Отключить сервер {{server}}?",
+    "disconnectNote": "Сервер {{server}} будет отключён от вашего аккаунта Orca. Убедитесь, что сервер больше не используется на других компьютерах с этим аккаунтом. Orca останется в Discord, если её там использует другой аккаунт Orca.",
+    "disconnect": "Отключить",
+    "dmAndFallback": "Личные сообщения и резервный бот",
+    "linkedAs": "Привязан аккаунт @{{username}}",
+    "globalDefaultLabel": "Бот по умолчанию для личных сообщений и серверов без отдельной настройки",
+    "noBotsInServer": "На этом сервере нет ботов",
+    "yourDefaultHere": "Ваш бот по умолчанию на этом сервере",
+    "serverDefaultLabel": "Ваш бот по умолчанию на сервере {{server}}",
+    "linkFromApp": "Привяжите Discord в Orca на компьютере, сопряжённом с хостом {{host}}.",
+    "unlinked": "Чтобы привязать аккаунт, добавьте Discord в разделе «Коннектор» или «Настройки › Аккаунты › Привязанные аккаунты»."
+   },
+   "signOut": {
+    "title": "Выйти из аккаунта Discord @{{username}}?",
+    "one": "Бот {{bots}} сейчас отвечает в Discord. Он перестанет отвечать, пока вы снова не войдёте как @{{username}}.",
+    "many": "Боты {{bots}} сейчас отвечают в Discord. Они перестанут отвечать, пока вы снова не войдёте как @{{username}}."
+   }
+  }
  },
  "plugins": {
   "blockedByTeam": "Заблокирован вашей командой.",

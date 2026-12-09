@@ -211,7 +211,6 @@ auto.components.sidebar.local.base.ref.suggestion.toast.promptBody
 auto.components.sidebar.preserved.branch.batch.toast.0e0379f24a
 auto.components.sidebar.preserved.branch.batch.toast.branchesToReview
 auto.components.sidebar.preserved.branch.batch.toast.cea24c2b7d
-auto.components.sidebar.preserved.branch.batch.toast.d42f1f14e0
 auto.components.sidebar.sidebarHostOptions.visibleHosts
 auto.components.sidebar.workspaceBatchActionLabels.deleteCount
 auto.components.sidebar.workspaceBatchActionLabels.sleepCount
@@ -270,6 +269,7 @@ auto.components.status.bar.StatusBar.claudeResetOptionLeftUntil
 auto.components.status.bar.StatusBar.claudeUseMultiKindTooltip
 auto.components.status.bar.StatusBar.claudeUseSingleKindTooltip
 auto.components.status.bar.StatusBar.rateLimitResetsAvailable
+auto.components.status.bar.StatusBar.rateLimitResetsUnsupportedAntigravity
 auto.components.status.bar.StatusBar.rateLimitResetsUnsupportedWsl
 auto.components.status.bar.StatusBar.staleCodexSessions
 auto.components.status.bar.StatusBar.useResetTooltip
@@ -317,6 +317,7 @@ bots.chats.runningCount
 bots.chats.showMoreCount
 bots.composio.filterConnected
 bots.composio.toolConnected
+bots.discord.whoCanAsk.addSelected
 bots.firstScreen.githubMany
 bots.firstScreen.linearMany
 bots.firstScreen.linearMore
@@ -366,6 +367,7 @@ browser.annotatePalette.noteCount
 browser.annotateSelection.annotateCount
 browser.annotateSelection.multiPlaceholder
 browser.annotateTray.elementCount
+browser.history.showMore
 browser.newTab.runningElsewhere
 components.native-chat.agentMessage.foldedCount
 components.native-chat.ask.questionCount
