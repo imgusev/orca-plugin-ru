@@ -6,6 +6,8 @@
   precheck   выход 0, если установленная Orca отличается от версии в HEAD, иначе 1.
              Дешёвая проверка для планировщика: пока версии совпадают,
              агент не запускается вовсе.
+             --close-finished-for ID закрывает вкладки завершённых запусков
+             указанной автоматизации перед проверкой версии.
   check      extract.py + build.py; печатает отчёт приёмки и непокрытые
              строки с ключами. Запоминает состояние до перевода.
   build      build.py + приёмка. Выход 0 только при чистом отчёте.
@@ -42,6 +44,7 @@ import plistlib
 import re
 import subprocess
 import sys
+import time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -86,6 +89,69 @@ def built_version() -> str:
 def committed_version() -> str:
     # extract.py обновляет рабочий ORCA_VERSION ещё до проверки и сборки.
     return sh("git", "show", "HEAD:ORCA_VERSION", quiet=True).strip()
+
+
+def orca_result(cli: str, *args: str, timeout: float = 6) -> dict:
+    raw = subprocess.check_output([cli, *args, "--json"], cwd=ROOT, timeout=timeout)
+    reply = json.loads(raw)
+    if not reply.get("ok"):
+        raise ValueError(f"Orca не выполнила {' '.join(args)}")
+    return reply["result"]
+
+
+def close_finished_automation_terminals(cli: str, automation_id: str) -> int:
+    automation = orca_result(cli, "automations", "show", automation_id)["automation"]
+    workspace_id = automation.get("workspaceId")
+    if not workspace_id or automation.get("reuseSession"):
+        return 0
+
+    runs = orca_result(cli, "automations", "runs", "--id", automation_id)["runs"]
+    finished = {
+        run["terminalPaneKey"]: run for run in runs
+        if run.get("workspaceId") == workspace_id and run["status"] == "completed"
+        and run.get("terminalPaneKey") and run.get("terminalPtyId")
+        and (run.get("outputSnapshot") or {}).get("content")
+    }
+    if not finished:
+        return 0
+
+    # У одноимённых вкладок и повторно открытых сессий могут быть новые процессы.
+    # Сверяем точную панель и PTY, состояние агента и то, что вкладка содержит одну панель.
+    listed = orca_result(cli, "terminal", "list", "--worktree", f"id:{workspace_id}",
+                         "--include-visual-layouts", "--limit", "200")
+    agents = orca_result(cli, "agent", "list")["agents"]
+    done = {agent["paneKey"] for agent in agents
+            if agent.get("worktreeId") == workspace_id and agent.get("state") == "done"}
+    terminals = {terminal["handle"]: terminal for terminal in listed["terminals"]}
+    current = os.environ.get("ORCA_TERMINAL_HANDLE")
+    deadline = time.monotonic() + 24
+    count = 0
+    for tab in visual_tabs(listed["visualLayouts"]):
+        pane = tab.get("panes") or {}
+        handle = pane.get("handle")
+        if pane.get("type") != "terminal" or not handle or handle == current:
+            continue
+        key = f'{tab["tabId"]}:{pane["leafId"]}'
+        run = finished.get(key)
+        if key not in done or not run or terminals.get(handle, {}).get("ptyId") != run["terminalPtyId"]:
+            continue
+        remaining = deadline - time.monotonic()
+        if remaining <= 0:
+            break
+        orca_result(cli, "terminal", "close", "--terminal", handle, "--tab", timeout=min(remaining, 6))
+        count += 1
+        print(f'Закрыта вкладка автоперевода №{run["runNumber"]}')
+    return count
+
+
+def visual_tabs(layouts: list[dict]):
+    pending = [layout["root"] for layout in layouts]
+    while pending:
+        node = pending.pop()
+        if node["type"] == "split":
+            pending.extend([node["first"], node["second"]])
+        else:
+            yield from node.get("tabs", [])
 
 
 def dec(value: str) -> str:
@@ -253,7 +319,12 @@ def pending_plural_candidates() -> list[str]:
 
 # --- команды -----------------------------------------------------------------
 
-def cmd_precheck(_: argparse.Namespace) -> int:
+def cmd_precheck(args: argparse.Namespace) -> int:
+    if args.close_finished_for:
+        try:
+            close_finished_automation_terminals(args.orca_cli, args.close_finished_for)
+        except (OSError, subprocess.SubprocessError, ValueError, KeyError) as err:
+            print(f"Не удалось очистить вкладки автоперевода: {err}", file=sys.stderr)
     inst, committed = installed_version(), committed_version()
     if inst == committed:
         print(f"Orca {inst} уже переведена — запуск не нужен")
@@ -566,7 +637,11 @@ def update_official_pr(previous: str, version: str, old: dict[str, str], tr: str
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = parser.add_subparsers(dest="cmd", required=True)
-    sub.add_parser("precheck").set_defaults(fn=cmd_precheck)
+    precheck = sub.add_parser("precheck")
+    precheck.add_argument("--close-finished-for", metavar="AUTOMATION_ID",
+                          help="закрыть завершённые вкладки указанной автоматизации")
+    precheck.add_argument("--orca-cli", default="orca", help="путь к CLI Orca для очистки вкладок")
+    precheck.set_defaults(fn=cmd_precheck)
     sub.add_parser("check").set_defaults(fn=cmd_check)
     sub.add_parser("build").set_defaults(fn=cmd_build)
     pub = sub.add_parser("publish")

@@ -3203,5 +3203,113 @@
     "few": "Показать ещё (осталось {{count}} записи)",
     "many": "Показать ещё (осталось {{count}} записей)",
     "other": "Показать ещё (осталось {{count}} записи)"
+  },
+  "auto.components.NativeChatResumeToast.groupNeedsYou": {
+    "one": "Требуется ваше участие · {{count}}",
+    "few": "Требуется ваше участие · {{count}}",
+    "many": "Требуется ваше участие · {{count}}",
+    "other": "Требуется ваше участие · {{count}}"
+  },
+  "auto.components.NativeChatResumeToast.groupResuming": {
+    "one": "Возобновляется · {{count}}",
+    "few": "Возобновляется · {{count}}",
+    "many": "Возобновляется · {{count}}",
+    "other": "Возобновляется · {{count}}"
+  },
+  "auto.components.NativeChatResumeToast.groupStopped": {
+    "one": "Остановлено · {{count}}",
+    "few": "Остановлено · {{count}}",
+    "many": "Остановлено · {{count}}",
+    "other": "Остановлено · {{count}}"
+  },
+  "browser.import.cookieWarning.partitionSkipped": {
+    "one": "Файлов cookie с нечитаемыми разделами сайтов: {{count}}.",
+    "few": "Файлов cookie с нечитаемыми разделами сайтов: {{count}}.",
+    "many": "Файлов cookie с нечитаемыми разделами сайтов: {{count}}.",
+    "other": "Файлов cookie с нечитаемыми разделами сайтов: {{count}}."
+  },
+  "browser.import.cookieWarning.undecryptable": {
+    "one": "Не удалось расшифровать файлы cookie ({{count}}). Попробуйте закрыть браузер или импортировать их из файла.",
+    "few": "Не удалось расшифровать файлы cookie ({{count}}). Попробуйте закрыть браузер или импортировать их из файла.",
+    "many": "Не удалось расшифровать файлы cookie ({{count}}). Попробуйте закрыть браузер или импортировать их из файла.",
+    "other": "Не удалось расшифровать файлы cookie ({{count}}). Попробуйте закрыть браузер или импортировать их из файла."
+  },
+  "browser.import.cookieWarning.writeRejected": {
+    "one": "Не удалось записать файлы cookie в сессию ({{count}}).",
+    "few": "Не удалось записать файлы cookie в сессию ({{count}}).",
+    "many": "Не удалось записать файлы cookie в сессию ({{count}}).",
+    "other": "Не удалось записать файлы cookie в сессию ({{count}})."
+  },
+  "browser.import.fileImported": {
+    "one": "Импортировано файлов cookie из файла: {{count}}.",
+    "few": "Импортировано файлов cookie из файла: {{count}}.",
+    "many": "Импортировано файлов cookie из файла: {{count}}.",
+    "other": "Импортировано файлов cookie из файла: {{count}}."
+  },
+  "browser.import.result.cookiesCount": {
+    "one": "Импортировано файлов cookie: {{count}}",
+    "few": "Импортировано файлов cookie: {{count}}",
+    "many": "Импортировано файлов cookie: {{count}}",
+    "other": "Импортировано файлов cookie: {{count}}"
+  },
+  "browser.import.result.extensionsAlready": {
+    "one": "Уже установлено {{count}} расширение",
+    "few": "Уже установлено {{count}} расширения",
+    "many": "Уже установлено {{count}} расширений",
+    "other": "Уже установлено {{count}} расширения"
+  },
+  "browser.import.result.extensionsCount": {
+    "one": "Установлено {{count}} расширение",
+    "few": "Установлено {{count}} расширения",
+    "many": "Установлено {{count}} расширений",
+    "other": "Установлено {{count}} расширения"
+  },
+  "browser.import.result.historyCount": {
+    "one": "Импортирована {{count}} страница",
+    "few": "Импортировано {{count}} страницы",
+    "many": "Импортировано {{count}} страниц",
+    "other": "Импортировано {{count}} страницы"
+  },
+  "browser.import.result.passwordsCount": {
+    "one": "Добавлен {{count}} пароль",
+    "few": "Добавлено {{count}} пароля",
+    "many": "Добавлено {{count}} паролей",
+    "other": "Добавлено {{count}} пароля"
+  },
+  "components.settings.workspaceCleanup.rules.matchingNow": {
+    "one": "Сейчас подходит: {{count}}",
+    "few": "Сейчас подходит: {{count}}",
+    "many": "Сейчас подходит: {{count}}",
+    "other": "Сейчас подходит: {{count}}"
+  },
+  "components.settings.workspaceCleanup.rules.matchingNowWithSize": {
+    "one": "Сейчас подходит: {{count}} · {{size}}",
+    "few": "Сейчас подходит: {{count}} · {{size}}",
+    "many": "Сейчас подходит: {{count}} · {{size}}",
+    "other": "Сейчас подходит: {{count}} · {{size}}"
+  },
+  "components.workspace.cleanup.footer.selectedWithSize": {
+    "one": "Выбрано: {{count}} · {{size}}",
+    "few": "Выбрано: {{count}} · {{size}}",
+    "many": "Выбрано: {{count}} · {{size}}",
+    "other": "Выбрано: {{count}} · {{size}}"
+  },
+  "components.workspace.cleanup.review.scannedHoursAgo": {
+    "one": "Проверено {{count}} ч назад",
+    "few": "Проверено {{count}} ч назад",
+    "many": "Проверено {{count}} ч назад",
+    "other": "Проверено {{count}} ч назад"
+  },
+  "components.workspace.cleanup.review.scannedMinutesAgo": {
+    "one": "Проверено {{count}} мин назад",
+    "few": "Проверено {{count}} мин назад",
+    "many": "Проверено {{count}} мин назад",
+    "other": "Проверено {{count}} мин назад"
+  },
+  "components.workspace.cleanup.review.scannedSecondsAgo": {
+    "one": "Проверено {{count}} с назад",
+    "few": "Проверено {{count}} с назад",
+    "many": "Проверено {{count}} с назад",
+    "other": "Проверено {{count}} с назад"
   }
 }
