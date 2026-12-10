@@ -333,6 +333,7 @@ bots.groups.panel.membersCount
 bots.groups.picked
 bots.import.nudgeMany
 bots.items.ask.answeredCount
+bots.items.ask.answeredSkippedCount
 bots.items.cancel.confirmMany
 bots.items.chat.moreItems
 bots.items.group.new

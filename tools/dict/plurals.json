@@ -3311,5 +3311,11 @@
     "few": "Проверено {{count}} с назад",
     "many": "Проверено {{count}} с назад",
     "other": "Проверено {{count}} с назад"
+  },
+  "bots.items.ask.answeredSkippedCount": {
+    "one": "Дан {{count}} ответ, пропущено: {{skipped}}",
+    "few": "Дано {{count}} ответа, пропущено: {{skipped}}",
+    "many": "Дано {{count}} ответов, пропущено: {{skipped}}",
+    "other": "Дано {{count}} ответа, пропущено: {{skipped}}"
   }
 }

@@ -25,7 +25,8 @@
   "opencode": {
    "updateRequired": "OpenCode не может безопасно запуститься с выбранной моделью на этой версии. Обновите OpenCode до поддерживаемой версии или уберите выбор модели.",
    "invalidConfig": "OpenCode не смог применить выбранный вариант модели к конфигурации запуска. Проверьте конфигурацию запуска OpenCode и повторите попытку или уберите выбор модели.",
-   "unsupportedLaunch": "OpenCode не может применить выбранный вариант модели к этому запуску. Запустите новый локальный терминал с поддерживаемыми аргументами или уберите выбор модели."
+   "unsupportedLaunch": "OpenCode не может применить выбранный вариант модели к этому запуску. Запустите новый локальный терминал с поддерживаемыми аргументами или уберите выбор модели.",
+   "notFound": "Не удалось найти OpenCode. Установите OpenCode, укажите в настройках полный путь к его исполняемому файлу или оставьте модель невыбранной."
   }
  },
  "csv": {
@@ -655,6 +656,7 @@
    "clearNotes": "Очистить заметки",
    "resetZoom": "Сбросить масштаб",
    "resetViewport": "Сбросить размер области просмотра",
+   "stopFitWidth": "Отключить подгонку по ширине",
    "findOnPage": "Найти на странице",
    "profile": "Профиль",
    "annotateModeWithShortcut": "Аннотации, захват или рисование ({{value0}})",
@@ -828,8 +830,6 @@
    "title": "Импорт из вашего браузера",
    "subtitle": "Выберите данные для переноса во встроенный браузер",
    "fromLabel": "Из",
-   "closeBrowserHint": "Полностью закройте {{browser}} перед импортом",
-   "sshDestinationHint": "Файлы cookie импортируются на {{host}}. Пароли, история и расширения сохраняются на этом устройстве.",
    "noBrowsers": "На этом устройстве нет поддерживаемых браузеров.",
    "detectingBrowsers": "Поиск установленных браузеров…",
    "chromiumOnly": "Только браузеры на базе Chromium",
@@ -868,8 +868,8 @@
    "actionShort": "Импорт",
    "completeSubtitle": "Сводка по {{browser}}",
    "completeSubtitleGeneric": "Проверьте результаты импорта ниже",
-   "remoteCookiesOnlyHint": "Файлы cookie импортируются на {{host}}. Пароли, история и расширения импортируются только в локальные профили.",
    "localProfilesOnly": "Только локальные профили",
+   "cookiesHost": "Импорт на {{host}}",
    "status": {
     "success": "Импортировано",
     "warning": "Импорт завершён с предупреждениями",
@@ -1755,7 +1755,17 @@
    "diffEncodingKeywordCharset": "набор символов",
    "searchFileEncodings": "Поиск по кодировкам",
    "inlineBlameDescription": "Показывать в конце строки под курсором, кто и когда изменил её последним.",
-   "inlineBlameKeywordBlame": "авторство"
+   "inlineBlameKeywordBlame": "авторство",
+   "defaultWorktreeHost": {
+    "title": "Хост по умолчанию для новых worktree",
+    "description": "Этот хост заранее выбирается в поле «Запускать на» при создании worktree, если проект на нём настроен.",
+    "automatic": "Автоматически",
+    "automaticDetail": "Как у активной рабочей области",
+    "keywordHost": "хост по умолчанию",
+    "keywordRemote": "удалённый хост",
+    "keywordRunOn": "запускать на",
+    "keywordServer": "сервер"
+   }
   },
   "network": {
    "proxyUrlErrors": {
@@ -1792,7 +1802,7 @@
    "fileChangedOnDisk": "{{file}} изменился на диске",
    "pictureCurrent": "Текущая картина",
    "agent": "Агент",
-   "agentModelDescription": "Используется для ботов и автоматики. Новая модель применяется к новым разговорам; Home Chat сохраняет свой текущий.",
+   "agentModelDescription": "Используется в чатах ботов и автоматизациях. В существующих домашних чатах новая модель и настройки применяются со следующего сообщения.",
    "permissions": "Разрешения",
    "permissionsDescription": "Разрешение на начало новых сессий. Все, что за пределами этого, запрашивается на сессии.",
    "active": "Активно",
@@ -1854,7 +1864,6 @@
    "title": "Боты",
    "description": "Ваш партнер по ИИ с именем, памятью и автоматизацией.",
    "slackConnected": "Подключено",
-   "permissionSameAsChats": "То же самое, что чаты",
    "permissionDefaultShort": "По умолчанию",
    "permissionDefaultTooltip": "Из раздела «Настройки → Агенты»",
    "permissionDefaultTooltipOnHost": "Из раздела «Настройки → Агенты» на {{host}}",
@@ -3616,6 +3625,7 @@
     "ports": {
      "serverPortForward": {
       "updateServer": "Не удалось пробросить порт {{port}} с {{host}}. Обновите Orca на {{host}} и повторите попытку.",
+      "unavailableInWeb": "Не удалось пробросить порт {{port}} с {{host}}. В веб-клиенте проброс портов недоступен.",
       "failed": "Не удалось пробросить порт {{port}} с {{host}}. Проверьте соединение и повторите попытку.",
       "forwarded": "Порт {{port}} проброшен с {{host}}",
       "opened": "Адрес {{address}} открыт в браузере по умолчанию.",
@@ -6276,10 +6286,10 @@
         "uploadingFiles_other": "Загрузка файлов в среду выполнения: {{count}}…",
         "uploadingFilesToRemote_one": "Загрузка {{count}} файла на удалённый хост…",
         "uploadingFilesToRemote_other": "Загрузка файлов на удалённый хост: {{count}}…",
+        "uploadingFiles": "Загрузка файлов в среду выполнения: {{count}}…",
         "skippedSymlinks": "Пропущено символьных ссылок: {{count}}.",
         "skippedItems": "Пропущено элементов: {{count}}.",
         "failedUploads": "Не удалось загрузить файлов: {{count}}.",
-        "uploadingFiles": "Загрузка файлов в среду выполнения: {{count}}…",
         "uploadingFilesToRemote": "Загрузка файлов на удалённый хост: {{count}}…"
        }
       }
@@ -6823,16 +6833,16 @@
       "claudeLimitResetsAvailable_one": "Доступен {{count}} сброс лимита",
       "claudeLimitResetsAvailable_other": "Доступно {{count}} сброса лимита",
       "staleCodexSessions": "Сессий Codex всё ещё на старом аккаунте: {{count}}.",
-      "rateLimitResetsUnsupportedWsl": "Доступно сбросов: {{count}} · пока без поддержки WSL",
-      "rateLimitResetsUnsupportedAntigravity": "Доступно сбросов лимита: {{count}} · получите в Antigravity",
-      "rateLimitResetsAvailable": "Доступно сбросов лимита: {{count}}",
-      "useResetTooltip": "Будет использован один сброс лимита · доступно: {{count}}",
       "claudeResetKindSession": "сбросы пятичасового лимита",
       "claudeResetKindWeekly": "сбросы недельного лимита",
       "claudeResetKindFable": "возвраты расхода Fable",
       "claudeResetKindFull": "полные сбросы",
       "claudeUseMultiKindTooltip": "Будет использован один сброс лимита · доступно: {{count}}",
       "claudeLimitResetsAvailable": "Доступно сбросов лимита: {{count}}",
+      "rateLimitResetsUnsupportedWsl": "Доступно сбросов: {{count}} · пока без поддержки WSL",
+      "rateLimitResetsUnsupportedAntigravity": "Доступно сбросов лимита: {{count}} · получите в Antigravity",
+      "rateLimitResetsAvailable": "Доступно сбросов лимита: {{count}}",
+      "useResetTooltip": "Будет использован один сброс лимита · доступно: {{count}}",
       "claudeLimitResetsAvailable_few": "Доступно {{count}} сброса лимита",
       "claudeLimitResetsAvailable_many": "Доступно {{count}} сбросов лимита",
       "claudeResetKindFable_few": "возвраты расхода Fable",
@@ -8962,11 +8972,11 @@
      "hostVmSuspended": "Приостановлена",
      "hostVmWaking": "Пробуждение…",
      "hostVmProvisioning": "Подготовка…",
+     "groupProjectsRemained": "Вложенных проектов после удаления группы осталось {{remaining}} из {{count}}.",
      "showChildWorkspaces": "Показать дочерних рабочих областей: {{count}}",
      "hideChildWorkspaces": "Скрыть дочерних рабочих областей: {{count}}",
      "childCount": "Дочерних: {{count}}",
      "projectGroupRefreshSuccess": "Добавлено проектов в {{group}}: {{count}}",
-     "groupProjectsRemained": "Вложенных проектов после удаления группы осталось {{remaining}} из {{count}}.",
      "projectGroupRefreshSuccess_few": "Добавлено {{count}} проекта в {{group}}",
      "projectGroupRefreshSuccess_many": "Добавлено {{count}} проектов в {{group}}"
     },
@@ -19255,6 +19265,7 @@
       "appearanceMatchOrca": "Как в Orca",
       "appearanceLight": "Светлая",
       "appearanceDark": "Тёмная",
+      "fitWidth": "Подогнать по ширине",
       "zoomPercent": "Масштаб {{value0}}%"
      },
      "GrabConfirmationSheet": {
@@ -21358,6 +21369,10 @@
     "codexManagedNotSignedIn": "Вход в этот аккаунт Codex не выполнен. Войдите снова в настройках аккаунтов Codex.",
     "antigravityNotSignedIn": "Вход в Antigravity не выполнен. Войдите в разделе «Настройки → Аккаунты → Antigravity». Затем отправьте сообщение ещё раз.",
     "antigravitySystemNotSignedIn": "Вход в Antigravity не выполнен. Войдите, запустив `agy` на компьютере, где работает этот чат, и отправьте сообщение ещё раз.",
+    "antigravityAccountTypeUnsupported": "Antigravity не поддерживает выбранный тип аккаунта. Обновите Antigravity или смените тип аккаунта в настройках.",
+    "antigravityCloudProjectMissing": "Для агентской платформы Google нужен проект Google Cloud. Выполните `gcloud config set project <id>` или укажите проект в настройках.",
+    "antigravityApiKeyUnreadable": "На этом компьютере не удалось прочитать ключ API Gemini, сохранённый для Antigravity. Сохраните его ещё раз в разделе «Настройки → Аккаунты → Antigravity».",
+    "antigravityApiKeyMissing": "Для Antigravity не сохранён ключ API Gemini, и переменная GEMINI_API_KEY не задана. Добавьте ключ в разделе «Настройки → Аккаунты → Antigravity».",
     "cliMissing": "{{agent}} не найден на компьютере, где работает этот чат. Установите его или проверьте поле «Команда» в разделе «Настройки → Агенты».",
     "cliMissingInWslDistro": "{{agent}} не установлен в дистрибутиве WSL {{distro}}. Установите его внутри {{distro}} или проверьте команду в «Настройки → Агенты».",
     "signInFirst": "Сначала войдите.",
@@ -24303,8 +24318,23 @@
     "localOnlyNotice": "Низкоуровневые настройки совместимости для устранения неполадок. Они сохраняются на этом компьютере отдельно от настроек на {{host}}."
    },
    "mobile": {
-    "localOnlyNotice": "Управляйте терминалами и агентами с телефона. Настройки действуют только на этом компьютере и не применяются к {{host}}.",
-    "pairingLocalOnlyNotice": "Этот QR-код предназначен только для сопряжения с этим компьютером и не подходит для {{host}}."
+    "remoteHostDescription": "Управляйте терминалами и агентами на {{host}} с телефона.",
+    "remote": {
+     "title": "Подключить телефон к {{host}}",
+     "overview": "Телефон подключается напрямую к {{host}}.",
+     "offline": "{{host}} не в сети. Чтобы подключить телефон, снова подключитесь к {{host}}.",
+     "updateRequired": "Обновите Orca на {{host}}, чтобы подключить телефон отсюда.",
+     "terminalFallback": "До обновления выполните эту команду в терминале на {{host}}:",
+     "pathGroup": "Способ подключения телефона к {{host}}",
+     "relayDescription": "Телефон может подключаться через мобильную сеть или любую сеть Wi‑Fi. Используется аккаунт Orca на {{host}}.",
+     "localDescription": "Подключите телефон к той же локальной сети или сети Tailscale, что и {{host}}.",
+     "relaySignedOutTitle": "Для работы Orca Relay войдите в аккаунт Orca на {{host}}.",
+     "signInWaiting": "Подтвердите вход в браузере. Код подтверждения: {{code}}",
+     "signInHost": "Войти в аккаунт Orca на {{host}}",
+     "relayNotEntitled": "Orca Relay недоступен в аккаунте Orca, используемом на {{host}}.",
+     "useRelay": "Использовать Orca Relay",
+     "relayOnlyNote": "Только через Orca Relay: {{host}} принимает лишь локальные подключения, поэтому телефон подключается через Orca Relay."
+    }
    },
    "repositoryHooks": {
     "availableEnvVars": "Доступные переменные окружения"
@@ -24907,6 +24937,7 @@
    "fileDuplicateFailed": "Не удалось создать копию «{{name}}».",
    "fileCreateFailed": "Не удалось создать «{{name}}».",
    "undoCreateKeptContent": "В «{{name}}» появилось содержимое после создания, поэтому объект сохранился при отмене.",
+   "redoDeleteKeptChanges": "После отмены удаления в «{{name}}» появились изменения, поэтому Orca пропустила удаление при повторе действия.",
    "fileMoveFailed": "Не удалось переместить «{{name}}».",
    "fileRenameFailed": "Не удалось переименовать «{{name}}».",
    "worktreeCreateFailed": "Не удалось создать worktree.",
@@ -26069,6 +26100,7 @@
    "full": "Корень репозитория",
    "back": "Назад к {{path}}",
    "retry": "Повторить",
+   "startingDistro": "Запуск {{distro}}…",
    "sparseStatus": "Разреженный checkout",
    "scopeDetails": "Об области разреженного checkout",
    "scopeExplanation": "Выбор папки меняет только то, что вы видите, а не набор выкачанных файлов. «Корень репозитория» включает выкачанный корень и файлы из родительских каталогов.",
@@ -27173,7 +27205,10 @@
  "wslMove": {
   "entry": {
    "hostRow": "Перенести проекты с этого дистрибутива…",
-   "projectMenu": "Перенести на хост {{distro}}…"
+   "projectMenu": "Перенести на хост {{distro}}…",
+   "hostRowOffer_one": "{{count}} проект открывает файлы этого дистрибутива из Windows.",
+   "hostRowOffer_other": "Проектов, открывающих файлы этого дистрибутива из Windows: {{count}}.",
+   "hostRowOfferMove": "Перенести проекты…"
   },
   "blockers": {
    "title": "Прежде чем переносить эти проекты",
@@ -27191,6 +27226,7 @@
    "windowsGitTooOld": "Обновите Git для Windows с {{version}} до версии 2.31 или новее и снова выберите «Восстановить».",
    "blockedTitle": "Восстановление завершилось без изменений",
    "blockedMissing": "{{path}} (папка отсутствует)",
+   "blockedUnreadable": "{{path}} (у Orca нет доступа к папке)",
    "blockedOutOfReach": "{{path}} (недоступен для этого Git)",
    "blockedOtherRepo": "{{path}} (в папке теперь находится worktree другого репозитория)",
    "blockedWindowsGit": "Нужно восстановить ссылки на все worktree. Не удалось восстановить: {{list}}. Если папки worktree больше нет, запустите в проекте через Git для Windows команду git worktree remove --force с путём к этой папке. В остальных случаях проверьте список командой git worktree list там же. Затем снова выберите «Восстановить».",
@@ -27375,7 +27411,7 @@
    "titleOne": "Перенести 1 проект на хост {{distro}}",
    "titleMany": "Перенести проекты на хост {{distro}} (количество: {{n}})",
    "why": "Git и терминалы будут работать быстрее и надёжнее.",
-   "waits": "Если в этих проектах ещё что-то запущено, перенос начнётся после завершения этих процессов. Orca не останавливает их автоматически.",
+   "waits": "Проекты можно перенести после завершения запущенных в них задач. Orca не останавливает их автоматически.",
    "move": "Перенести…",
    "notNow": "Не сейчас",
    "dontAskAgain": "Больше не спрашивать",
@@ -28305,6 +28341,7 @@
    "agent": "Агент",
    "agentInChat": "Агент этого чата",
    "agentInChatHelp": "Пробег в чате продолжается на агенте этого чата.",
+   "sessionInChat": "Продолжает чат",
    "agentSameAsBot": "В оригинале: {{name}}"
   },
   "botEvents": {
@@ -31786,7 +31823,31 @@
     "cancel": "Отмена",
     "done": "Готово",
     "more": "Ещё",
-    "select": "Выберите {{title}}"
+    "select": "Выберите {{title}}",
+    "waitingOn": {
+     "ciChecks": "проверки CI",
+     "githubActionsBuild": "сборка GitHub Actions",
+     "prMerge": "слияние PR",
+     "prClose": "закрытие PR",
+     "prReview": "ревью PR",
+     "githubReply": "ответ в GitHub",
+     "prUpdate": "обновление PR",
+     "githubIssue": "Задача GitHub",
+     "securityAlert": "оповещение безопасности",
+     "githubEvent": "событие GitHub",
+     "slackReply": "ответ в Slack",
+     "slackReaction": "реакция в Slack",
+     "linearIssue": "Задача Linear",
+     "email": "письмо",
+     "calendarEvent": "событие календаря",
+     "webhook": "вебхук",
+     "event": "событие",
+     "automation": "автоматизация"
+    },
+    "waitingOnReminder": "Ожидается напоминание",
+    "waitingOnUntil": "Ожидание · {{what}} · до {{when}}",
+    "waitingOnReminderAt": "Ожидается напоминание · {{when}}",
+    "waitingOnEvent": "Ожидание · {{what}}"
    },
    "selected": "выбрано: {{count}}",
    "stale": {
@@ -31867,6 +31928,9 @@
     "sendOther": "Отправить ответ",
     "answered": "Ответить",
     "answeredCount": "Дано ответов: {{count}} из {{total}}",
+    "answeredSkippedCount": "Ответов: {{count}}, пропущено: {{skipped}}",
+    "skip": "Пропустить",
+    "skipQuestion": "Пропустить вопрос",
     "change": "Изменить",
     "replaced": "Агент задал новый вопрос. Прочитайте его, а затем ответьте.",
     "replacedByNewer": "Заменено более новым вопросом",
@@ -31876,7 +31940,11 @@
     "changeAnswer": "{{question}}: {{answer}}. Изменить ответ",
     "heldImagesLimit": "Ответы отправляются одним комментарием. Лимит изображений — {{max}}. Сначала отправьте подготовленные ответы или удалите часть изображений.",
     "heldSkillsLimit": "Ответы отправляются одним комментарием. Лимит навыков — {{max}}. Сначала отправьте подготовленные ответы или удалите часть навыков.",
-    "heldTextLimit": "Ответы отправляются одним комментарием длиной до {{max}} символов. Сократите один из ответов и повторите попытку."
+    "heldTextLimit": "Ответы отправляются одним комментарием длиной до {{max}} символов. Сократите один из ответов и повторите попытку.",
+    "answeredSkippedCount_one": "Дан {{count}} ответ, пропущено: {{skipped}}",
+    "answeredSkippedCount_few": "Дано {{count}} ответа, пропущено: {{skipped}}",
+    "answeredSkippedCount_many": "Дано {{count}} ответов, пропущено: {{skipped}}",
+    "answeredSkippedCount_other": "Дано {{count}} ответа, пропущено: {{skipped}}"
    },
    "readMoreClosedFailed": "Читать далее Закрытые статьи не удалось",
    "wait": {
@@ -32789,6 +32857,9 @@
    "needAttention_other": "{{count}} требует внимания",
    "busy": "В работе",
    "busyOn": "В работе: {{names}}"
+  },
+  "plugins": {
+   "unavailableOnPage": "Недоступно на этой странице"
   }
  },
  "files": {
