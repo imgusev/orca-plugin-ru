@@ -74,6 +74,7 @@ auto.components.editor.CsvViewer.rowCount
 auto.components.editor.HtmlDocPreview.allowDirectories
 auto.components.editor.HtmlDocPreview.multipleAssetsFailedNotice
 auto.components.editor.IpynbViewer.cellCount
+auto.components.feature.wall.reviewStoryboard.loadedNotes
 auto.components.github.PRFilterPickers.clearSelected
 auto.components.github.PRFilterSections.authorCount
 auto.components.github.PRFilterSections.labelCount
@@ -371,11 +372,17 @@ browser.annotatePalette.noteCount
 browser.annotateSelection.annotateCount
 browser.annotateSelection.multiPlaceholder
 browser.annotateTray.elementCount
+browser.cookieImport.agentPrompt.titleMany
 browser.history.showMore
 browser.import.cookieWarning.partitionSkipped
 browser.import.cookieWarning.undecryptable
 browser.import.cookieWarning.writeRejected
+browser.import.cookiesAppBound
+browser.import.cookiesKeyringUnavailable
+browser.import.cookiesPartitionSkipped
+browser.import.cookiesUndecryptable
 browser.import.fileImported
+browser.import.passwordsUndecryptableCsvHint
 browser.import.result.cookiesCount
 browser.import.result.extensionsAlready
 browser.import.result.extensionsCount
@@ -405,6 +412,7 @@ components.native-chat.workerDock.questions
 components.native-chat.workerDock.runningCount
 components.notes.sendButton.sendShort
 components.orchestration.workerAutoClose.bannerFinished
+components.orchestration.workerAutoClose.bannerFinishedShort
 components.settings.workspaceCleanup.activity.failed
 components.settings.workspaceCleanup.activity.failedCount
 components.settings.workspaceCleanup.activity.kept
