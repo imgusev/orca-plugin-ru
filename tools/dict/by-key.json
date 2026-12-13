@@ -4,5 +4,6 @@
  "auto.lib.open.in.app.catalog.d62b12e98a": null,
  "auto.lib.agent.catalog.9e2a9bb87b": null,
  "auto.lib.agent.catalog.bf53f09bf8": null,
- "settings.appearance.worktreeCardStyle.minimal": "Минималистичный"
+ "settings.appearance.worktreeCardStyle.minimal": "Минималистичный",
+ "auto.components.settings.BrowserLinkPlacementSetting.tab": "Вкладка"
 }

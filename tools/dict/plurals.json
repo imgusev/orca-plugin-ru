@@ -3365,5 +3365,95 @@
     "few": "Закроется через {{countdown}}",
     "many": "Закроется через {{countdown}}",
     "other": "Закроется через {{countdown}}"
+  },
+  "auto.components.right.sidebar.SourceControl.discardStagedKeptWorktree": {
+    "one": "Из индекса убран {{count}} файл без изменения рабочей копии",
+    "few": "Из индекса убрано {{count}} файла без изменения рабочих копий",
+    "many": "Из индекса убрано {{count}} файлов без изменения рабочих копий",
+    "other": "Из индекса убрано {{count}} файла без изменения рабочих копий"
+  },
+  "auto.components.rightSidebar.checksPanel.commentTime.minutesAgo": {
+    "one": "{{count}} мин назад",
+    "few": "{{count}} мин назад",
+    "many": "{{count}} мин назад",
+    "other": "{{count}} мин назад"
+  },
+  "auto.components.rightSidebar.checksPanel.commentTime.hoursAgo": {
+    "one": "{{count}} ч назад",
+    "few": "{{count}} ч назад",
+    "many": "{{count}} ч назад",
+    "other": "{{count}} ч назад"
+  },
+  "auto.components.rightSidebar.checksPanel.commentTime.daysAgo": {
+    "one": "{{count}} дн. назад",
+    "few": "{{count}} дн. назад",
+    "many": "{{count}} дн. назад",
+    "other": "{{count}} дн. назад"
+  },
+  "auto.components.rightSidebar.checksPanel.commentTime.monthsAgo": {
+    "one": "{{count}} мес. назад",
+    "few": "{{count}} мес. назад",
+    "many": "{{count}} мес. назад",
+    "other": "{{count}} мес. назад"
+  },
+  "auto.components.rightSidebar.checksPanel.commentTime.yearsAgo": {
+    "one": "{{count}} год назад",
+    "few": "{{count}} года назад",
+    "many": "{{count}} лет назад",
+    "other": "{{count}} года назад"
+  },
+  "auto.components.status.bar.StatusBar.a95969101f": {
+    "one": "{{value0}} кредит",
+    "few": "{{value0}} кредита",
+    "many": "{{value0}} кредитов",
+    "other": "{{value0}} кредита"
+  },
+  "auto.components.status.bar.tooltip.87b5bda4d3": {
+    "one": "доступен {{value0}} кредит",
+    "few": "доступно {{value0}} кредита",
+    "many": "доступно {{value0}} кредитов",
+    "other": "доступно {{value0}} кредита"
+  },
+  "bots.whoCanAsk.removeAllPrompt": {
+    "one": "Убрать всех ({{count}})?",
+    "few": "Убрать всех ({{count}})?",
+    "many": "Убрать всех ({{count}})?",
+    "other": "Убрать всех ({{count}})?"
+  },
+  "components.workspace.cleanup.browse.shown": {
+    "one": "Показано: {{count}}",
+    "few": "Показано: {{count}}",
+    "many": "Показано: {{count}}",
+    "other": "Показано: {{count}}"
+  },
+  "components.workspace.cleanup.browse.undeletable": {
+    "one": "Нельзя удалить {{count}} рабочую область",
+    "few": "Нельзя удалить {{count}} рабочие области",
+    "many": "Нельзя удалить {{count}} рабочих областей",
+    "other": "Нельзя удалить {{count}} рабочие области"
+  },
+  "components.workspace.cleanup.footer.deleteCount": {
+    "one": "Удалить: {{count}}",
+    "few": "Удалить: {{count}}",
+    "many": "Удалить: {{count}}",
+    "other": "Удалить: {{count}}"
+  },
+  "components.workspace.cleanup.footer.unsaved": {
+    "one": "{{count}} рабочая область с несохранёнными файлами",
+    "few": "{{count}} рабочие области с несохранёнными файлами",
+    "many": "{{count}} рабочих областей с несохранёнными файлами",
+    "other": "{{count}} рабочие области с несохранёнными файлами"
+  },
+  "settings.bots.tidyUp.showAll": {
+    "one": "Показать все ({{count}})",
+    "few": "Показать все ({{count}})",
+    "many": "Показать все ({{count}})",
+    "other": "Показать все ({{count}})"
+  },
+  "sourceControl.multiRepo.batchCommit": {
+    "one": "Коммит ({{count}})",
+    "few": "Коммит ({{count}})",
+    "many": "Коммит ({{count}})",
+    "other": "Коммит ({{count}})"
   }
 }

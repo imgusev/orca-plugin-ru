@@ -108,6 +108,7 @@ auto.components.right.sidebar.SourceControl.compareBaseCommitsAhead
 auto.components.right.sidebar.SourceControl.compareBaseCommitsBehind
 auto.components.right.sidebar.SourceControl.conflictCount
 auto.components.right.sidebar.SourceControl.discardFailed
+auto.components.right.sidebar.SourceControl.discardStagedKeptWorktree
 auto.components.right.sidebar.SourceControl.noteCount
 auto.components.right.sidebar.SourceControl.scopeCommitCount
 auto.components.right.sidebar.SourceControl.scopeFileCount
@@ -139,6 +140,11 @@ auto.components.rightSidebar.FolderWorkspacePrChecksPanel.pendingCountLabel
 auto.components.rightSidebar.FolderWorkspacePrChecksPanel.worktreeCountLabel
 auto.components.rightSidebar.FolderWorkspaceSourceControl.changeCount
 auto.components.rightSidebar.FolderWorkspaceWorktreesPanel.attachedCount
+auto.components.rightSidebar.checksPanel.commentTime.daysAgo
+auto.components.rightSidebar.checksPanel.commentTime.hoursAgo
+auto.components.rightSidebar.checksPanel.commentTime.minutesAgo
+auto.components.rightSidebar.checksPanel.commentTime.monthsAgo
+auto.components.rightSidebar.checksPanel.commentTime.yearsAgo
 auto.components.settings.NotificationHostToggles.offCount
 auto.components.settings.PluginAuthor.shownPluginCount
 auto.components.settings.PluginInstallConsent.allPermissions
@@ -263,6 +269,7 @@ auto.components.status.bar.RemoteServerUpdateStatusSegment.updatedCount
 auto.components.status.bar.SkillUpdateStatusSegment.runningSkills
 auto.components.status.bar.SshStatusSegment.moreSshHostMatches
 auto.components.status.bar.SshStatusSegment.moreSshHosts
+auto.components.status.bar.StatusBar.a95969101f
 auto.components.status.bar.StatusBar.claudeLimitResetsAvailable
 auto.components.status.bar.StatusBar.claudeResetKindFable
 auto.components.status.bar.StatusBar.claudeResetKindFull
@@ -281,6 +288,7 @@ auto.components.status.bar.WorkspaceSpaceManagerPanel.removedFromSpace
 auto.components.status.bar.WorkspaceSpaceManagerPanel.selectedCount
 auto.components.status.bar.WorkspaceSpaceManagerPanel.topLevelItems
 auto.components.status.bar.resource.manager.terminal.copy.terminalSessionCount
+auto.components.status.bar.tooltip.87b5bda4d3
 auto.components.status.bar.tooltip.rateLimitResetsAvailable
 auto.components.status.bar.workspaceSpaceDecision.activeAgents
 auto.components.status.bar.workspaceSpaceDecision.browserTabsOpen
@@ -364,6 +372,7 @@ bots.webhooks.rotate.stopCancels
 bots.whoCanAsk.addMany
 bots.whoCanAsk.addedCount
 bots.whoCanAsk.cap
+bots.whoCanAsk.removeAllPrompt
 bots.whoCanAsk.selected
 bots.whoCanAsk.showMore
 bots.workspaces.moreAgents
@@ -424,10 +433,12 @@ components.settings.workspaceCleanup.enable.summary
 components.settings.workspaceCleanup.rules.inactiveDescription
 components.settings.workspaceCleanup.rules.matchingNow
 components.settings.workspaceCleanup.rules.matchingNowWithSize
+components.workspace.cleanup.browse.shown
+components.workspace.cleanup.browse.undeletable
 components.workspace.cleanup.confirm.showMore
+components.workspace.cleanup.footer.deleteCount
 components.workspace.cleanup.footer.selected
-components.workspace.cleanup.footer.selectedWithSize
-components.workspace.cleanup.group.selected
+components.workspace.cleanup.footer.unsaved
 components.workspace.cleanup.review.scannedHoursAgo
 components.workspace.cleanup.review.scannedMinutesAgo
 components.workspace.cleanup.review.scannedSecondsAgo
@@ -461,6 +472,7 @@ settings.bots.memoryHistory.forgotMany
 settings.bots.memoryHistory.keptMany
 settings.bots.memoryLines
 settings.bots.skills.showMore
+settings.bots.tidyUp.showAll
 settings.bots.tools.fromYours
 settings.bots.tools.fromYoursOpen
 settings.browser.passwords.accountCount
@@ -483,7 +495,7 @@ sidebar.agentSummary.showIdleChildren
 sidebar.cardSlot.needYouCount
 sidebar.hiddenProjects.sectionTitle
 sidebar.wslMoved.sectionTitle
-sourceControl.multiRepo.batchCommitPlaceholder
+sourceControl.multiRepo.batchCommit
 sourceControl.multiRepo.batchCommitStaged
 sourceControl.multiRepo.batchPushPr
 sourceControl.multiRepo.batchStageAllAndCommit
