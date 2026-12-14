@@ -3455,5 +3455,65 @@
     "few": "Коммит ({{count}})",
     "many": "Коммит ({{count}})",
     "other": "Коммит ({{count}})"
+  },
+  "agentCliUpdate.machinesCount": {
+    "one": "{{count}} компьютер",
+    "few": "{{count}} компьютера",
+    "many": "{{count}} компьютеров",
+    "other": "{{count}} компьютера"
+  },
+  "agentCliUpdate.retryFailedCount": {
+    "one": "Повторить неудачные обновления ({{count}})",
+    "few": "Повторить неудачные обновления ({{count}})",
+    "many": "Повторить неудачные обновления ({{count}})",
+    "other": "Повторить неудачные обновления ({{count}})"
+  },
+  "agentCliUpdate.updateAllCount": {
+    "one": "Обновить все ({{count}})",
+    "few": "Обновить все ({{count}})",
+    "many": "Обновить все ({{count}})",
+    "other": "Обновить все ({{count}})"
+  },
+  "bots.batchMenu.markCountRead": {
+    "one": "Отметить прочитанным: {{count}}",
+    "few": "Отметить прочитанными: {{count}}",
+    "many": "Отметить прочитанными: {{count}}",
+    "other": "Отметить прочитанными: {{count}}"
+  },
+  "bots.batchMenu.markCountUnread": {
+    "one": "Отметить непрочитанным: {{count}}",
+    "few": "Отметить непрочитанными: {{count}}",
+    "many": "Отметить непрочитанными: {{count}}",
+    "other": "Отметить непрочитанными: {{count}}"
+  },
+  "sidebar.windowMarker.aggregateDone": {
+    "one": "Готово: {{count}}",
+    "few": "Готово: {{count}}",
+    "many": "Готово: {{count}}",
+    "other": "Готово: {{count}}"
+  },
+  "sidebar.windowMarker.aggregateFailed": {
+    "one": "Не удалось: {{count}}",
+    "few": "Не удалось: {{count}}",
+    "many": "Не удалось: {{count}}",
+    "other": "Не удалось: {{count}}"
+  },
+  "sidebar.windowMarker.aggregateNeedsYou": {
+    "one": "Ждёт вас: {{count}}",
+    "few": "Ждут вас: {{count}}",
+    "many": "Ждут вас: {{count}}",
+    "other": "Ждут вас: {{count}}"
+  },
+  "sidebar.windowMarker.aggregateWorking": {
+    "one": "Работает: {{count}}",
+    "few": "Работают: {{count}}",
+    "many": "Работают: {{count}}",
+    "other": "Работают: {{count}}"
+  },
+  "sidebar.windowMenu.moveCountBackToMainWindow": {
+    "one": "Вернуть в главное окно: {{count}}",
+    "few": "Вернуть в главное окно: {{count}}",
+    "many": "Вернуть в главное окно: {{count}}",
+    "other": "Вернуть в главное окно: {{count}}"
   }
 }

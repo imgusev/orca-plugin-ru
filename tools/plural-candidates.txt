@@ -12,6 +12,9 @@ accounts.claude.switchSessions.sharedOther
 accounts.claude.switchSessions.strandedOther
 accounts.claude.switchSessions.uncheckedOther
 activityInbox.pickedCount
+agentCliUpdate.machinesCount
+agentCliUpdate.retryFailedCount
+agentCliUpdate.updateAllCount
 auto.components.GitHubItemDialog.reactionCount
 auto.components.GitLabItemDialog.approvalsRemaining
 auto.components.GitLabItemDialog.approvalsRemainingOfRequired
@@ -322,6 +325,8 @@ bots.apps.addedCount
 bots.automations.all
 bots.automations.google.minutesBefore
 bots.automations.pausedCount
+bots.batchMenu.markCountRead
+bots.batchMenu.markCountUnread
 bots.chats.needsYouCount
 bots.chats.older
 bots.chats.olderStep
@@ -494,6 +499,11 @@ sidebar.agentSummary.idleChildCount
 sidebar.agentSummary.showIdleChildren
 sidebar.cardSlot.needYouCount
 sidebar.hiddenProjects.sectionTitle
+sidebar.windowMarker.aggregateDone
+sidebar.windowMarker.aggregateFailed
+sidebar.windowMarker.aggregateNeedsYou
+sidebar.windowMarker.aggregateWorking
+sidebar.windowMenu.moveCountBackToMainWindow
 sidebar.wslMoved.sectionTitle
 sourceControl.multiRepo.batchCommit
 sourceControl.multiRepo.batchCommitStaged
