@@ -3515,5 +3515,35 @@
     "few": "Вернуть в главное окно: {{count}}",
     "many": "Вернуть в главное окно: {{count}}",
     "other": "Вернуть в главное окно: {{count}}"
+  },
+  "auto.components.NativeChatResumeToast.didntResumeOn": {
+    "one": "На {{machine}} не возобновил работу {{count}} агент.",
+    "few": "На {{machine}} не возобновили работу {{count}} агента.",
+    "many": "На {{machine}} не возобновили работу {{count}} агентов.",
+    "other": "На {{machine}} не возобновили работу {{count}} агента."
+  },
+  "newWorkspace.memberBaseBranches.selected": {
+    "one": "{{count}} из {{total}}",
+    "few": "{{count}} из {{total}}",
+    "many": "{{count}} из {{total}}",
+    "other": "{{count}} из {{total}}"
+  },
+  "sourceControl.multiRepo.stagedCount": {
+    "one": "Только в индексе: {{count}} файл",
+    "few": "Только в индексе: {{count}} файла",
+    "many": "Только в индексе: {{count}} файлов",
+    "other": "Только в индексе: {{count}} файла"
+  },
+  "terminal.codexRestart.confirmBusySessions": {
+    "one": "Занята {{count}} сессия",
+    "few": "Заняты {{count}} сессии",
+    "many": "Занято {{count}} сессий",
+    "other": "Заняты {{count}} сессии"
+  },
+  "terminal.codexRestart.restartAllCount": {
+    "one": "Перезапустить все ({{count}})",
+    "few": "Перезапустить все ({{count}})",
+    "many": "Перезапустить все ({{count}})",
+    "other": "Перезапустить все ({{count}})"
   }
 }

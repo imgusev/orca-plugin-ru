@@ -20,6 +20,7 @@ auto.components.GitLabItemDialog.approvalsRemaining
 auto.components.GitLabItemDialog.approvalsRemainingOfRequired
 auto.components.NativeChatResumeOnRestartModal.activityMonitorCount
 auto.components.NativeChatResumeOnRestartModal.activitySubagentCount
+auto.components.NativeChatResumeToast.didntResumeOn
 auto.components.NativeChatResumeToast.failedSome
 auto.components.NativeChatResumeToast.groupNeedsYou
 auto.components.NativeChatResumeToast.groupResuming
@@ -397,11 +398,8 @@ browser.import.cookiesPartitionSkipped
 browser.import.cookiesUndecryptable
 browser.import.fileImported
 browser.import.passwordsUndecryptableCsvHint
-browser.import.result.cookiesCount
 browser.import.result.extensionsAlready
 browser.import.result.extensionsCount
-browser.import.result.historyCount
-browser.import.result.passwordsCount
 browser.newTab.runningElsewhere
 components.native-chat.agentMessage.foldedCount
 components.native-chat.ask.questionCount
@@ -463,6 +461,7 @@ fileSearch.filters.active
 jira.board.reorderColumnHint
 nativeChat.hiddenCharacters.removedMany
 newWorkspace.memberBaseBranches.overrideCount
+newWorkspace.memberBaseBranches.selected
 newWorkspace.memberBaseBranches.title
 resourceManager.pty.endCount
 resourceManager.pty.selectedCount
@@ -506,13 +505,14 @@ sidebar.windowMarker.aggregateWorking
 sidebar.windowMenu.moveCountBackToMainWindow
 sidebar.wslMoved.sectionTitle
 sourceControl.multiRepo.batchCommit
-sourceControl.multiRepo.batchCommitStaged
 sourceControl.multiRepo.batchPushPr
-sourceControl.multiRepo.batchStageAllAndCommit
 sourceControl.multiRepo.heading
+sourceControl.multiRepo.stagedCount
 sourceControl.projectSecrets.attentionTitle
 sourceControl.projectSecrets.failedTitle
 sourceControl.projectSecrets.missingTitle
+terminal.codexRestart.confirmBusySessions
+terminal.codexRestart.restartAllCount
 terminal.newerDaemonBanner.reopenTerminal
 terminal.newerDaemonBanner.reopened
 terminal.newerDaemonBanner.resumed
