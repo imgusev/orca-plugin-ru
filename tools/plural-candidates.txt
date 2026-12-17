@@ -404,6 +404,7 @@ browser.newTab.runningElsewhere
 components.native-chat.agentMessage.foldedCount
 components.native-chat.ask.questionCount
 components.native-chat.botFold.count
+components.native-chat.composer.uploadMoreNotAttached
 components.native-chat.connectorAsker.earlierMessages
 components.native-chat.githubPeek.comments
 components.native-chat.importPlan.askedMany
