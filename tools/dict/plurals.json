@@ -3569,5 +3569,17 @@
     "few": "Ещё {{count}}",
     "many": "Ещё {{count}}",
     "other": "Ещё {{count}}"
+  },
+  "auto.components.sidebar.DeleteWorktreeDialog.alsoDeletesChildren": {
+    "one": "Также удаляет {{count}} дочернюю рабочую область.",
+    "few": "Также удаляет {{count}} дочерние рабочие области.",
+    "many": "Также удаляет {{count}} дочерних рабочих областей.",
+    "other": "Также удаляет {{count}} дочерние рабочие области."
+  },
+  "auto.components.sidebar.DeleteWorktreeDialog.keepsChildren": {
+    "one": "Сохраняет {{count}} дочернюю рабочую область.",
+    "few": "Сохраняет {{count}} дочерние рабочие области.",
+    "many": "Сохраняет {{count}} дочерних рабочих областей.",
+    "other": "Сохраняет {{count}} дочерние рабочие области."
   }
 }

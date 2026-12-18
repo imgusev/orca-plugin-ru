@@ -187,11 +187,12 @@ auto.components.settings.sshHostServer.automationsLeftDisabled
 auto.components.settings.sshHostServer.olderTerminals
 auto.components.sidebar.AddRemoteHostDialog.sshImportSynced
 auto.components.sidebar.AddRepoNestedImportStep.foundRepositories
+auto.components.sidebar.DeleteWorktreeDialog.alsoDeletesChildren
+auto.components.sidebar.DeleteWorktreeDialog.keepsChildren
 auto.components.sidebar.DeleteWorktreeDialog.removeBatchFolder
 auto.components.sidebar.DeleteWorktreeDialog.removeBatchGit
 auto.components.sidebar.DeleteWorktreeDialog.removeBatchMixed
 auto.components.sidebar.DeleteWorktreeDialog.removeWithChildrenFolder
-auto.components.sidebar.DeleteWorktreeDialog.removeWithChildrenGit
 auto.components.sidebar.DeleteWorktreeDialog.removeWithChildrenMixed
 auto.components.sidebar.DeleteWorktreeDirtyChangeHint.changesLost
 auto.components.sidebar.DeleteWorktreeDirtyChangeHint.moreLoadedPaths
