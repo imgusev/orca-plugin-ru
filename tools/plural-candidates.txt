@@ -357,6 +357,7 @@ bots.items.selected
 bots.items.stale.reason
 bots.items.view.moreLinks
 bots.items.wait.titleMany
+bots.lark.whoCanAsk.addManyGroups
 bots.panel.contextEnvCount
 bots.panel.projectRepoCount
 bots.panel.working
@@ -376,6 +377,7 @@ bots.usageLimit.stoppedCount
 bots.webhooks.hookCount
 bots.webhooks.rotate.stopCancels
 bots.whoCanAsk.addMany
+bots.whoCanAsk.addSelected
 bots.whoCanAsk.addedCount
 bots.whoCanAsk.cap
 bots.whoCanAsk.removeAllPrompt
@@ -401,6 +403,7 @@ browser.import.passwordsUndecryptableCsvHint
 browser.import.result.extensionsAlready
 browser.import.result.extensionsCount
 browser.newTab.runningElsewhere
+browserExtensions.install.moreDetails
 components.native-chat.agentMessage.foldedCount
 components.native-chat.ask.questionCount
 components.native-chat.botFold.count

@@ -3551,5 +3551,23 @@
     "few": "Не удалось прикрепить ещё {{count}} файла",
     "many": "Не удалось прикрепить ещё {{count}} файлов",
     "other": "Не удалось прикрепить ещё {{count}} файла"
+  },
+  "bots.lark.whoCanAsk.addManyGroups": {
+    "one": "Добавить {{count}} группу",
+    "few": "Добавить {{count}} группы",
+    "many": "Добавить {{count}} групп",
+    "other": "Добавить {{count}} группы"
+  },
+  "bots.whoCanAsk.addSelected": {
+    "one": "Добавить выбранное ({{count}})",
+    "few": "Добавить выбранное ({{count}})",
+    "many": "Добавить выбранное ({{count}})",
+    "other": "Добавить выбранное ({{count}})"
+  },
+  "browserExtensions.install.moreDetails": {
+    "one": "Ещё {{count}}",
+    "few": "Ещё {{count}}",
+    "many": "Ещё {{count}}",
+    "other": "Ещё {{count}}"
   }
 }
