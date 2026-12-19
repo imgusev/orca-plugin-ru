@@ -34,6 +34,7 @@ auto.components.NativeChatResumeToast.stoppedRestart
 auto.components.NativeChatResumeToast.stoppedUpdate
 auto.components.PullRequestPage.statusChecksFailing
 auto.components.QuickOpen.filesFound
+auto.components.TaskPage.blockedByOpenIssues
 auto.components.TaskPage.changedFileCount
 auto.components.TaskPage.labelCount
 auto.components.TaskPage.memberCount
@@ -301,6 +302,7 @@ auto.components.status.bar.workspaceSpaceDecision.changedFiles
 auto.components.status.bar.workspaceSpaceDecision.dirtyEditorBuffers
 auto.components.status.bar.workspaceSpaceDecision.editorFilesOpen
 auto.components.status.bar.workspaceSpaceDecision.openFiles
+auto.components.tab.bar.nativeChatCliFork.queuedPromptsDescription
 auto.components.task.project.source.combobox.hostCount
 auto.components.taskSourceContextSummary.projectCount
 auto.components.taskSourceContextSummary.selectedProjectCount
@@ -329,6 +331,8 @@ bots.automations.google.minutesBefore
 bots.automations.pausedCount
 bots.batchMenu.markCountRead
 bots.batchMenu.markCountUnread
+bots.batchMenu.muteCount
+bots.batchMenu.unmuteCount
 bots.chats.needsYouCount
 bots.chats.older
 bots.chats.olderStep
@@ -343,6 +347,9 @@ bots.firstScreen.linearMore
 bots.firstScreen.projectsMany
 bots.firstScreen.toolsMany
 bots.firstScreen.workspacesMany
+bots.folders.many
+bots.folders.moveCount
+bots.folders.moveSelected
 bots.groups.allBotsCount
 bots.groups.mentionedCount
 bots.groups.panel.membersCount
@@ -464,6 +471,7 @@ fileExplorer.combinedSearch.showAll
 fileExplorer.combinedSearch.textMatchCountTruncated
 fileSearch.filters.active
 jira.board.reorderColumnHint
+mediaPreview.notesCount
 nativeChat.hiddenCharacters.removedMany
 newWorkspace.memberBaseBranches.overrideCount
 newWorkspace.memberBaseBranches.selected
