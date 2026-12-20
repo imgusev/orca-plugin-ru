@@ -406,7 +406,6 @@ browser.import.cookiesAppBound
 browser.import.cookiesKeyringUnavailable
 browser.import.cookiesPartitionSkipped
 browser.import.cookiesUndecryptable
-browser.import.fileImported
 browser.import.passwordsUndecryptableCsvHint
 browser.import.result.extensionsAlready
 browser.import.result.extensionsCount
