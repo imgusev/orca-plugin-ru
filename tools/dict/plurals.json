@@ -3665,5 +3665,59 @@
     "few": "Перетащите сюда {{count}} рабочие области",
     "many": "Перетащите сюда {{count}} рабочих областей",
     "other": "Перетащите сюда {{count}} рабочие области"
+  },
+  "accounts.claude.switchSessions.heldUnsentOther": {
+    "one": "На аккаунте {{previous}} осталась {{count}} сессия, где мог остаться неотправленный текст.",
+    "few": "На аккаунте {{previous}} остались {{count}} сессии, где мог остаться неотправленный текст.",
+    "many": "На аккаунте {{previous}} осталось {{count}} сессий, где мог остаться неотправленный текст.",
+    "other": "На аккаунте {{previous}} остались {{count}} сессии, где мог остаться неотправленный текст."
+  },
+  "auto.components.right.sidebar.AiVaultPanelControls.viewOptionsChanged": {
+    "one": "Параметры показа (изменено: {{count}})",
+    "few": "Параметры показа (изменено: {{count}})",
+    "many": "Параметры показа (изменено: {{count}})",
+    "other": "Параметры показа (изменено: {{count}})"
+  },
+  "auto.components.right.sidebar.AiVaultPanelControls.viewOptionsChangedAriaLabel": {
+    "one": "Параметры показа истории сессий (отличаются от значений по умолчанию: {{count}})",
+    "few": "Параметры показа истории сессий (отличаются от значений по умолчанию: {{count}})",
+    "many": "Параметры показа истории сессий (отличаются от значений по умолчанию: {{count}})",
+    "other": "Параметры показа истории сессий (отличаются от значений по умолчанию: {{count}})"
+  },
+  "components.emulatorPane.drop.addedCount": {
+    "one": "Добавлен {{count}} файл",
+    "few": "Добавлено {{count}} файла",
+    "many": "Добавлено {{count}} файлов",
+    "other": "Добавлено {{count}} файла"
+  },
+  "components.emulatorPane.drop.moreFailures": {
+    "one": "…и ещё {{count}}",
+    "few": "…и ещё {{count}}",
+    "many": "…и ещё {{count}}",
+    "other": "…и ещё {{count}}"
+  },
+  "components.native-chat.workerDock.doneCount": {
+    "one": "Готово: {{count}}",
+    "few": "Готово: {{count}}",
+    "many": "Готово: {{count}}",
+    "other": "Готово: {{count}}"
+  },
+  "components.native-chat.workflowRun.failedCount": {
+    "one": "С ошибкой: {{count}}",
+    "few": "С ошибкой: {{count}}",
+    "many": "С ошибкой: {{count}}",
+    "other": "С ошибкой: {{count}}"
+  },
+  "components.native-chat.workflowRun.more": {
+    "one": "+{{count}} ещё",
+    "few": "+{{count}} ещё",
+    "many": "+{{count}} ещё",
+    "other": "+{{count}} ещё"
+  },
+  "components.native-chat.workflowRun.notListed": {
+    "one": "За пределами списка: {{count}}",
+    "few": "За пределами списка: {{count}}",
+    "many": "За пределами списка: {{count}}",
+    "other": "За пределами списка: {{count}}"
   }
 }

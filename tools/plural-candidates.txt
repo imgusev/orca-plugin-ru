@@ -4,6 +4,7 @@ accounts.antigravity.switchSessions.strandedOther
 accounts.claude.switchSessions.heldBusyAndFresh
 accounts.claude.switchSessions.heldBusyOther
 accounts.claude.switchSessions.heldFreshOther
+accounts.claude.switchSessions.heldUnsentOther
 accounts.claude.switchSessions.hostAskOther
 accounts.claude.switchSessions.notMovedOther
 accounts.claude.switchSessions.restartNowOther
@@ -100,6 +101,8 @@ auto.components.repo.NestedRepoScanLimitNotice.milliseconds
 auto.components.repo.NestedRepoScanLimitNotice.repositories
 auto.components.repo.NestedRepoScanLimitNotice.seconds
 auto.components.right.sidebar.AiVaultPanel.transcriptsSkippedCount
+auto.components.right.sidebar.AiVaultPanelControls.viewOptionsChanged
+auto.components.right.sidebar.AiVaultPanelControls.viewOptionsChangedAriaLabel
 auto.components.right.sidebar.AiVaultSessionDetails.queuedMessageCount
 auto.components.right.sidebar.AiVaultSessionDetails.recoverableEmptyDetailCount
 auto.components.right.sidebar.AiVaultSessionDetails.subagentTranscriptCount
@@ -410,6 +413,8 @@ browser.import.result.extensionsAlready
 browser.import.result.extensionsCount
 browser.newTab.runningElsewhere
 browserExtensions.install.moreDetails
+components.emulatorPane.drop.addedCount
+components.emulatorPane.drop.moreFailures
 components.native-chat.agentMessage.foldedCount
 components.native-chat.ask.questionCount
 components.native-chat.botFold.count
@@ -427,11 +432,15 @@ components.native-chat.queuedMessages.imageCount
 components.native-chat.railMatchCount
 components.native-chat.turnDiff.showMoreFiles
 components.native-chat.usageLimitActions.copyTruncated
+components.native-chat.workerDock.doneCount
 components.native-chat.workerDock.failedCount
 components.native-chat.workerDock.moreQuestions
 components.native-chat.workerDock.needsYouCount
 components.native-chat.workerDock.questions
 components.native-chat.workerDock.runningCount
+components.native-chat.workflowRun.failedCount
+components.native-chat.workflowRun.more
+components.native-chat.workflowRun.notListed
 components.notes.sendButton.sendShort
 components.orchestration.workerAutoClose.bannerFinished
 components.orchestration.workerAutoClose.bannerFinishedShort
