@@ -3511,10 +3511,10 @@
     "other": "Работают: {{count}}"
   },
   "sidebar.windowMenu.moveCountBackToMainWindow": {
-    "one": "Вернуть в главное окно: {{count}}",
-    "few": "Вернуть в главное окно: {{count}}",
-    "many": "Вернуть в главное окно: {{count}}",
-    "other": "Вернуть в главное окно: {{count}}"
+    "one": "Переместить в главное окно ({{count}})",
+    "few": "Переместить в главное окно ({{count}})",
+    "many": "Переместить в главное окно ({{count}})",
+    "other": "Переместить в главное окно ({{count}})"
   },
   "auto.components.NativeChatResumeToast.didntResumeOn": {
     "one": "На {{machine}} не возобновил работу {{count}} агент.",
@@ -3629,5 +3629,41 @@
     "few": "Изменить {{count}} заметки",
     "many": "Изменить {{count}} заметок",
     "other": "Изменить {{count}} заметки"
+  },
+  "sidebar.windowMenu.moveAllBackToMainWindow": {
+    "one": "Переместить всё в главное окно ({{count}})",
+    "few": "Переместить всё в главное окно ({{count}})",
+    "many": "Переместить всё в главное окно ({{count}})",
+    "other": "Переместить всё в главное окно ({{count}})"
+  },
+  "bots.windowMenu.openItemsInNewWindow": {
+    "one": "Открыть {{count}} элемент в новом окне",
+    "few": "Открыть {{count}} элемента в новом окне",
+    "many": "Открыть {{count}} элементов в новом окне",
+    "other": "Открыть {{count}} элемента в новом окне"
+  },
+  "projectViews.hiddenByRepoScope": {
+    "one": "Из-за выбора репозиториев скрыт {{count}} элемент",
+    "few": "Из-за выбора репозиториев скрыто {{count}} элемента",
+    "many": "Из-за выбора репозиториев скрыто {{count}} элементов",
+    "other": "Из-за выбора репозиториев скрыто {{count}} элемента"
+  },
+  "window.dropHighlight.dropBots": {
+    "one": "Перетащите сюда {{count}} бота",
+    "few": "Перетащите сюда {{count}} ботов",
+    "many": "Перетащите сюда {{count}} ботов",
+    "other": "Перетащите сюда {{count}} ботов"
+  },
+  "window.dropHighlight.dropItems": {
+    "one": "Перетащите сюда {{count}} элемент",
+    "few": "Перетащите сюда {{count}} элемента",
+    "many": "Перетащите сюда {{count}} элементов",
+    "other": "Перетащите сюда {{count}} элемента"
+  },
+  "window.dropHighlight.dropWorkspaces": {
+    "one": "Перетащите сюда {{count}} рабочую область",
+    "few": "Перетащите сюда {{count}} рабочие области",
+    "many": "Перетащите сюда {{count}} рабочих областей",
+    "other": "Перетащите сюда {{count}} рабочие области"
   }
 }

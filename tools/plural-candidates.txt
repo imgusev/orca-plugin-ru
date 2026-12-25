@@ -390,6 +390,7 @@ bots.whoCanAsk.cap
 bots.whoCanAsk.removeAllPrompt
 bots.whoCanAsk.selected
 bots.whoCanAsk.showMore
+bots.windowMenu.openItemsInNewWindow
 bots.workspaces.showMore
 browser.annotatePalette.noteCount
 browser.annotateSelection.annotateCount
@@ -473,6 +474,7 @@ nativeChat.hiddenCharacters.removedMany
 newWorkspace.memberBaseBranches.overrideCount
 newWorkspace.memberBaseBranches.selected
 newWorkspace.memberBaseBranches.title
+projectViews.hiddenByRepoScope
 resourceManager.pty.endCount
 resourceManager.pty.selectedCount
 sessionHistory.settings.showMore
@@ -512,6 +514,7 @@ sidebar.windowMarker.aggregateDone
 sidebar.windowMarker.aggregateFailed
 sidebar.windowMarker.aggregateNeedsYou
 sidebar.windowMarker.aggregateWorking
+sidebar.windowMenu.moveAllBackToMainWindow
 sidebar.windowMenu.moveCountBackToMainWindow
 sidebar.wslMoved.sectionTitle
 sourceControl.multiRepo.heading
@@ -524,6 +527,9 @@ terminal.newerDaemonBanner.reopenTerminal
 terminal.newerDaemonBanner.reopened
 terminal.newerDaemonBanner.resumed
 terminal.severedDaemonBanner.count
+window.dropHighlight.dropBots
+window.dropHighlight.dropItems
+window.dropHighlight.dropWorkspaces
 workspace.links.allReviewChecks
 workspace.links.stackSummary
 workspaceSpace.changes.count
