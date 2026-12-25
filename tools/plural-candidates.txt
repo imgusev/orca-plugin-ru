@@ -380,7 +380,6 @@ bots.share.warnings
 bots.teamShare.discardTitleMany
 bots.teamShare.give.titleMany
 bots.upNext.newCount
-bots.upNext.newSuggestions
 bots.usageLimit.stoppedCount
 bots.webhooks.hookCount
 bots.webhooks.rotate.stopCancels
