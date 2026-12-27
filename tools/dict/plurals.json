@@ -3719,5 +3719,71 @@
     "few": "За пределами списка: {{count}}",
     "many": "За пределами списка: {{count}}",
     "other": "За пределами списка: {{count}}"
+  },
+  "auto.components.NativeChatResumeToast.agentsResumed": {
+    "one": "{{count}} агент возобновил работу",
+    "few": "{{count}} агента возобновили работу",
+    "many": "{{count}} агентов возобновили работу",
+    "other": "{{count}} агента возобновили работу"
+  },
+  "auto.components.NativeChatResumeToast.failedCount": {
+    "one": "{{count}} агент не возобновил работу",
+    "few": "{{count}} агента не возобновили работу",
+    "many": "{{count}} агентов не возобновили работу",
+    "other": "{{count}} агента не возобновили работу"
+  },
+  "auto.components.NativeChatResumeToast.stopped": {
+    "one": "{{count}} агент остановился",
+    "few": "{{count}} агента остановились",
+    "many": "{{count}} агентов остановились",
+    "other": "{{count}} агента остановились"
+  },
+  "auto.components.NativeChatResumeToast.waitingApproval": {
+    "one": "{{count}} агент ждёт одобрения",
+    "few": "{{count}} агента ждут одобрения",
+    "many": "{{count}} агентов ждут одобрения",
+    "other": "{{count}} агента ждут одобрения"
+  },
+  "auto.components.editor.HtmlDocPreview.networkBlockedNotice": {
+    "one": "Заблокирован {{count}} запрос к {{hosts}}. При предпросмотре загружаются только файлы рабочей области, поэтому часть страницы может не работать.",
+    "few": "Заблокировано {{count}} запроса к {{hosts}}. При предпросмотре загружаются только файлы рабочей области, поэтому часть страницы может не работать.",
+    "many": "Заблокировано {{count}} запросов к {{hosts}}. При предпросмотре загружаются только файлы рабочей области, поэтому часть страницы может не работать.",
+    "other": "Заблокировано {{count}} запроса к {{hosts}}. При предпросмотре загружаются только файлы рабочей области, поэтому часть страницы может не работать."
+  },
+  "auto.components.new.workspace.ProjectCombobox.hostsConfigured": {
+    "one": "Настроен {{count}} хост",
+    "few": "Настроено {{count}} хоста",
+    "many": "Настроено {{count}} хостов",
+    "other": "Настроено {{count}} хоста"
+  },
+  "auto.components.right.sidebar.source.control.branch.line.total.chip.additions": {
+    "one": "Добавлена {{count}} строка",
+    "few": "Добавлены {{count}} строки",
+    "many": "Добавлено {{count}} строк",
+    "other": "Добавлены {{count}} строки"
+  },
+  "auto.components.right.sidebar.source.control.branch.line.total.chip.deletions": {
+    "one": "Удалена {{count}} строка",
+    "few": "Удалены {{count}} строки",
+    "many": "Удалено {{count}} строк",
+    "other": "Удалены {{count}} строки"
+  },
+  "auto.components.settings.SshRestoreRemovedHosts.titleCount": {
+    "one": "Восстановить {{count}} удалённый хост?",
+    "few": "Восстановить {{count}} удалённых хоста?",
+    "many": "Восстановить {{count}} удалённых хостов?",
+    "other": "Восстановить {{count}} удалённых хоста?"
+  },
+  "auto.components.sidebar.HostRemoveDialog.automationsStop": {
+    "one": "Перестанет выполняться {{count}} автоматизация.",
+    "few": "Перестанут выполняться {{count}} автоматизации.",
+    "many": "Перестанут выполняться {{count}} автоматизаций.",
+    "other": "Перестанут выполняться {{count}} автоматизации."
+  },
+  "wslMove.outside.more": {
+    "one": "и ещё {{count}}",
+    "few": "и ещё {{count}}",
+    "many": "и ещё {{count}}",
+    "other": "и ещё {{count}}"
   }
 }

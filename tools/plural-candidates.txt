@@ -21,18 +21,12 @@ auto.components.GitLabItemDialog.approvalsRemaining
 auto.components.GitLabItemDialog.approvalsRemainingOfRequired
 auto.components.NativeChatResumeOnRestartModal.activityMonitorCount
 auto.components.NativeChatResumeOnRestartModal.activitySubagentCount
-auto.components.NativeChatResumeToast.didntResumeOn
-auto.components.NativeChatResumeToast.failedSome
-auto.components.NativeChatResumeToast.groupNeedsYou
-auto.components.NativeChatResumeToast.groupResuming
-auto.components.NativeChatResumeToast.groupStopped
+auto.components.NativeChatResumeToast.agentsResumed
+auto.components.NativeChatResumeToast.failedCount
 auto.components.NativeChatResumeToast.needYou
-auto.components.NativeChatResumeToast.resumedCount
-auto.components.NativeChatResumeToast.resumedMany
 auto.components.NativeChatResumeToast.resuming
-auto.components.NativeChatResumeToast.stoppedOn
-auto.components.NativeChatResumeToast.stoppedRestart
-auto.components.NativeChatResumeToast.stoppedUpdate
+auto.components.NativeChatResumeToast.stopped
+auto.components.NativeChatResumeToast.waitingApproval
 auto.components.PullRequestPage.statusChecksFailing
 auto.components.QuickOpen.filesFound
 auto.components.TaskPage.blockedByOpenIssues
@@ -79,6 +73,7 @@ auto.components.editor.CsvViewer.columnCount
 auto.components.editor.CsvViewer.rowCount
 auto.components.editor.HtmlDocPreview.allowDirectories
 auto.components.editor.HtmlDocPreview.multipleAssetsFailedNotice
+auto.components.editor.HtmlDocPreview.networkBlockedNotice
 auto.components.editor.IpynbViewer.cellCount
 auto.components.feature.wall.reviewStoryboard.loadedNotes
 auto.components.github.PRFilterPickers.clearSelected
@@ -89,6 +84,7 @@ auto.components.hostPicker.moreHosts
 auto.components.linear-issue-attribute-filter-sections.countSelected
 auto.components.linear.project.view.surfaces.scopedIssueCount
 auto.components.linear.scope.selector.teamCount
+auto.components.new.workspace.ProjectCombobox.hostsConfigured
 auto.components.onboarding.AgentStep.showMoreAgents
 auto.components.onboarding.IntegrationsStep.linearWorkspacesLinkedPlural
 auto.components.onboarding.IntegrationsStep.linearWorkspacesLinkedSingular
@@ -131,6 +127,8 @@ auto.components.right.sidebar.checks.panel.content.unresolvedCount
 auto.components.right.sidebar.fileExplorerMultiDrag.moreItems
 auto.components.right.sidebar.github.pr.stack.confirmation.mergeConfirm
 auto.components.right.sidebar.github.pr.stack.confirmation.queueConfirm
+auto.components.right.sidebar.source.control.branch.line.total.chip.additions
+auto.components.right.sidebar.source.control.branch.line.total.chip.deletions
 auto.components.right.sidebar.source.control.discard.dialog.fileCount
 auto.components.right.sidebar.source.control.dropdown.items.fastForwardCount
 auto.components.right.sidebar.source.control.dropdown.items.pullCount
@@ -170,6 +168,7 @@ auto.components.settings.SshPaneToolbar.restoreRemovedCount
 auto.components.settings.SshPaneToolbar.selectAll
 auto.components.settings.SshPaneToolbar.selectMatching
 auto.components.settings.SshPaneToolbar.selected
+auto.components.settings.SshRestoreRemovedHosts.titleCount
 auto.components.settings.SshTargetDestructiveActions.bulkAction
 auto.components.settings.SshTargetDestructiveActions.bulkConnectedPlural
 auto.components.settings.SshTargetDestructiveActions.bulkConnectedSingular
@@ -201,6 +200,7 @@ auto.components.sidebar.DeleteWorktreeDialog.removeWithChildrenMixed
 auto.components.sidebar.DeleteWorktreeDirtyChangeHint.changesLost
 auto.components.sidebar.DeleteWorktreeDirtyChangeHint.moreLoadedPaths
 auto.components.sidebar.HostRemoveDialog.alsoRemoveWorkspaces
+auto.components.sidebar.HostRemoveDialog.automationsStop
 auto.components.sidebar.HostRemoveDialog.workspacesFailed
 auto.components.sidebar.HostSectionHeader.workspaceCount
 auto.components.sidebar.ImportedWorktreesVisibilityLine.hiding
@@ -209,7 +209,6 @@ auto.components.sidebar.ImportedWorktreesVisibilityLine.moreLocations
 auto.components.sidebar.LocalGitToolchainScanBanner.affectedProjects
 auto.components.sidebar.NewExternalWorktreesInboxLine.hiddenWorktreesNoun
 auto.components.sidebar.NewExternalWorktreesInboxLine.reviewHiddenWorktrees
-auto.components.sidebar.ProjectGroupDeleteDialog.moreProjects
 auto.components.sidebar.ProjectGroupDeleteDialog.removeContainedProjects
 auto.components.sidebar.RemoveFolderDialog.linkedWorkspaceWarning
 auto.components.sidebar.RemoveFolderDialog.openTerminalWarning
@@ -546,3 +545,4 @@ worktree.delete.batchTitle
 worktree.delete.loss.uncommittedPlusShort
 worktree.delete.loss.uncommittedShort
 worktree.delete.notCheckedCount
+wslMove.outside.more
