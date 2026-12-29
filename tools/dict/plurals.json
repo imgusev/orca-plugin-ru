@@ -3785,5 +3785,53 @@
     "few": "и ещё {{count}}",
     "many": "и ещё {{count}}",
     "other": "и ещё {{count}}"
+  },
+  "agentPicker.countMore": {
+    "one": "Ещё {{count}}",
+    "few": "Ещё {{count}}",
+    "many": "Ещё {{count}}",
+    "other": "Ещё {{count}}"
+  },
+  "components.native-chat.needsYou.count": {
+    "one": "Требуется ваше участие · {{count}}",
+    "few": "Требуется ваше участие · {{count}}",
+    "many": "Требуется ваше участие · {{count}}",
+    "other": "Требуется ваше участие · {{count}}"
+  },
+  "threads.earlier": {
+    "one": "Ранее: {{count}} тред",
+    "few": "Ранее: {{count}} треда",
+    "many": "Ранее: {{count}} тредов",
+    "other": "Ранее: {{count}} треда"
+  },
+  "threads.moreInHistory": {
+    "one": "Ещё {{count}} тред в истории сессий",
+    "few": "Ещё {{count}} треда в истории сессий",
+    "many": "Ещё {{count}} тредов в истории сессий",
+    "other": "Ещё {{count}} треда в истории сессий"
+  },
+  "wslDriveWorktreeMove.card.text": {
+    "one": "В {{distro}} находится {{count}} рабочая область этого проекта, недоступная для Git for Windows. Orca может заново создать её на диске Windows и переключить проект на Git for Windows. Старая папка останется на диске. Orca ничего из неё не удалит.",
+    "few": "В {{distro}} {{count}} рабочие области этого проекта. Git for Windows не может с ними работать. Orca может заново создать их на диске Windows и переключить проект на Git for Windows. Старые папки останутся на диске. Orca ничего из них не удалит.",
+    "many": "В {{distro}} {{count}} рабочих областей этого проекта. Git for Windows не может с ними работать. Orca может заново создать их на диске Windows и переключить проект на Git for Windows. Старые папки останутся на диске. Orca ничего из них не удалит.",
+    "other": "В {{distro}} {{count}} рабочие области этого проекта. Git for Windows не может с ними работать. Orca может заново создать их на диске Windows и переключить проект на Git for Windows. Старые папки останутся на диске. Orca ничего из них не удалит."
+  },
+  "wslDriveWorktreeMove.confirm.closedChats": {
+    "one": "В истории останется {{count}} закрытый чат, но продолжить его в новой папке, возможно, не удастся: {{names}}",
+    "few": "В истории останутся {{count}} закрытых чата, но продолжить их в новой папке, возможно, не удастся: {{names}}",
+    "many": "В истории останется {{count}} закрытых чатов, но продолжить их в новой папке, возможно, не удастся: {{names}}",
+    "other": "В истории останутся {{count}} закрытых чата, но продолжить их в новой папке, возможно, не удастся: {{names}}"
+  },
+  "wslDriveWorktreeMove.confirm.title": {
+    "one": "Перенести {{count}} рабочую область в Windows?",
+    "few": "Перенести {{count}} рабочие области в Windows?",
+    "many": "Перенести {{count}} рабочих областей в Windows?",
+    "other": "Перенести {{count}} рабочие области в Windows?"
+  },
+  "wslDriveWorktreeMove.notice.moved": {
+    "one": "Теперь на диске Windows находится {{count}} рабочая область, а проект использует Git for Windows.",
+    "few": "Теперь на диске Windows находятся {{count}} рабочие области, а проект использует Git for Windows.",
+    "many": "Теперь на диске Windows находится {{count}} рабочих областей, а проект использует Git for Windows.",
+    "other": "Теперь на диске Windows находятся {{count}} рабочие области, а проект использует Git for Windows."
   }
 }

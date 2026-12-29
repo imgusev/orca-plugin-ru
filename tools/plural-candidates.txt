@@ -16,6 +16,7 @@ activityInbox.pickedCount
 agentCliUpdate.machinesCount
 agentCliUpdate.retryFailedCount
 agentCliUpdate.updateAllCount
+agentPicker.countMore
 auto.components.GitHubItemDialog.reactionCount
 auto.components.GitLabItemDialog.approvalsRemaining
 auto.components.GitLabItemDialog.approvalsRemainingOfRequired
@@ -278,15 +279,6 @@ auto.components.status.bar.SkillUpdateStatusSegment.runningSkills
 auto.components.status.bar.SshStatusSegment.moreSshHostMatches
 auto.components.status.bar.SshStatusSegment.moreSshHosts
 auto.components.status.bar.StatusBar.a95969101f
-auto.components.status.bar.StatusBar.claudeLimitResetsAvailable
-auto.components.status.bar.StatusBar.claudeResetKindFable
-auto.components.status.bar.StatusBar.claudeResetKindFull
-auto.components.status.bar.StatusBar.claudeResetKindSession
-auto.components.status.bar.StatusBar.claudeResetKindWeekly
-auto.components.status.bar.StatusBar.claudeResetOptionLeft
-auto.components.status.bar.StatusBar.claudeResetOptionLeftUntil
-auto.components.status.bar.StatusBar.claudeUseMultiKindTooltip
-auto.components.status.bar.StatusBar.claudeUseSingleKindTooltip
 auto.components.status.bar.StatusBar.rateLimitResetsAvailable
 auto.components.status.bar.StatusBar.rateLimitResetsUnsupportedAntigravity
 auto.components.status.bar.StatusBar.rateLimitResetsUnsupportedWsl
@@ -424,6 +416,7 @@ components.native-chat.importPlan.askedMany
 components.native-chat.importPlan.importMany
 components.native-chat.mcp.summary.connected
 components.native-chat.mcp.summary.failed
+components.native-chat.needsYou.count
 components.native-chat.notes.removed
 components.native-chat.notes.showNotes
 components.native-chat.question.tooManyAttachments
@@ -517,7 +510,6 @@ sidebar.agentSummary.hideIdleChildren
 sidebar.agentSummary.idleChildCount
 sidebar.agentSummary.showIdleChildren
 sidebar.cardSlot.needYouCount
-sidebar.hiddenProjects.sectionTitle
 sidebar.windowMarker.aggregateDone
 sidebar.windowMarker.aggregateFailed
 sidebar.windowMarker.aggregateNeedsYou
@@ -535,6 +527,8 @@ terminal.newerDaemonBanner.reopenTerminal
 terminal.newerDaemonBanner.reopened
 terminal.newerDaemonBanner.resumed
 terminal.severedDaemonBanner.count
+threads.earlier
+threads.moreInHistory
 window.dropHighlight.dropBots
 window.dropHighlight.dropItems
 window.dropHighlight.dropWorkspaces
@@ -545,4 +539,8 @@ worktree.delete.batchTitle
 worktree.delete.loss.uncommittedPlusShort
 worktree.delete.loss.uncommittedShort
 worktree.delete.notCheckedCount
+wslDriveWorktreeMove.card.text
+wslDriveWorktreeMove.confirm.closedChats
+wslDriveWorktreeMove.confirm.title
+wslDriveWorktreeMove.notice.moved
 wslMove.outside.more
