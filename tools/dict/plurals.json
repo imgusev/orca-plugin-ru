@@ -3833,5 +3833,29 @@
     "few": "Теперь на диске Windows находятся {{count}} рабочие области, а проект использует Git for Windows.",
     "many": "Теперь на диске Windows находится {{count}} рабочих областей, а проект использует Git for Windows.",
     "other": "Теперь на диске Windows находятся {{count}} рабочие области, а проект использует Git for Windows."
+  },
+  "startPage.moreProjects": {
+    "one": "Ещё {{count}} проект",
+    "few": "Ещё {{count}} проекта",
+    "many": "Ещё {{count}} проектов",
+    "other": "Ещё {{count}} проекта"
+  },
+  "threads.deleteCount": {
+    "one": "Удалить {{count}} тред",
+    "few": "Удалить {{count}} треда",
+    "many": "Удалить {{count}} тредов",
+    "other": "Удалить {{count}} треда"
+  },
+  "threads.deleteCountMenu": {
+    "one": "Удалить {{count}} тред",
+    "few": "Удалить {{count}} треда",
+    "many": "Удалить {{count}} тредов",
+    "other": "Удалить {{count}} треда"
+  },
+  "threads.deleteCountTitle": {
+    "one": "Удалить {{count}} тред?",
+    "few": "Удалить {{count}} треда?",
+    "many": "Удалить {{count}} тредов?",
+    "other": "Удалить {{count}} треда?"
   }
 }

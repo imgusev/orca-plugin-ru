@@ -521,12 +521,16 @@ sourceControl.multiRepo.heading
 sourceControl.projectSecrets.attentionTitle
 sourceControl.projectSecrets.failedTitle
 sourceControl.projectSecrets.missingTitle
+startPage.moreProjects
 terminal.codexRestart.confirmBusySessions
 terminal.codexRestart.restartAllCount
 terminal.newerDaemonBanner.reopenTerminal
 terminal.newerDaemonBanner.reopened
 terminal.newerDaemonBanner.resumed
 terminal.severedDaemonBanner.count
+threads.deleteCount
+threads.deleteCountMenu
+threads.deleteCountTitle
 threads.earlier
 threads.moreInHistory
 window.dropHighlight.dropBots
