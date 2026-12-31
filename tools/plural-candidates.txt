@@ -370,6 +370,7 @@ bots.share.memoryLimit
 bots.share.review.notes
 bots.share.secretsFound
 bots.share.warnings
+bots.slack.errors.workspaceLimit
 bots.teamShare.discardTitleMany
 bots.teamShare.give.titleMany
 bots.upNext.newCount
@@ -386,6 +387,7 @@ browser.annotateSelection.multiPlaceholder
 browser.annotateTray.elementCount
 browser.cookieImport.agentPrompt.titleMany
 browser.history.showMore
+browser.import.chooseProfile
 browser.import.cookieWarning.partitionSkipped
 browser.import.cookieWarning.undecryptable
 browser.import.cookieWarning.writeRejected
@@ -393,6 +395,7 @@ browser.import.cookiesAppBound
 browser.import.cookiesKeyringUnavailable
 browser.import.cookiesPartitionSkipped
 browser.import.cookiesUndecryptable
+browser.import.moreProfiles
 browser.import.passwordsUndecryptableCsvHint
 browser.import.result.extensionsAlready
 browser.import.result.extensionsCount
@@ -502,6 +505,8 @@ settings.mcpServers.move.allTitle
 settings.mcpServers.toast.addedMany
 settings.project.env.importedMany
 settings.project.hub.envCount
+settings.projects.checkoutsOnMachines
+settings.projects.moreMachines
 sidebar.agentSummary.hideIdleChildren
 sidebar.agentSummary.idleChildCount
 sidebar.agentSummary.showIdleChildren
@@ -514,9 +519,6 @@ sidebar.windowMenu.moveAllBackToMainWindow
 sidebar.windowMenu.moveCountBackToMainWindow
 sidebar.wslMoved.sectionTitle
 sourceControl.multiRepo.heading
-sourceControl.projectSecrets.attentionTitle
-sourceControl.projectSecrets.failedTitle
-sourceControl.projectSecrets.missingTitle
 startPage.moreProjects
 terminal.codexRestart.confirmBusySessions
 terminal.codexRestart.heldTitleMany
