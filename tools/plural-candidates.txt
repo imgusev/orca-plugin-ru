@@ -318,6 +318,7 @@ automations.botEvents.unnamed.githubRepo
 automations.botEvents.unnamed.linearTeam
 automations.botEvents.unnamed.people
 automations.botEvents.unnamed.slackChannel
+automations.botEvents.unnamed.teamsChannel
 bots.accessRequest.toastMany
 bots.apps.addedCount
 bots.automations.all
@@ -334,7 +335,6 @@ bots.chats.runningCount
 bots.chats.showMoreCount
 bots.composio.filterConnected
 bots.composio.toolConnected
-bots.discord.whoCanAsk.addSelected
 bots.firstScreen.githubMany
 bots.firstScreen.linearMany
 bots.firstScreen.linearMore
@@ -359,7 +359,6 @@ bots.items.selected
 bots.items.stale.reason
 bots.items.view.moreLinks
 bots.items.wait.titleMany
-bots.lark.whoCanAsk.addManyGroups
 bots.panel.contextEnvCount
 bots.panel.projectRepoCount
 bots.panel.working
@@ -377,12 +376,7 @@ bots.upNext.newCount
 bots.usageLimit.stoppedCount
 bots.webhooks.hookCount
 bots.webhooks.rotate.stopCancels
-bots.whoCanAsk.addMany
-bots.whoCanAsk.addSelected
-bots.whoCanAsk.addedCount
 bots.whoCanAsk.cap
-bots.whoCanAsk.removeAllPrompt
-bots.whoCanAsk.selected
 bots.whoCanAsk.showMore
 bots.windowMenu.openItemsInNewWindow
 bots.workspaces.showMore
@@ -497,6 +491,8 @@ settings.browser.passwords.importConflicts
 settings.browser.passwords.importDuplicates
 settings.browser.passwords.importUndecryptable
 settings.browser.passwords.search
+settings.chat.customAcp.probeCommands
+settings.chat.customAcp.probeModels
 settings.mcpServers.agents.someOff
 settings.mcpServers.custom.addMany
 settings.mcpServers.custom.found
@@ -523,6 +519,7 @@ sourceControl.projectSecrets.failedTitle
 sourceControl.projectSecrets.missingTitle
 startPage.moreProjects
 terminal.codexRestart.confirmBusySessions
+terminal.codexRestart.heldTitleMany
 terminal.codexRestart.restartAllCount
 terminal.newerDaemonBanner.reopenTerminal
 terminal.newerDaemonBanner.reopened

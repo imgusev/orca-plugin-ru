@@ -3857,5 +3857,29 @@
     "few": "Удалить {{count}} треда?",
     "many": "Удалить {{count}} тредов?",
     "other": "Удалить {{count}} треда?"
+  },
+  "automations.botEvents.unnamed.teamsChannel": {
+    "one": "{{count}} канал Microsoft Teams",
+    "few": "{{count}} канала Microsoft Teams",
+    "many": "{{count}} каналов Microsoft Teams",
+    "other": "{{count}} канала Microsoft Teams"
+  },
+  "settings.chat.customAcp.probeCommands": {
+    "one": "{{count}} команда",
+    "few": "{{count}} команды",
+    "many": "{{count}} команд",
+    "other": "{{count}} команды"
+  },
+  "settings.chat.customAcp.probeModels": {
+    "one": "{{count}} модель",
+    "few": "{{count}} модели",
+    "many": "{{count}} моделей",
+    "other": "{{count}} модели"
+  },
+  "terminal.codexRestart.heldTitleMany": {
+    "one": "{{count}} терминал не перезапущен",
+    "few": "{{count}} терминала не перезапущены",
+    "many": "{{count}} терминалов не перезапущено",
+    "other": "{{count}} терминала не перезапущены"
   }
 }
